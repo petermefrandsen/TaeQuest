@@ -20,7 +20,7 @@ The system is composed of a TypeScript web frontend, a Python API, a Python work
 | Data access | **SQLAlchemy 2.x** (or **SQLModel** on top of it) + **Alembic** migrations | Mature, typed, works well with pgvector. |
 | Python tooling | **uv** (packages, venvs, Python versions), **Ruff** (lint + format), **ty** (type checking), **pytest** | Fast, Rust-based tooling. We use **ty instead of mypy** for type checking. |
 | Background jobs | **Arq** (Redis) or **Celery** | Video analysis, speech scoring, embedding and content drafting are slow and must not block requests. Arq is the lighter, async-native default; Celery if we need its ecosystem. |
-| Frontend | **TypeScript**, **SvelteKit** recommended | TypeScript is required; the framework is a recommendation. SvelteKit is light and simple. **React** (e.g. Next.js or Vite) is the alternative if we want the largest ecosystem. |
+| Frontend | **TypeScript** + **SvelteKit** | Light, simple and fast, with server-side rendering and routing built in. |
 | API client | **TypeScript client generated from FastAPI's OpenAPI spec** (e.g. `openapi-typescript` / `@hey-api/openapi-ts`) | Frontend and backend stay in sync with no hand-written DTOs. |
 | Database | **PostgreSQL** with **pgvector** | One database for relational data and vector search over the curriculum. |
 | Media storage | S3-compatible object storage | Pronunciation reference audio, student recordings and technique videos. |
@@ -69,7 +69,7 @@ TaeQuest/
 │   │   └── worker/          # Arq/Celery jobs (audio, video, drafting, embeddings)
 │   ├── migrations/          # Alembic
 │   └── tests/
-└── frontend/                # SvelteKit (or React) + generated API client
+└── frontend/                # SvelteKit + generated API client
     ├── src/
     └── tests/
 ```
@@ -115,7 +115,7 @@ C4Container
     Person(Admin, "Admin", "A person who manages the system")
 
     System_Boundary(TaeQuest, "TaeQuest") {
-        Container(Frontend, "Web App", "TypeScript, SvelteKit (or React)", "UI with generated typed API client")
+        Container(Frontend, "Web App", "TypeScript, SvelteKit", "UI with generated typed API client")
         Container(API, "API", "Python, FastAPI, Pydantic, SQLAlchemy", "REST API, OpenAPI spec, auth, AI coach")
         Container(Worker, "AI Worker", "Python, Arq or Celery", "Speech scoring, pose estimation, drafting, embeddings")
         ContainerQueue(Queue, "Job Queue", "Redis", "Background jobs")
@@ -194,7 +194,6 @@ C4Component
 ## Open decisions
 
 - Arq vs Celery for the worker (default: Arq).
-- SvelteKit vs React for the frontend (default: SvelteKit).
 - SQLAlchemy directly vs SQLModel.
 - Authentication approach (self-hosted vs managed identity provider).
 - Hosting (container platform for API and worker, managed PostgreSQL with pgvector).
