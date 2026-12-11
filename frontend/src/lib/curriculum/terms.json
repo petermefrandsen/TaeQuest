@@ -1,0 +1,1099 @@
+{
+	"$comment": "Curriculum terms. `pronounced` is the standard pronunciation (표준 발음) in Hangul, and `syllables` lists the sound ids for each pronounced syllable (see sounds.json). `roman` is the spelling common in taekwondo clubs, `rr` is the official Revised Romanization. Optional `audio` is a path under static/ to a recorded clip.",
+	"categories": [
+		{
+			"id": "basics",
+			"name": {
+				"en": "Basics",
+				"da": "Grundbegreber"
+			}
+		},
+		{
+			"id": "commands",
+			"name": {
+				"en": "Commands",
+				"da": "Kommandoer"
+			}
+		},
+		{
+			"id": "techniques",
+			"name": {
+				"en": "Techniques",
+				"da": "Teknikker"
+			}
+		},
+		{
+			"id": "stances",
+			"name": {
+				"en": "Stances",
+				"da": "Stande"
+			}
+		},
+		{
+			"id": "counting",
+			"name": {
+				"en": "Counting",
+				"da": "Tælling"
+			}
+		}
+	],
+	"terms": [
+		{
+			"id": "taekwondo",
+			"hangul": "태권도",
+			"pronounced": "태꿘도",
+			"roman": "taekwondo",
+			"rr": "taegwondo",
+			"ipa": "tʰɛ.k͈wʌn.do",
+			"category": "basics",
+			"meaning": {
+				"en": "Taekwondo, \"the way of the foot and the fist\"",
+				"da": "Taekwondo, \"fodens og næves vej\""
+			},
+			"syllables": [
+				[
+					"t",
+					"ae"
+				],
+				[
+					"kk",
+					"wo",
+					"n"
+				],
+				[
+					"d-voiced",
+					"o"
+				]
+			],
+			"note": {
+				"en": "In standard Korean, 권 after 태 is said with a tense ㄲ: [태꿘도].",
+				"da": "På standardkoreansk udtales 권 efter 태 med et spændt ㄲ: [태꿘도]."
+			}
+		},
+		{
+			"id": "charyeot",
+			"hangul": "차렷",
+			"pronounced": "차렫",
+			"roman": "charyeot",
+			"rr": "charyeot",
+			"ipa": "tɕʰa.ɾjʌt̚",
+			"category": "commands",
+			"meaning": {
+				"en": "Attention!",
+				"da": "Ret! (giv agt)"
+			},
+			"syllables": [
+				[
+					"ch",
+					"a"
+				],
+				[
+					"r",
+					"yeo",
+					"t-final"
+				]
+			],
+			"note": {
+				"en": "A final ㅅ is said as an unreleased t: 렷 → [렫].",
+				"da": "Et ㅅ sidst i en stavelse udtales som et t, der ikke slippes: 렷 → [렫]."
+			}
+		},
+		{
+			"id": "gyeongnye",
+			"hangul": "경례",
+			"pronounced": "경녜",
+			"roman": "kyungye",
+			"rr": "gyeongnye",
+			"ipa": "kjʌŋ.nje",
+			"category": "commands",
+			"meaning": {
+				"en": "Bow",
+				"da": "Hils (buk)"
+			},
+			"syllables": [
+				[
+					"g",
+					"yeo",
+					"ng"
+				],
+				[
+					"n",
+					"ye"
+				]
+			],
+			"note": {
+				"en": "ㄹ after ㅇ is said as ㄴ: 경례 → [경녜].",
+				"da": "ㄹ efter ㅇ udtales som ㄴ: 경례 → [경녜]."
+			}
+		},
+		{
+			"id": "junbi",
+			"hangul": "준비",
+			"pronounced": "준비",
+			"roman": "junbi",
+			"rr": "junbi",
+			"ipa": "tɕun.bi",
+			"category": "commands",
+			"meaning": {
+				"en": "Ready",
+				"da": "Klar"
+			},
+			"syllables": [
+				[
+					"j",
+					"u",
+					"n"
+				],
+				[
+					"b-voiced",
+					"i"
+				]
+			]
+		},
+		{
+			"id": "sijak",
+			"hangul": "시작",
+			"pronounced": "시작",
+			"roman": "sijak",
+			"rr": "sijak",
+			"ipa": "ɕi.dʑak̚",
+			"category": "commands",
+			"meaning": {
+				"en": "Begin",
+				"da": "Begynd"
+			},
+			"syllables": [
+				[
+					"s-palatal",
+					"i"
+				],
+				[
+					"j-voiced",
+					"a",
+					"k-final"
+				]
+			],
+			"note": {
+				"en": "ㅅ before ㅣ moves towards \"sh\", and ㅈ between vowels becomes a voiced j.",
+				"da": "ㅅ før ㅣ lyder som \"sj\", og ㅈ mellem vokaler bliver stemt."
+			}
+		},
+		{
+			"id": "geuman",
+			"hangul": "그만",
+			"pronounced": "그만",
+			"roman": "keuman",
+			"rr": "geuman",
+			"ipa": "kɯ.man",
+			"category": "commands",
+			"meaning": {
+				"en": "Stop",
+				"da": "Stop"
+			},
+			"syllables": [
+				[
+					"g",
+					"eu"
+				],
+				[
+					"m",
+					"a",
+					"n"
+				]
+			]
+		},
+		{
+			"id": "baro",
+			"hangul": "바로",
+			"pronounced": "바로",
+			"roman": "baro",
+			"rr": "baro",
+			"ipa": "pa.ɾo",
+			"category": "commands",
+			"meaning": {
+				"en": "Return to ready stance",
+				"da": "Tilbage til klarstilling"
+			},
+			"syllables": [
+				[
+					"b",
+					"a"
+				],
+				[
+					"r",
+					"o"
+				]
+			]
+		},
+		{
+			"id": "swieo",
+			"hangul": "쉬어",
+			"pronounced": "쉬어",
+			"roman": "shio",
+			"rr": "swieo",
+			"ipa": "ɕɥi.ʌ",
+			"category": "commands",
+			"meaning": {
+				"en": "At ease",
+				"da": "Hvil"
+			},
+			"syllables": [
+				[
+					"s-palatal",
+					"wi"
+				],
+				[
+					"silent",
+					"eo"
+				]
+			],
+			"note": {
+				"en": "ㅅ before ㅟ moves towards \"sh\".",
+				"da": "ㅅ før ㅟ lyder som \"sj\"."
+			}
+		},
+		{
+			"id": "gihap",
+			"hangul": "기합",
+			"pronounced": "기합",
+			"roman": "kihap",
+			"rr": "gihap",
+			"ipa": "ki.hap̚",
+			"category": "basics",
+			"meaning": {
+				"en": "Spirit yell (kihap)",
+				"da": "Kampråb (kihap)"
+			},
+			"syllables": [
+				[
+					"g",
+					"i"
+				],
+				[
+					"h",
+					"a",
+					"p-final"
+				]
+			]
+		},
+		{
+			"id": "dojang",
+			"hangul": "도장",
+			"pronounced": "도장",
+			"roman": "dojang",
+			"rr": "dojang",
+			"ipa": "to.dʑaŋ",
+			"category": "basics",
+			"meaning": {
+				"en": "Training hall",
+				"da": "Træningssal"
+			},
+			"syllables": [
+				[
+					"d",
+					"o"
+				],
+				[
+					"j-voiced",
+					"a",
+					"ng"
+				]
+			]
+		},
+		{
+			"id": "dobok",
+			"hangul": "도복",
+			"pronounced": "도복",
+			"roman": "dobok",
+			"rr": "dobok",
+			"ipa": "to.bok̚",
+			"category": "basics",
+			"meaning": {
+				"en": "Uniform",
+				"da": "Dragt"
+			},
+			"syllables": [
+				[
+					"d",
+					"o"
+				],
+				[
+					"b-voiced",
+					"o",
+					"k-final"
+				]
+			]
+		},
+		{
+			"id": "tti",
+			"hangul": "띠",
+			"pronounced": "띠",
+			"roman": "tti",
+			"rr": "tti",
+			"ipa": "t͈i",
+			"category": "basics",
+			"meaning": {
+				"en": "Belt",
+				"da": "Bælte"
+			},
+			"syllables": [
+				[
+					"tt",
+					"i"
+				]
+			]
+		},
+		{
+			"id": "sabeomnim",
+			"hangul": "사범님",
+			"pronounced": "사범님",
+			"roman": "sabumnim",
+			"rr": "sabeomnim",
+			"ipa": "sa.bʌm.nim",
+			"category": "basics",
+			"meaning": {
+				"en": "Instructor (master)",
+				"da": "Instruktør (mester)"
+			},
+			"syllables": [
+				[
+					"s",
+					"a"
+				],
+				[
+					"b-voiced",
+					"eo",
+					"m"
+				],
+				[
+					"n",
+					"i",
+					"m"
+				]
+			]
+		},
+		{
+			"id": "gamsahamnida",
+			"hangul": "감사합니다",
+			"pronounced": "감사함니다",
+			"roman": "kamsahamnida",
+			"rr": "gamsahamnida",
+			"ipa": "kam.sa.ham.ni.da",
+			"category": "basics",
+			"meaning": {
+				"en": "Thank you",
+				"da": "Tak"
+			},
+			"syllables": [
+				[
+					"g",
+					"a",
+					"m"
+				],
+				[
+					"s",
+					"a"
+				],
+				[
+					"h",
+					"a",
+					"m"
+				],
+				[
+					"n",
+					"i"
+				],
+				[
+					"d-voiced",
+					"a"
+				]
+			],
+			"note": {
+				"en": "ㅂ before ㄴ is said as ㅁ: 합니다 → [함니다].",
+				"da": "ㅂ før ㄴ udtales som ㅁ: 합니다 → [함니다]."
+			}
+		},
+		{
+			"id": "apchagi",
+			"hangul": "앞차기",
+			"pronounced": "압차기",
+			"roman": "ap chagi",
+			"rr": "apchagi",
+			"ipa": "ap̚.tɕʰa.gi",
+			"category": "techniques",
+			"meaning": {
+				"en": "Front kick",
+				"da": "Frontspark"
+			},
+			"syllables": [
+				[
+					"silent",
+					"a",
+					"p-final"
+				],
+				[
+					"ch",
+					"a"
+				],
+				[
+					"g-voiced",
+					"i"
+				]
+			],
+			"note": {
+				"en": "A final ㅍ is said as an unreleased p: 앞 → [압].",
+				"da": "Et ㅍ sidst i en stavelse udtales som et p, der ikke slippes: 앞 → [압]."
+			}
+		},
+		{
+			"id": "dollyeochagi",
+			"hangul": "돌려차기",
+			"pronounced": "돌려차기",
+			"roman": "dollyo chagi",
+			"rr": "dollyeochagi",
+			"ipa": "tol.ljʌ.tɕʰa.gi",
+			"category": "techniques",
+			"meaning": {
+				"en": "Roundhouse kick",
+				"da": "Rundspark"
+			},
+			"syllables": [
+				[
+					"d",
+					"o",
+					"l"
+				],
+				[
+					"l",
+					"yeo"
+				],
+				[
+					"ch",
+					"a"
+				],
+				[
+					"g-voiced",
+					"i"
+				]
+			],
+			"note": {
+				"en": "ㄹ followed by ㄹ is said as a long, clear l: [돌려] = dol-lyeo.",
+				"da": "ㄹ efterfulgt af ㄹ udtales som et langt, klart l: [돌려] = dol-lyeo."
+			}
+		},
+		{
+			"id": "yeopchagi",
+			"hangul": "옆차기",
+			"pronounced": "엽차기",
+			"roman": "yeop chagi",
+			"rr": "yeopchagi",
+			"ipa": "jʌp̚.tɕʰa.gi",
+			"category": "techniques",
+			"meaning": {
+				"en": "Side kick",
+				"da": "Sidespark"
+			},
+			"syllables": [
+				[
+					"silent",
+					"yeo",
+					"p-final"
+				],
+				[
+					"ch",
+					"a"
+				],
+				[
+					"g-voiced",
+					"i"
+				]
+			],
+			"note": {
+				"en": "A final ㅍ is said as an unreleased p: 옆 → [엽].",
+				"da": "Et ㅍ sidst i en stavelse udtales som et p, der ikke slippes: 옆 → [엽]."
+			}
+		},
+		{
+			"id": "dwichagi",
+			"hangul": "뒤차기",
+			"pronounced": "뒤차기",
+			"roman": "dwi chagi",
+			"rr": "dwichagi",
+			"ipa": "tɥi.tɕʰa.gi",
+			"category": "techniques",
+			"meaning": {
+				"en": "Back kick",
+				"da": "Bagspark"
+			},
+			"syllables": [
+				[
+					"d",
+					"wi"
+				],
+				[
+					"ch",
+					"a"
+				],
+				[
+					"g-voiced",
+					"i"
+				]
+			]
+		},
+		{
+			"id": "naeryeochagi",
+			"hangul": "내려차기",
+			"pronounced": "내려차기",
+			"roman": "naeryo chagi",
+			"rr": "naeryeochagi",
+			"ipa": "nɛ.ɾjʌ.tɕʰa.gi",
+			"category": "techniques",
+			"meaning": {
+				"en": "Axe kick",
+				"da": "Øksespark"
+			},
+			"syllables": [
+				[
+					"n",
+					"ae"
+				],
+				[
+					"r",
+					"yeo"
+				],
+				[
+					"ch",
+					"a"
+				],
+				[
+					"g-voiced",
+					"i"
+				]
+			]
+		},
+		{
+			"id": "makgi",
+			"hangul": "막기",
+			"pronounced": "막끼",
+			"roman": "makki",
+			"rr": "makgi",
+			"ipa": "mak̚.k͈i",
+			"category": "techniques",
+			"meaning": {
+				"en": "Block",
+				"da": "Blokering"
+			},
+			"syllables": [
+				[
+					"m",
+					"a",
+					"k-final"
+				],
+				[
+					"kk",
+					"i"
+				]
+			],
+			"note": {
+				"en": "ㄱ after a final ㄱ becomes tense: 막기 → [막끼]. That is why it is often written \"makki\".",
+				"da": "ㄱ efter et afsluttende ㄱ bliver spændt: 막기 → [막끼]. Derfor skrives det ofte \"makki\"."
+			}
+		},
+		{
+			"id": "araemakgi",
+			"hangul": "아래막기",
+			"pronounced": "아래막끼",
+			"roman": "arae makki",
+			"rr": "araemakgi",
+			"ipa": "a.ɾɛ.mak̚.k͈i",
+			"category": "techniques",
+			"meaning": {
+				"en": "Low block",
+				"da": "Lav blokering"
+			},
+			"syllables": [
+				[
+					"silent",
+					"a"
+				],
+				[
+					"r",
+					"ae"
+				],
+				[
+					"m",
+					"a",
+					"k-final"
+				],
+				[
+					"kk",
+					"i"
+				]
+			],
+			"note": {
+				"en": "ㄱ after a final ㄱ becomes tense: 막기 → [막끼].",
+				"da": "ㄱ efter et afsluttende ㄱ bliver spændt: 막기 → [막끼]."
+			}
+		},
+		{
+			"id": "jireugi",
+			"hangul": "지르기",
+			"pronounced": "지르기",
+			"roman": "jireugi",
+			"rr": "jireugi",
+			"ipa": "tɕi.ɾɯ.gi",
+			"category": "techniques",
+			"meaning": {
+				"en": "Punch",
+				"da": "Slag"
+			},
+			"syllables": [
+				[
+					"j",
+					"i"
+				],
+				[
+					"r",
+					"eu"
+				],
+				[
+					"g-voiced",
+					"i"
+				]
+			]
+		},
+		{
+			"id": "momtong",
+			"hangul": "몸통",
+			"pronounced": "몸통",
+			"roman": "momtong",
+			"rr": "momtong",
+			"ipa": "mom.tʰoŋ",
+			"category": "techniques",
+			"meaning": {
+				"en": "Trunk (middle section)",
+				"da": "Krop (midtersektion)"
+			},
+			"syllables": [
+				[
+					"m",
+					"o",
+					"m"
+				],
+				[
+					"t",
+					"o",
+					"ng"
+				]
+			]
+		},
+		{
+			"id": "eolgul",
+			"hangul": "얼굴",
+			"pronounced": "얼굴",
+			"roman": "eolgul",
+			"rr": "eolgul",
+			"ipa": "ʌl.gul",
+			"category": "techniques",
+			"meaning": {
+				"en": "Face (high section)",
+				"da": "Ansigt (høj sektion)"
+			},
+			"syllables": [
+				[
+					"silent",
+					"eo",
+					"l"
+				],
+				[
+					"g-voiced",
+					"u",
+					"l"
+				]
+			]
+		},
+		{
+			"id": "apgubi",
+			"hangul": "앞굽이",
+			"pronounced": "압꾸비",
+			"roman": "ap kubi",
+			"rr": "apgubi",
+			"ipa": "ap̚.k͈u.bi",
+			"category": "stances",
+			"meaning": {
+				"en": "Front stance (long)",
+				"da": "Lang frontstilling"
+			},
+			"syllables": [
+				[
+					"silent",
+					"a",
+					"p-final"
+				],
+				[
+					"kk",
+					"u"
+				],
+				[
+					"b-voiced",
+					"i"
+				]
+			],
+			"note": {
+				"en": "앞 → [압], then ㄱ after it becomes tense (꾸), and ㅂ moves on to the silent ㅇ of 이: [압꾸비].",
+				"da": "앞 → [압], ㄱ bagefter bliver spændt (꾸), og ㅂ flytter over på det stumme ㅇ i 이: [압꾸비]."
+			}
+		},
+		{
+			"id": "juchumseogi",
+			"hangul": "주춤서기",
+			"pronounced": "주춤서기",
+			"roman": "juchum seogi",
+			"rr": "juchumseogi",
+			"ipa": "tɕu.tɕʰum.sʌ.gi",
+			"category": "stances",
+			"meaning": {
+				"en": "Horse-riding stance",
+				"da": "Hestestand"
+			},
+			"syllables": [
+				[
+					"j",
+					"u"
+				],
+				[
+					"ch",
+					"u",
+					"m"
+				],
+				[
+					"s",
+					"eo"
+				],
+				[
+					"g-voiced",
+					"i"
+				]
+			]
+		},
+		{
+			"id": "pumsae",
+			"hangul": "품새",
+			"pronounced": "품새",
+			"roman": "poomsae",
+			"rr": "pumsae",
+			"ipa": "pʰum.sɛ",
+			"category": "basics",
+			"meaning": {
+				"en": "Forms (set patterns of movements)",
+				"da": "Mønstre (faste serier af teknikker)"
+			},
+			"syllables": [
+				[
+					"p",
+					"u",
+					"m"
+				],
+				[
+					"s",
+					"ae"
+				]
+			]
+		},
+		{
+			"id": "gyeorugi",
+			"hangul": "겨루기",
+			"pronounced": "겨루기",
+			"roman": "kyorugi",
+			"rr": "gyeorugi",
+			"ipa": "kjʌ.ɾu.gi",
+			"category": "basics",
+			"meaning": {
+				"en": "Sparring",
+				"da": "Kamp (sparring)"
+			},
+			"syllables": [
+				[
+					"g",
+					"yeo"
+				],
+				[
+					"r",
+					"u"
+				],
+				[
+					"g-voiced",
+					"i"
+				]
+			]
+		},
+		{
+			"id": "taegeuk",
+			"hangul": "태극",
+			"pronounced": "태극",
+			"roman": "taegeuk",
+			"rr": "taegeuk",
+			"ipa": "tʰɛ.gɯk̚",
+			"category": "basics",
+			"meaning": {
+				"en": "Taegeuk, \"the great ultimate\", name of the beginner poomsae",
+				"da": "Taegeuk, \"det store ultimative\", navnet på begynder-poomsae"
+			},
+			"syllables": [
+				[
+					"t",
+					"ae"
+				],
+				[
+					"g-voiced",
+					"eu",
+					"k-final"
+				]
+			]
+		},
+		{
+			"id": "hana",
+			"hangul": "하나",
+			"pronounced": "하나",
+			"roman": "hana",
+			"rr": "hana",
+			"ipa": "ha.na",
+			"category": "counting",
+			"meaning": {
+				"en": "One",
+				"da": "En"
+			},
+			"syllables": [
+				[
+					"h",
+					"a"
+				],
+				[
+					"n",
+					"a"
+				]
+			]
+		},
+		{
+			"id": "dul",
+			"hangul": "둘",
+			"pronounced": "둘",
+			"roman": "dul",
+			"rr": "dul",
+			"ipa": "tul",
+			"category": "counting",
+			"meaning": {
+				"en": "Two",
+				"da": "To"
+			},
+			"syllables": [
+				[
+					"d",
+					"u",
+					"l"
+				]
+			]
+		},
+		{
+			"id": "set",
+			"hangul": "셋",
+			"pronounced": "섿",
+			"roman": "set",
+			"rr": "set",
+			"ipa": "set̚",
+			"category": "counting",
+			"meaning": {
+				"en": "Three",
+				"da": "Tre"
+			},
+			"syllables": [
+				[
+					"s",
+					"e",
+					"t-final"
+				]
+			],
+			"note": {
+				"en": "A final ㅅ is said as an unreleased t: 셋 → [섿].",
+				"da": "Et ㅅ sidst i en stavelse udtales som et t, der ikke slippes: 셋 → [섿]."
+			}
+		},
+		{
+			"id": "net",
+			"hangul": "넷",
+			"pronounced": "넫",
+			"roman": "net",
+			"rr": "net",
+			"ipa": "net̚",
+			"category": "counting",
+			"meaning": {
+				"en": "Four",
+				"da": "Fire"
+			},
+			"syllables": [
+				[
+					"n",
+					"e",
+					"t-final"
+				]
+			],
+			"note": {
+				"en": "A final ㅅ is said as an unreleased t: 넷 → [넫].",
+				"da": "Et ㅅ sidst i en stavelse udtales som et t, der ikke slippes: 넷 → [넫]."
+			}
+		},
+		{
+			"id": "daseot",
+			"hangul": "다섯",
+			"pronounced": "다섣",
+			"roman": "daseot",
+			"rr": "daseot",
+			"ipa": "ta.sʌt̚",
+			"category": "counting",
+			"meaning": {
+				"en": "Five",
+				"da": "Fem"
+			},
+			"syllables": [
+				[
+					"d",
+					"a"
+				],
+				[
+					"s",
+					"eo",
+					"t-final"
+				]
+			],
+			"note": {
+				"en": "A final ㅅ is said as an unreleased t: 섯 → [섣].",
+				"da": "Et ㅅ sidst i en stavelse udtales som et t, der ikke slippes: 섯 → [섣]."
+			}
+		},
+		{
+			"id": "yeoseot",
+			"hangul": "여섯",
+			"pronounced": "여섣",
+			"roman": "yeoseot",
+			"rr": "yeoseot",
+			"ipa": "jʌ.sʌt̚",
+			"category": "counting",
+			"meaning": {
+				"en": "Six",
+				"da": "Seks"
+			},
+			"syllables": [
+				[
+					"silent",
+					"yeo"
+				],
+				[
+					"s",
+					"eo",
+					"t-final"
+				]
+			],
+			"note": {
+				"en": "A final ㅅ is said as an unreleased t: 섯 → [섣].",
+				"da": "Et ㅅ sidst i en stavelse udtales som et t, der ikke slippes: 섯 → [섣]."
+			}
+		},
+		{
+			"id": "ilgop",
+			"hangul": "일곱",
+			"pronounced": "일곱",
+			"roman": "ilgop",
+			"rr": "ilgop",
+			"ipa": "il.gop̚",
+			"category": "counting",
+			"meaning": {
+				"en": "Seven",
+				"da": "Syv"
+			},
+			"syllables": [
+				[
+					"silent",
+					"i",
+					"l"
+				],
+				[
+					"g-voiced",
+					"o",
+					"p-final"
+				]
+			]
+		},
+		{
+			"id": "yeodeol",
+			"hangul": "여덟",
+			"pronounced": "여덜",
+			"roman": "yeodeol",
+			"rr": "yeodeol",
+			"ipa": "jʌ.dʌl",
+			"category": "counting",
+			"meaning": {
+				"en": "Eight",
+				"da": "Otte"
+			},
+			"syllables": [
+				[
+					"silent",
+					"yeo"
+				],
+				[
+					"d-voiced",
+					"eo",
+					"l"
+				]
+			],
+			"note": {
+				"en": "Of the double final ㄼ only ㄹ is said: 덟 → [덜].",
+				"da": "Af det dobbelte ㄼ udtales kun ㄹ: 덟 → [덜]."
+			}
+		},
+		{
+			"id": "ahop",
+			"hangul": "아홉",
+			"pronounced": "아홉",
+			"roman": "ahop",
+			"rr": "ahop",
+			"ipa": "a.hop̚",
+			"category": "counting",
+			"meaning": {
+				"en": "Nine",
+				"da": "Ni"
+			},
+			"syllables": [
+				[
+					"silent",
+					"a"
+				],
+				[
+					"h",
+					"o",
+					"p-final"
+				]
+			]
+		},
+		{
+			"id": "yeol",
+			"hangul": "열",
+			"pronounced": "열",
+			"roman": "yeol",
+			"rr": "yeol",
+			"ipa": "jʌl",
+			"category": "counting",
+			"meaning": {
+				"en": "Ten",
+				"da": "Ti"
+			},
+			"syllables": [
+				[
+					"silent",
+					"yeo",
+					"l"
+				]
+			]
+		}
+	]
+}

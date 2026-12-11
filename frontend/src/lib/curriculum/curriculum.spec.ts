@@ -1,0 +1,73 @@
+import { describe, expect, it } from 'vitest';
+import { categories, getSound, LANGS, parseExample, sounds, terms } from './index';
+import { decompose, isSyllable } from './hangul';
+
+describe('hangul', () => {
+	it('decomposes syllables', () => {
+		expect(decompose('태')).toEqual(['ㅌ', 'ㅐ']);
+		expect(decompose('꿘')).toEqual(['ㄲ', 'ㅝ', 'ㄴ']);
+		expect(decompose('덟')).toEqual(['ㄷ', 'ㅓ', 'ㄼ']);
+	});
+});
+
+describe('sounds', () => {
+	it('have unique ids', () => {
+		expect(new Set(sounds.map((s) => s.id)).size).toBe(sounds.length);
+	});
+
+	it.each(sounds.map((s) => [s.id, s] as const))('%s has a valid example in every language', (_, s) => {
+		for (const lang of LANGS) {
+			const ex = s.examples[lang];
+			expect(ex, `${s.id}/${lang}`).toBeDefined();
+			if (ex.word) {
+				expect(parseExample(ex.word).some((p) => p.match), `${s.id}/${lang} highlights letters`).toBe(true);
+			} else {
+				// No example word: there must be a tip explaining how to make the sound.
+				expect(ex.tip.length, `${s.id}/${lang} tip`).toBeGreaterThan(10);
+			}
+		}
+	});
+
+	it('demonstrate their own letter in the spoken sample', () => {
+		for (const s of sounds) {
+			const letters = [...s.sample].flatMap((ch) => decompose(ch));
+			expect(letters, s.id).toContain(s.jamo);
+		}
+	});
+});
+
+describe('terms', () => {
+	it('have unique ids and known categories', () => {
+		expect(new Set(terms.map((t) => t.id)).size).toBe(terms.length);
+		const ids = new Set(categories.map((c) => c.id));
+		for (const t of terms) expect(ids.has(t.category), t.id).toBe(true);
+	});
+
+	it.each(terms.map((t) => [t.id, t] as const))('%s maps every pronounced letter to a sound', (_, t) => {
+		const written = [...t.hangul];
+		const pronounced = [...t.pronounced];
+		expect(written.every(isSyllable)).toBe(true);
+		expect(pronounced.length).toBe(written.length);
+		expect(t.syllables.length).toBe(pronounced.length);
+		expect(t.ipa.split('.').length).toBe(pronounced.length);
+
+		pronounced.forEach((syl, i) => {
+			const letters = decompose(syl);
+			const mapped = t.syllables[i].map((id) => getSound(id).jamo);
+			expect(mapped, `${t.id} syllable ${syl}`).toEqual(letters);
+		});
+	});
+
+	it.each(terms.map((t) => [t.id, t] as const))('%s has meanings in every language', (_, t) => {
+		for (const lang of LANGS) expect(t.meaning[lang].length).toBeGreaterThan(0);
+		if (t.note) for (const lang of LANGS) expect(t.note[lang].length).toBeGreaterThan(0);
+		if (t.hangul !== t.pronounced) expect(t.note, `${t.id} explains its sound change`).toBeDefined();
+	});
+
+	it('use the IPA of their sounds', () => {
+		for (const t of terms) {
+			const fromSounds = t.syllables.map((s) => s.map((id) => getSound(id).ipa).join('')).join('.');
+			expect(fromSounds, t.id).toBe(t.ipa);
+		}
+	});
+});
