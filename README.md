@@ -52,6 +52,10 @@ As for ideas there currently are following user journeys:
     - **[PromotionTest]** Manage Promotion Tests: Manage the promotion tests available in the system.
     - **[Instructor]** Manage (CRUD) Taekwondo Clubs: Manage Taekwondo clubs.
 
+## Tech stack
+
+TaeQuest is designed AI-native: a Python backend (FastAPI, Pydantic, SQLAlchemy, uv, Ruff, ty) with a worker for AI jobs, a TypeScript frontend (SvelteKit recommended) using a client generated from the OpenAPI spec, and PostgreSQL with pgvector. See [docs/architecture.md](docs/architecture.md) for details.
+
 ## Table of Contents
 
 - [Installation](#installation)
