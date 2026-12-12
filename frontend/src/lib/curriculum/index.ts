@@ -24,6 +24,9 @@ export function getTerm(id: string): Term | undefined {
 /** Kup grades in the DTaF pensum, from first to last. */
 export const GRADES = [10, 9, 8, 7, 6, 5, 4, 3, 2, 1];
 
+/** Dan grades in the DTaF black-belt pensum. */
+export const DANS = [1, 2, 3, 4, 5, 6];
+
 /**
  * Terms in the pensum for exactly the given kup grade, e.g. grade 8 gives
  * only what is new for 8. kup. `null` means all terms.

@@ -28,6 +28,7 @@ Danish is a good fit for Korean plain consonants: Danish b, d, g at the start of
 | `meaning`, `note` | English and Danish text; `note` explains any sound change |
 | `audio` | optional recorded clip under `frontend/static/` |
 | `grade` | kup grade (10 to 1) at which the DTaF pensum introduces the term |
+| `dan` | dan grade (1 to 6) at which the DTaF black-belt pensum introduces the term |
 | `dtaf` | the DTaF pensum's own spelling, when it differs from `roman` |
 | `verify` | set when an instructor should confirm the Hangul or pronunciation; says what to check |
 
@@ -39,7 +40,7 @@ No recordings are included yet. Playback uses the device's Korean (`ko-KR`) spee
 
 ## DTaF pensum
 
-`grade` follows Dansk Taekwondo Forbund's kup pensum (T-Pensum, updated 3 January 2018, from taekwondo.dk). The pensum spells Korean by ear in Latin letters and has no Hangul, so the Hangul comes from the Kukkiwon names for each technique, and `roman` keeps DTaF's spelling so students recognise it. The app's grade picker shows only the terms for the chosen kup, one grade at a time.
+`grade` follows Dansk Taekwondo Forbund's kup pensum (T-Pensum, updated 3 January 2018, from taekwondo.dk). The pensum spells Korean by ear in Latin letters and has no Hangul, so the Hangul comes from the Kukkiwon names for each technique, and `roman` keeps DTaF's spelling so students recognise it. The app's grade picker shows everything up to and including the chosen kup. `dan` follows the black-belt pensum (P-Pensum, updated 18 March 2013) in the same way; its written theory test, board breaking and course requirements are not terms and are left out.
 
 Terms where the Hangul or pronunciation is a judgement call carry `verify`, and the app marks them for an instructor to check. Terms we could not identify with confidence are left out (for example "Toga-nim", "Jijjigki" and "Na-chooeo-seogi").
 

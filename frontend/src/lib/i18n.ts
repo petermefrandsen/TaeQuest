@@ -6,7 +6,8 @@ const strings = {
 		da: 'Træn din taekwondo-teori: hør koreansk, og lær hvordan hver lyd svarer til en lyd, du allerede kender.'
 	},
 	navLearn: { en: 'Terms', da: 'Begreber' },
-	navSounds: { en: 'Sounds', da: 'Lyde' },
+	navHangul: { en: 'Hangul', da: 'Hangul' },
+	hangulTitle: { en: 'Hangul, the Korean alphabet', da: 'Hangul, det koreanske alfabet' },
 	navQuiz: { en: 'Quiz', da: 'Quiz' },
 	language: { en: 'Language', da: 'Sprog' },
 	play: { en: 'Play', da: 'Afspil' },
@@ -22,9 +23,9 @@ const strings = {
 	back: { en: 'All terms', da: 'Alle begreber' },
 	vowels: { en: 'Vowels', da: 'Vokaler' },
 	consonants: { en: 'Consonants', da: 'Konsonanter' },
-	soundsIntro: {
-		en: 'Every Korean sound used in the terms, with the closest match in English. Tap a card to hear it.',
-		da: 'Alle koreanske lyde, der bruges i begreberne, med den nærmeste danske lyd. Tryk på et kort for at høre det.'
+	hangulIntro: {
+		en: 'Every Korean letter used in the terms, with the closest sound in English. Tap a card to hear it.',
+		da: 'Alle koreanske bogstaver, der bruges i begreberne, med den nærmeste danske lyd. Tryk på et kort for at høre det.'
 	},
 	learnIntro: {
 		en: 'Pick a term to hear it and see how each sound is made.',
@@ -38,6 +39,7 @@ const strings = {
 	correct: { en: 'Correct!', da: 'Rigtigt!' },
 	wrong: { en: 'Not quite. The answer is', da: 'Ikke helt. Svaret er' },
 	next: { en: 'Next', da: 'Næste' },
+	quizChange: { en: 'Change quiz', da: 'Skift quiz' },
 	score: { en: 'Score', da: 'Point' },
 	start: { en: 'Start', da: 'Start' },
 	noVoice: {

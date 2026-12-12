@@ -46,6 +46,8 @@ export interface Term {
 	audio?: string;
 	/** Kup grade (10 to 1) at which the DTaF pensum introduces the term. */
 	grade?: number;
+	/** Dan grade (1 to 6) at which the DTaF black-belt pensum introduces the term. */
+	dan?: number;
 	/** Spelling in the DTaF pensum, when it differs from `roman`. */
 	dtaf?: string;
 	/** Set when an instructor should confirm the Hangul or pronunciation; says what to check. */

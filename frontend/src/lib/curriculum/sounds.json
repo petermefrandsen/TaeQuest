@@ -93,6 +93,13 @@
 			}
 		},
 		{
+			"id": "wa", "jamo": "ㅘ", "kind": "vowel", "ipa": "wa", "roman": "wa", "sample": "와",
+			"examples": {
+				"en": { "word": "[wa]sabi", "approx": false, "tip": "w + ㅏ, said quickly as one sound." },
+				"da": { "word": "[wa]sabi", "approx": true, "tip": "Et hurtigt \"u\", der glider over i a'et fra \"tak\"." }
+			}
+		},
+		{
 			"id": "wo", "jamo": "ㅝ", "kind": "vowel", "ipa": "wʌ", "roman": "wo", "sample": "워",
 			"examples": {
 				"en": { "word": "[wo]nder", "approx": false, "tip": "w + ㅓ." },
