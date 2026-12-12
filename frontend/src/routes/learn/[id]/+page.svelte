@@ -35,6 +35,10 @@
 			<dt>{t(settings.lang, 'grade')}</dt>
 			<dd>{t(settings.lang, 'gradeKup', { n: String(term.grade) })}</dd>
 		{/if}
+		{#if term.dan}
+			<dt>{t(settings.lang, 'grade')}</dt>
+			<dd>{t(settings.lang, 'gradeDan', { n: String(term.dan) })}</dd>
+		{/if}
 	</dl>
 	{#if term.note}<p class="note">{term.note[settings.lang]}</p>{/if}
 	{#if term.verify}

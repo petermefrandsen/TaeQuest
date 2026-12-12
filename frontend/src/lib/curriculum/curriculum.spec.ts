@@ -1,5 +1,18 @@
 import { describe, expect, it } from 'vitest';
-import { categories, DANS, getSound, GRADES, LANGS, parseExample, pronouncedSyllables, sounds, terms, termsUpToGrade } from './index';
+import {
+	categories,
+	DANS,
+	getSound,
+	GRADE_KEYS,
+	GRADES,
+	isGradeKey,
+	LANGS,
+	parseExample,
+	pronouncedSyllables,
+	sounds,
+	terms,
+	termsInGrade
+} from './index';
 import { decompose, isSyllable } from './hangul';
 
 describe('hangul', () => {
@@ -78,13 +91,31 @@ describe('terms', () => {
 });
 
 describe('grades', () => {
-	it('filter terms cumulatively', () => {
-		const tenth = termsUpToGrade(10);
-		const eighth = termsUpToGrade(8);
+	it('filter terms to one grade at a time', () => {
+		const tenth = termsInGrade('kup-10');
+		const eighth = termsInGrade('kup-8');
 		expect(tenth.length).toBeGreaterThan(0);
-		expect(eighth.length).toBeGreaterThan(tenth.length);
-		expect(tenth.every((t) => eighth.includes(t))).toBe(true);
-		expect(termsUpToGrade(null)).toBe(terms);
+		expect(eighth.length).toBeGreaterThan(0);
+		expect(tenth.every((t) => t.grade === 10)).toBe(true);
+		expect(eighth.every((t) => t.grade === 8)).toBe(true);
+		expect(tenth.some((t) => eighth.includes(t))).toBe(false);
+		expect(termsInGrade(null)).toBe(terms);
+	});
+
+	it('give each dan grade its own view', () => {
+		for (const d of DANS) {
+			const own = termsInGrade(`dan-${d}`);
+			expect(own.length, `${d}. dan`).toBeGreaterThan(0);
+			expect(own.every((t) => t.dan === d)).toBe(true);
+		}
+	});
+
+	it('know every kup and dan grade key', () => {
+		expect(GRADE_KEYS).toHaveLength(GRADES.length + DANS.length);
+		expect(isGradeKey('kup-8')).toBe(true);
+		expect(isGradeKey('dan-6')).toBe(true);
+		expect(isGradeKey('dan-7')).toBe(false);
+		expect(isGradeKey('8')).toBe(false);
 	});
 
 	it('cover every grade of the pensum', () => {
