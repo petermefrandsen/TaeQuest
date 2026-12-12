@@ -7,6 +7,7 @@
 	import Example from '#lib/components/Example.svelte';
 	import PlayButton from '#lib/components/PlayButton.svelte';
 	import GradePicker from '#lib/components/GradePicker.svelte';
+	import PensumScope from '#lib/components/PensumScope.svelte';
 
 	const modes: { id: QuizMode; key: 'quizListen' | 'quizRead' | 'quizSound' }[] = [
 		{ id: 'listen', key: 'quizListen' },
@@ -22,7 +23,7 @@
 	function next() {
 		if (!mode) return;
 		picked = null;
-		question = makeQuestion(mode, settings.lang, Math.random, settings.grade);
+		question = makeQuestion(mode, settings.lang, Math.random, settings.grade, settings.upTo);
 		if (mode === 'listen') say(question.term.hangul, { audio: question.term.audio });
 	}
 
@@ -57,6 +58,7 @@
 	<h1>{t(settings.lang, 'navQuiz')}</h1>
 
 	<GradePicker />
+	{#if settings.grade}<PensumScope grade={settings.grade} />{/if}
 
 	<p class="muted">{t(settings.lang, 'quizIntro')}</p>
 

@@ -1,4 +1,4 @@
-import { categories, getSound, plainExample, sounds, terms, termsInGrade } from './curriculum';
+import { categories, getSound, plainExample, sounds, terms, termsInGrade, termsUpToGrade } from './curriculum';
 import type { GradeKey, Lang, Sound, Term } from './curriculum';
 
 export type QuizMode = 'listen' | 'read' | 'sound';
@@ -110,9 +110,18 @@ function soundQuestion(lang: Lang, rand: Random, pool: Term[]): Question {
 	};
 }
 
-/** `grade` limits questions to the pensum for exactly that grade; `null` uses every term. */
-export function makeQuestion(mode: QuizMode, lang: Lang, rand: Random = Math.random, grade: GradeKey | null = null): Question {
-	const pool = termsInGrade(grade);
+/**
+ * `grade` limits questions to the pensum for exactly that grade, or with
+ * `upTo` to every grade from 10. kup up to and including it; `null` uses every term.
+ */
+export function makeQuestion(
+	mode: QuizMode,
+	lang: Lang,
+	rand: Random = Math.random,
+	grade: GradeKey | null = null,
+	upTo = false
+): Question {
+	const pool = upTo ? termsUpToGrade(grade) : termsInGrade(grade);
 	return mode === 'sound' ? soundQuestion(lang, rand, pool) : termQuestion(mode, lang, rand, pool);
 }
 

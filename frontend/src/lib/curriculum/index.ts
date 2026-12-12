@@ -53,6 +53,31 @@ export function termsInGrade(grade: GradeKey | null, list: Term[] = terms): Term
 	return list.filter((t) => (kind === 'kup' ? t.grade === n : t.dan === n));
 }
 
+/** Where a term enters the pensum: its kup grade, else its dan grade. */
+function gradeIndex(t: Term): number {
+	const keys: string[] = GRADE_KEYS;
+	if (t.grade !== undefined) return keys.indexOf(`kup-${t.grade}`);
+	if (t.dan !== undefined) return keys.indexOf(`dan-${t.dan}`);
+	return -1;
+}
+
+/**
+ * Terms in the pensum from 10. kup up to and including the given grade, e.g.
+ * "kup-5" gives 10. to 5. kup, and "dan-2" gives every kup grade plus 1. and
+ * 2. dan. `null` means all terms.
+ */
+export function termsUpToGrade(grade: GradeKey | null, list: Term[] = terms): Term[] {
+	if (grade === null) return list;
+	const last = GRADE_KEYS.indexOf(grade);
+	return list.filter((t) => {
+		const i = gradeIndex(t);
+		return i !== -1 && i <= last;
+	});
+}
+
+/** The first grade of the pensum, where "up to" and "only" are the same. */
+export const FIRST_GRADE: GradeKey = GRADE_KEYS[0];
+
 export function termsInCategory(category: string, grade: GradeKey | null = null): Term[] {
 	return termsInGrade(grade).filter((t) => t.category === category);
 }

@@ -1,4 +1,5 @@
-import type { Lang } from './curriculum';
+import { parseGradeKey } from './curriculum';
+import type { GradeKey, Lang } from './curriculum';
 
 const strings = {
 	appTagline: {
@@ -56,6 +57,11 @@ const strings = {
 	gradeAll: { en: 'All terms', da: 'Alle begreber' },
 	gradeKup: { en: 'Kup {n}', da: '{n}. kup' },
 	gradeDan: { en: 'Dan {n}', da: '{n}. dan' },
+	gradeOnly: { en: 'Only {grade}', da: 'Kun {grade}' },
+	gradeUpTo: { en: '{first} up to and including {grade}', da: '{first} til og med {grade}' },
+	gradeRangeKup: { en: 'Kup 10–{n}', da: '10.–{n}. kup' },
+	gradeRangeDan: { en: 'Kup 10–Dan {n}', da: '10. kup–{n}. dan' },
+	gradeScope: { en: 'Which pensum to quiz', da: 'Hvilket pensum der spørges i' },
 	gradeGroupKup: { en: 'Kup grades', da: 'Kup-grader' },
 	gradeGroupDan: { en: 'Dan grades', da: 'Dan-grader' },
 	grade: { en: 'Pensum', da: 'Pensum' },
@@ -67,6 +73,18 @@ export type StringKey = keyof typeof strings;
 
 export function t(lang: Lang, key: StringKey, vars: Record<string, string> = {}): string {
 	return strings[key][lang].replace(/\{(\w+)\}/g, (_, k: string) => vars[k] ?? '');
+}
+
+/** Short label for 10. kup up to a grade: "Kup 10–5" / "10.–5. kup". */
+export function gradeRange(lang: Lang, grade: GradeKey): string {
+	const { kind, n } = parseGradeKey(grade);
+	return t(lang, kind === 'kup' ? 'gradeRangeKup' : 'gradeRangeDan', { n: String(n) });
+}
+
+/** "Kup 5" / "5. kup", "Dan 2" / "2. dan". */
+export function gradeName(lang: Lang, grade: GradeKey): string {
+	const { kind, n } = parseGradeKey(grade);
+	return t(lang, kind === 'kup' ? 'gradeKup' : 'gradeDan', { n: String(n) });
 }
 
 const contexts: Record<string, Record<Lang, string>> = {
