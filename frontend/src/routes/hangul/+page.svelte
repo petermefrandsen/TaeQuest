@@ -11,10 +11,10 @@
 	] as const;
 </script>
 
-<svelte:head><title>{t(settings.lang, 'navSounds')} · TaeQuest</title></svelte:head>
+<svelte:head><title>{t(settings.lang, 'navHangul')} · TaeQuest</title></svelte:head>
 
-<h1>{t(settings.lang, 'navSounds')}</h1>
-<p class="muted">{t(settings.lang, 'soundsIntro')}</p>
+<h1>{t(settings.lang, 'hangulTitle')}</h1>
+<p class="muted">{t(settings.lang, 'hangulIntro')}</p>
 
 {#each groups as g (g.key)}
 	<h2>{t(settings.lang, g.key)}</h2>
