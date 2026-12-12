@@ -49,7 +49,13 @@ const strings = {
 		da: 'Lyden afspilles med din enheds koreanske stemme.'
 	},
 	getStarted: { en: 'Start with the terms', da: 'Start med begreberne' },
-	example: { en: 'For example', da: 'For eksempel' }
+	example: { en: 'For example', da: 'For eksempel' },
+	gradeFilter: { en: 'DTaF pensum up to', da: 'DTaF-pensum til og med' },
+	gradeAll: { en: 'All terms', da: 'Alle begreber' },
+	gradeKup: { en: 'Kup {n}', da: '{n}. kup' },
+	grade: { en: 'Pensum', da: 'Pensum' },
+	dtafSpelling: { en: 'DTaF spelling', da: 'DTaF-stavemåde' },
+	verify: { en: 'To be checked by an instructor', da: 'Skal tjekkes af en instruktør' }
 } satisfies Record<string, Record<Lang, string>>;
 
 export type StringKey = keyof typeof strings;

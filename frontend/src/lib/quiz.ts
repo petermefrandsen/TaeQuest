@@ -1,4 +1,4 @@
-import { categories, getSound, plainExample, sounds, terms } from './curriculum';
+import { categories, getSound, plainExample, sounds, termsUpToGrade } from './curriculum';
 import type { Lang, Sound, Term } from './curriculum';
 
 export type QuizMode = 'listen' | 'read' | 'sound';
@@ -47,11 +47,13 @@ function distractors<T>(preferred: T[], rest: T[], n: number, key: (x: T) => str
 	return out;
 }
 
-function termQuestion(mode: 'listen' | 'read', lang: Lang, rand: Random): Question {
-	const term = pick(terms, rand);
+function termQuestion(mode: 'listen' | 'read', lang: Lang, rand: Random, pool: Term[]): Question {
+	const term = pick(pool, rand);
 	const label = (t: Term) => (mode === 'listen' ? t.meaning[lang] : t.roman);
-	const same = terms.filter((t) => t.category === term.category && t.id !== term.id);
-	const other = terms.filter((t) => t.category !== term.category);
+	// Words written the same (팔 "arm" and 팔 "eight") would make two answers right.
+	const candidates = pool.filter((t) => t.hangul !== term.hangul);
+	const same = candidates.filter((t) => t.category === term.category);
+	const other = candidates.filter((t) => t.category !== term.category);
 	const wrong = distractors(same, other, 3, label, new Set([label(term)]), rand);
 	const choices = shuffle([term, ...wrong], rand).map((t) => ({ id: t.id, label: label(t) }));
 	return { mode, term, choices, answer: term.id };
@@ -73,9 +75,9 @@ export function soundFamily(s: Sound): string {
 	return devoiced.startsWith('tɕ') ? 'tɕ' : devoiced.slice(0, 1);
 }
 
-function soundQuestion(lang: Lang, rand: Random): Question {
+function soundQuestion(lang: Lang, rand: Random, pool: Term[]): Question {
 	const usable = new Set(soundsWithExample(lang).map((s) => s.id));
-	const slots = terms.flatMap((term) =>
+	const slots = pool.flatMap((term) =>
 		term.syllables.flatMap((ids, syllable) =>
 			ids.flatMap((id, letter) => (usable.has(id) ? [{ term, syllable, letter, sound: getSound(id) }] : []))
 		)
@@ -98,8 +100,10 @@ function soundQuestion(lang: Lang, rand: Random): Question {
 	};
 }
 
-export function makeQuestion(mode: QuizMode, lang: Lang, rand: Random = Math.random): Question {
-	return mode === 'sound' ? soundQuestion(lang, rand) : termQuestion(mode, lang, rand);
+/** `grade` limits questions to the pensum up to that kup grade; `null` uses every term. */
+export function makeQuestion(mode: QuizMode, lang: Lang, rand: Random = Math.random, grade: number | null = null): Question {
+	const pool = termsUpToGrade(grade);
+	return mode === 'sound' ? soundQuestion(lang, rand, pool) : termQuestion(mode, lang, rand, pool);
 }
 
 export { categories };

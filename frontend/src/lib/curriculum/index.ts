@@ -1,5 +1,6 @@
 import soundsData from './sounds.json';
 import termsData from './terms.json';
+import { isSyllable } from './hangul';
 import type { Category, Lang, Sound, Term } from './types';
 
 export type { Category, Lang, Localized, Sound, SoundExample, Term } from './types';
@@ -20,8 +21,25 @@ export function getTerm(id: string): Term | undefined {
 	return terms.find((t) => t.id === id);
 }
 
-export function termsInCategory(category: string): Term[] {
-	return terms.filter((t) => t.category === category);
+/** Kup grades in the DTaF pensum, from first to last. */
+export const GRADES = [10, 9, 8, 7, 6, 5, 4, 3, 2, 1];
+
+/**
+ * Terms in the pensum up to and including the given kup grade, e.g. grade 8
+ * gives everything for 10., 9. and 8. kup. `null` means all terms.
+ */
+export function termsUpToGrade(grade: number | null, list: Term[] = terms): Term[] {
+	if (grade === null) return list;
+	return list.filter((t) => t.grade !== undefined && t.grade >= grade);
+}
+
+export function termsInCategory(category: string, grade: number | null = null): Term[] {
+	return termsUpToGrade(grade).filter((t) => t.category === category);
+}
+
+/** The pronounced syllables, without the spaces between words. */
+export function pronouncedSyllables(term: Term): string[] {
+	return [...term.pronounced].filter(isSyllable);
 }
 
 /** Terms whose pronunciation uses the given sound. */

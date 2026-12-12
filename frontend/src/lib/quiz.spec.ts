@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { makeQuestion, type QuizMode } from './quiz';
-import { LANGS } from './curriculum';
+import { getTerm, GRADES, LANGS, termsUpToGrade } from './curriculum';
 
 function seeded(seed: number) {
 	return () => {
@@ -25,6 +25,32 @@ describe('quiz', () => {
 			});
 		}
 	}
+});
+
+describe('quiz by grade', () => {
+	for (const grade of GRADES) {
+		it(`${grade}. kup: only asks about terms up to that grade`, () => {
+			const rand = seeded(grade);
+			const allowed = new Set(termsUpToGrade(grade).map((t) => t.id));
+			for (const mode of ['listen', 'read', 'sound'] as QuizMode[]) {
+				for (let i = 0; i < 100; i++) {
+					const q = makeQuestion(mode, 'da', rand, grade);
+					expect(allowed.has(q.term.id)).toBe(true);
+					expect(new Set(q.choices.map((c) => c.label)).size).toBe(4);
+				}
+			}
+		});
+	}
+
+	it('never offers a word written the same as the answer', () => {
+		const rand = seeded(7);
+		for (let i = 0; i < 2000; i++) {
+			const q = makeQuestion('listen', 'en', rand);
+			for (const c of q.choices) {
+				if (c.id !== q.answer) expect(getTerm(c.id)?.hangul).not.toBe(q.term.hangul);
+			}
+		}
+	});
 });
 
 describe('soundFamily', () => {

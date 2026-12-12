@@ -20,13 +20,16 @@ Danish is a good fit for Korean plain consonants: Danish b, d, g at the start of
 
 | field | meaning |
 | --- | --- |
-| `hangul` | written form |
-| `pronounced` | standard pronunciation (표준 발음) in Hangul, e.g. 태권도 → 태꿘도 |
+| `hangul` | written form; words of a multi-word name are separated by single spaces |
+| `pronounced` | standard pronunciation (표준 발음) in Hangul, e.g. 태권도 → 태꿘도, with spaces in the same places |
 | `syllables` | sound ids for each syllable of `pronounced` |
 | `ipa` | IPA, syllables separated by `.` |
 | `roman` / `rr` | spelling common in clubs / official Revised Romanization |
 | `meaning`, `note` | English and Danish text; `note` explains any sound change |
 | `audio` | optional recorded clip under `frontend/static/` |
+| `grade` | kup grade (10 to 1) at which the DTaF pensum introduces the term |
+| `dtaf` | the DTaF pensum's own spelling, when it differs from `roman` |
+| `verify` | set when an instructor should confirm the Hangul or pronunciation; says what to check |
 
 `curriculum.spec.ts` checks that the letters of each pronounced syllable match the letters of its sounds, and that the IPA is built from the sounds' IPA. It catches most typos.
 
@@ -34,4 +37,10 @@ Danish is a good fit for Korean plain consonants: Danish b, d, g at the start of
 
 No recordings are included yet. Playback uses the device's Korean (`ko-KR`) speech synthesis voice, which is available on most phones, macOS and Windows. The app warns when no Korean voice is installed. To use a real recording for a term, add the file under `frontend/static/audio/` and set `"audio": "audio/<file>.mp3"` on the term; it then takes priority over speech synthesis.
 
-Grades are not attached to terms yet, because kup curricula differ between federations and clubs.
+## DTaF pensum
+
+`grade` follows Dansk Taekwondo Forbund's kup pensum (T-Pensum, updated 3 January 2018, from taekwondo.dk). The pensum spells Korean by ear in Latin letters and has no Hangul, so the Hangul comes from the Kukkiwon names for each technique, and `roman` keeps DTaF's spelling so students recognise it. The app's grade picker shows everything up to and including the chosen kup.
+
+Terms where the Hangul or pronunciation is a judgement call carry `verify`, and the app marks them for an instructor to check. Terms we could not identify with confidence are left out (for example "Toga-nim", "Jijjigki" and "Na-chooeo-seogi").
+
+Sound files from other taekwondo sites must not be copied, linked or shipped: we only have permission to use them for our own learning.

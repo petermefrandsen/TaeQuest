@@ -44,4 +44,10 @@ export interface Term {
 	note?: Localized;
 	/** Optional recorded clip, path relative to static/. */
 	audio?: string;
+	/** Kup grade (10 to 1) at which the DTaF pensum introduces the term. */
+	grade?: number;
+	/** Spelling in the DTaF pensum, when it differs from `roman`. */
+	dtaf?: string;
+	/** Set when an instructor should confirm the Hangul or pronunciation; says what to check. */
+	verify?: Localized;
 }

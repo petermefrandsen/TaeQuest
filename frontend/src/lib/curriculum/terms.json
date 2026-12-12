@@ -16,13 +16,6 @@
 			}
 		},
 		{
-			"id": "techniques",
-			"name": {
-				"en": "Techniques",
-				"da": "Teknikker"
-			}
-		},
-		{
 			"id": "stances",
 			"name": {
 				"en": "Stances",
@@ -30,10 +23,52 @@
 			}
 		},
 		{
+			"id": "hand",
+			"name": {
+				"en": "Hand techniques",
+				"da": "Håndteknikker"
+			}
+		},
+		{
+			"id": "kicks",
+			"name": {
+				"en": "Kicks",
+				"da": "Benteknikker"
+			}
+		},
+		{
+			"id": "body",
+			"name": {
+				"en": "Body parts and hand forms",
+				"da": "Kropsdele og håndformer"
+			}
+		},
+		{
+			"id": "words",
+			"name": {
+				"en": "Words",
+				"da": "Ord"
+			}
+		},
+		{
+			"id": "poomsae",
+			"name": {
+				"en": "Poomsae",
+				"da": "Poomse"
+			}
+		},
+		{
 			"id": "counting",
 			"name": {
 				"en": "Counting",
 				"da": "Tælling"
+			}
+		},
+		{
+			"id": "ordinals",
+			"name": {
+				"en": "Sino-Korean numbers",
+				"da": "Sinokoreanske tal"
 			}
 		}
 	],
@@ -68,7 +103,8 @@
 			"note": {
 				"en": "In standard Korean, 권 after 태 is said with a tense ㄲ: [태꿘도].",
 				"da": "På standardkoreansk udtales 권 efter 태 med et spændt ㄲ: [태꿘도]."
-			}
+			},
+			"grade": 10
 		},
 		{
 			"id": "charyeot",
@@ -96,7 +132,9 @@
 			"note": {
 				"en": "A final ㅅ is said as an unreleased t: 렷 → [렫].",
 				"da": "Et ㅅ sidst i en stavelse udtales som et t, der ikke slippes: 렷 → [렫]."
-			}
+			},
+			"grade": 10,
+			"dtaf": "charyeo"
 		},
 		{
 			"id": "gyeongnye",
@@ -124,7 +162,9 @@
 			"note": {
 				"en": "ㄹ after ㅇ is said as ㄴ: 경례 → [경녜].",
 				"da": "ㄹ efter ㅇ udtales som ㄴ: 경례 → [경녜]."
-			}
+			},
+			"grade": 10,
+			"dtaf": "kyeongne"
 		},
 		{
 			"id": "junbi",
@@ -148,7 +188,9 @@
 					"b-voiced",
 					"i"
 				]
-			]
+			],
+			"grade": 10,
+			"dtaf": "joonbi"
 		},
 		{
 			"id": "sijak",
@@ -176,7 +218,9 @@
 			"note": {
 				"en": "ㅅ before ㅣ moves towards \"sh\", and ㅈ between vowels becomes a voiced j.",
 				"da": "ㅅ før ㅣ lyder som \"sj\", og ㅈ mellem vokaler bliver stemt."
-			}
+			},
+			"grade": 7,
+			"dtaf": "shijak"
 		},
 		{
 			"id": "geuman",
@@ -200,7 +244,8 @@
 					"a",
 					"n"
 				]
-			]
+			],
+			"grade": 10
 		},
 		{
 			"id": "baro",
@@ -250,7 +295,9 @@
 			"note": {
 				"en": "ㅅ before ㅟ moves towards \"sh\".",
 				"da": "ㅅ før ㅟ lyder som \"sj\"."
-			}
+			},
+			"grade": 10,
+			"dtaf": "zuu"
 		},
 		{
 			"id": "gihap",
@@ -274,7 +321,8 @@
 					"a",
 					"p-final"
 				]
-			]
+			],
+			"grade": 7
 		},
 		{
 			"id": "dojang",
@@ -298,7 +346,9 @@
 					"a",
 					"ng"
 				]
-			]
+			],
+			"grade": 10,
+			"dtaf": "do jang"
 		},
 		{
 			"id": "dobok",
@@ -322,7 +372,9 @@
 					"o",
 					"k-final"
 				]
-			]
+			],
+			"grade": 10,
+			"dtaf": "do bok"
 		},
 		{
 			"id": "tti",
@@ -370,7 +422,9 @@
 					"i",
 					"m"
 				]
-			]
+			],
+			"grade": 10,
+			"dtaf": "sabum-nim"
 		},
 		{
 			"id": "gamsahamnida",
@@ -420,7 +474,7 @@
 			"roman": "ap chagi",
 			"rr": "apchagi",
 			"ipa": "ap̚.tɕʰa.gi",
-			"category": "techniques",
+			"category": "kicks",
 			"meaning": {
 				"en": "Front kick",
 				"da": "Frontspark"
@@ -443,7 +497,8 @@
 			"note": {
 				"en": "A final ㅍ is said as an unreleased p: 앞 → [압].",
 				"da": "Et ㅍ sidst i en stavelse udtales som et p, der ikke slippes: 앞 → [압]."
-			}
+			},
+			"grade": 10
 		},
 		{
 			"id": "dollyeochagi",
@@ -452,7 +507,7 @@
 			"roman": "dollyo chagi",
 			"rr": "dollyeochagi",
 			"ipa": "tol.ljʌ.tɕʰa.gi",
-			"category": "techniques",
+			"category": "kicks",
 			"meaning": {
 				"en": "Roundhouse kick",
 				"da": "Rundspark"
@@ -479,7 +534,8 @@
 			"note": {
 				"en": "ㄹ followed by ㄹ is said as a long, clear l: [돌려] = dol-lyeo.",
 				"da": "ㄹ efterfulgt af ㄹ udtales som et langt, klart l: [돌려] = dol-lyeo."
-			}
+			},
+			"grade": 9
 		},
 		{
 			"id": "yeopchagi",
@@ -488,7 +544,7 @@
 			"roman": "yeop chagi",
 			"rr": "yeopchagi",
 			"ipa": "jʌp̚.tɕʰa.gi",
-			"category": "techniques",
+			"category": "kicks",
 			"meaning": {
 				"en": "Side kick",
 				"da": "Sidespark"
@@ -511,7 +567,8 @@
 			"note": {
 				"en": "A final ㅍ is said as an unreleased p: 옆 → [엽].",
 				"da": "Et ㅍ sidst i en stavelse udtales som et p, der ikke slippes: 옆 → [엽]."
-			}
+			},
+			"grade": 8
 		},
 		{
 			"id": "dwichagi",
@@ -520,7 +577,7 @@
 			"roman": "dwi chagi",
 			"rr": "dwichagi",
 			"ipa": "tɥi.tɕʰa.gi",
-			"category": "techniques",
+			"category": "kicks",
 			"meaning": {
 				"en": "Back kick",
 				"da": "Bagspark"
@@ -538,7 +595,9 @@
 					"g-voiced",
 					"i"
 				]
-			]
+			],
+			"grade": 7,
+			"dtaf": "dwit-chagi"
 		},
 		{
 			"id": "naeryeochagi",
@@ -547,7 +606,7 @@
 			"roman": "naeryo chagi",
 			"rr": "naeryeochagi",
 			"ipa": "nɛ.ɾjʌ.tɕʰa.gi",
-			"category": "techniques",
+			"category": "kicks",
 			"meaning": {
 				"en": "Axe kick",
 				"da": "Øksespark"
@@ -569,7 +628,8 @@
 					"g-voiced",
 					"i"
 				]
-			]
+			],
+			"grade": 10
 		},
 		{
 			"id": "makgi",
@@ -578,7 +638,7 @@
 			"roman": "makki",
 			"rr": "makgi",
 			"ipa": "mak̚.k͈i",
-			"category": "techniques",
+			"category": "hand",
 			"meaning": {
 				"en": "Block",
 				"da": "Blokering"
@@ -597,7 +657,8 @@
 			"note": {
 				"en": "ㄱ after a final ㄱ becomes tense: 막기 → [막끼]. That is why it is often written \"makki\".",
 				"da": "ㄱ efter et afsluttende ㄱ bliver spændt: 막기 → [막끼]. Derfor skrives det ofte \"makki\"."
-			}
+			},
+			"grade": 10
 		},
 		{
 			"id": "araemakgi",
@@ -606,7 +667,7 @@
 			"roman": "arae makki",
 			"rr": "araemakgi",
 			"ipa": "a.ɾɛ.mak̚.k͈i",
-			"category": "techniques",
+			"category": "hand",
 			"meaning": {
 				"en": "Low block",
 				"da": "Lav blokering"
@@ -633,7 +694,8 @@
 			"note": {
 				"en": "ㄱ after a final ㄱ becomes tense: 막기 → [막끼].",
 				"da": "ㄱ efter et afsluttende ㄱ bliver spændt: 막기 → [막끼]."
-			}
+			},
+			"grade": 10
 		},
 		{
 			"id": "jireugi",
@@ -642,7 +704,7 @@
 			"roman": "jireugi",
 			"rr": "jireugi",
 			"ipa": "tɕi.ɾɯ.gi",
-			"category": "techniques",
+			"category": "hand",
 			"meaning": {
 				"en": "Punch",
 				"da": "Slag"
@@ -660,7 +722,8 @@
 					"g-voiced",
 					"i"
 				]
-			]
+			],
+			"grade": 10
 		},
 		{
 			"id": "momtong",
@@ -669,7 +732,7 @@
 			"roman": "momtong",
 			"rr": "momtong",
 			"ipa": "mom.tʰoŋ",
-			"category": "techniques",
+			"category": "words",
 			"meaning": {
 				"en": "Trunk (middle section)",
 				"da": "Krop (midtersektion)"
@@ -685,7 +748,8 @@
 					"o",
 					"ng"
 				]
-			]
+			],
+			"grade": 10
 		},
 		{
 			"id": "eolgul",
@@ -694,7 +758,7 @@
 			"roman": "eolgul",
 			"rr": "eolgul",
 			"ipa": "ʌl.gul",
-			"category": "techniques",
+			"category": "words",
 			"meaning": {
 				"en": "Face (high section)",
 				"da": "Ansigt (høj sektion)"
@@ -710,7 +774,8 @@
 					"u",
 					"l"
 				]
-			]
+			],
+			"grade": 10
 		},
 		{
 			"id": "apgubi",
@@ -742,7 +807,9 @@
 			"note": {
 				"en": "앞 → [압], then ㄱ after it becomes tense (꾸), and ㅂ moves on to the silent ㅇ of 이: [압꾸비].",
 				"da": "앞 → [압], ㄱ bagefter bliver spændt (꾸), og ㅂ flytter over på det stumme ㅇ i 이: [압꾸비]."
-			}
+			},
+			"grade": 10,
+			"dtaf": "apkoobi"
 		},
 		{
 			"id": "juchumseogi",
@@ -774,7 +841,9 @@
 					"g-voiced",
 					"i"
 				]
-			]
+			],
+			"grade": 10,
+			"dtaf": "joochoom-seogi"
 		},
 		{
 			"id": "pumsae",
@@ -783,7 +852,7 @@
 			"roman": "poomsae",
 			"rr": "pumsae",
 			"ipa": "pʰum.sɛ",
-			"category": "basics",
+			"category": "poomsae",
 			"meaning": {
 				"en": "Forms (set patterns of movements)",
 				"da": "Mønstre (faste serier af teknikker)"
@@ -798,7 +867,9 @@
 					"s",
 					"ae"
 				]
-			]
+			],
+			"grade": 9,
+			"dtaf": "poomse"
 		},
 		{
 			"id": "gyeorugi",
@@ -825,7 +896,9 @@
 					"g-voiced",
 					"i"
 				]
-			]
+			],
+			"grade": 7,
+			"dtaf": "kireugi"
 		},
 		{
 			"id": "taegeuk",
@@ -834,7 +907,7 @@
 			"roman": "taegeuk",
 			"rr": "taegeuk",
 			"ipa": "tʰɛ.gɯk̚",
-			"category": "basics",
+			"category": "poomsae",
 			"meaning": {
 				"en": "Taegeuk, \"the great ultimate\", name of the beginner poomsae",
 				"da": "Taegeuk, \"det store ultimative\", navnet på begynder-poomsae"
@@ -849,7 +922,8 @@
 					"eu",
 					"k-final"
 				]
-			]
+			],
+			"grade": 9
 		},
 		{
 			"id": "hana",
@@ -872,7 +946,9 @@
 					"n",
 					"a"
 				]
-			]
+			],
+			"grade": 9,
+			"dtaf": "hanna"
 		},
 		{
 			"id": "dul",
@@ -892,7 +968,8 @@
 					"u",
 					"l"
 				]
-			]
+			],
+			"grade": 9
 		},
 		{
 			"id": "set",
@@ -916,7 +993,8 @@
 			"note": {
 				"en": "A final ㅅ is said as an unreleased t: 셋 → [섿].",
 				"da": "Et ㅅ sidst i en stavelse udtales som et t, der ikke slippes: 셋 → [섿]."
-			}
+			},
+			"grade": 9
 		},
 		{
 			"id": "net",
@@ -940,7 +1018,8 @@
 			"note": {
 				"en": "A final ㅅ is said as an unreleased t: 넷 → [넫].",
 				"da": "Et ㅅ sidst i en stavelse udtales som et t, der ikke slippes: 넷 → [넫]."
-			}
+			},
+			"grade": 9
 		},
 		{
 			"id": "daseot",
@@ -968,7 +1047,9 @@
 			"note": {
 				"en": "A final ㅅ is said as an unreleased t: 섯 → [섣].",
 				"da": "Et ㅅ sidst i en stavelse udtales som et t, der ikke slippes: 섯 → [섣]."
-			}
+			},
+			"grade": 8,
+			"dtaf": "tasut"
 		},
 		{
 			"id": "yeoseot",
@@ -996,7 +1077,9 @@
 			"note": {
 				"en": "A final ㅅ is said as an unreleased t: 섯 → [섣].",
 				"da": "Et ㅅ sidst i en stavelse udtales som et t, der ikke slippes: 섯 → [섣]."
-			}
+			},
+			"grade": 7,
+			"dtaf": "yusot"
 		},
 		{
 			"id": "ilgop",
@@ -1021,7 +1104,9 @@
 					"o",
 					"p-final"
 				]
-			]
+			],
+			"grade": 6,
+			"dtaf": "ilkup"
 		},
 		{
 			"id": "yeodeol",
@@ -1049,7 +1134,9 @@
 			"note": {
 				"en": "Of the double final ㄼ only ㄹ is said: 덟 → [덜].",
 				"da": "Af det dobbelte ㄼ udtales kun ㄹ: 덟 → [덜]."
-			}
+			},
+			"grade": 5,
+			"dtaf": "jodul"
 		},
 		{
 			"id": "ahop",
@@ -1073,7 +1160,9 @@
 					"o",
 					"p-final"
 				]
-			]
+			],
+			"grade": 4,
+			"dtaf": "ahope"
 		},
 		{
 			"id": "yeol",
@@ -1093,7 +1182,6562 @@
 					"yeo",
 					"l"
 				]
+			],
+			"grade": 4,
+			"dtaf": "jool"
+		},
+		{
+			"id": "moaseogi",
+			"hangul": "모아서기",
+			"pronounced": "모아서기",
+			"roman": "moa-seogi",
+			"rr": "moaseogi",
+			"ipa": "mo.a.sʌ.gi",
+			"category": "stances",
+			"grade": 10,
+			"meaning": {
+				"en": "Feet-together stance",
+				"da": "Samlet fødder stand"
+			},
+			"syllables": [
+				[
+					"m",
+					"o"
+				],
+				[
+					"silent",
+					"a"
+				],
+				[
+					"s",
+					"eo"
+				],
+				[
+					"g-voiced",
+					"i"
+				]
 			]
+		},
+		{
+			"id": "dwichukmoaseogi",
+			"hangul": "뒤축모아서기",
+			"pronounced": "뒤충모아서기",
+			"roman": "dwichook-moa-seogi",
+			"rr": "dwichungmoaseogi",
+			"ipa": "tɥi.tɕʰuŋ.mo.a.sʌ.gi",
+			"category": "stances",
+			"grade": 10,
+			"meaning": {
+				"en": "Heels-together stance (bowing stance)",
+				"da": "Stand med samlede hæle (hilsestand)"
+			},
+			"syllables": [
+				[
+					"d",
+					"wi"
+				],
+				[
+					"ch",
+					"u",
+					"ng"
+				],
+				[
+					"m",
+					"o"
+				],
+				[
+					"silent",
+					"a"
+				],
+				[
+					"s",
+					"eo"
+				],
+				[
+					"g-voiced",
+					"i"
+				]
+			],
+			"note": {
+				"en": "Before ㅁ, a final ㄱ is said as ㅇ: 축모 → [충모].",
+				"da": "Før ㅁ udtales et ㄱ sidst i stavelsen som ㅇ: 축모 → [충모]."
+			}
+		},
+		{
+			"id": "naranhiseogi",
+			"hangul": "나란히서기",
+			"pronounced": "나란히서기",
+			"roman": "naranhi-seogi",
+			"rr": "naranhiseogi",
+			"ipa": "na.ɾan.hi.sʌ.gi",
+			"category": "stances",
+			"grade": 10,
+			"meaning": {
+				"en": "Parallel stance",
+				"da": "Parallel stand"
+			},
+			"syllables": [
+				[
+					"n",
+					"a"
+				],
+				[
+					"r",
+					"a",
+					"n"
+				],
+				[
+					"h",
+					"i"
+				],
+				[
+					"s",
+					"eo"
+				],
+				[
+					"g-voiced",
+					"i"
+				]
+			]
+		},
+		{
+			"id": "apseogi",
+			"hangul": "앞서기",
+			"pronounced": "압써기",
+			"roman": "apseogi",
+			"rr": "apseogi",
+			"ipa": "ap̚.s͈ʌ.gi",
+			"category": "stances",
+			"grade": 10,
+			"meaning": {
+				"en": "Walking stance (short stance)",
+				"da": "Kort stand"
+			},
+			"syllables": [
+				[
+					"silent",
+					"a",
+					"p-final"
+				],
+				[
+					"ss",
+					"eo"
+				],
+				[
+					"g-voiced",
+					"i"
+				]
+			],
+			"note": {
+				"en": "A final ㅍ is said as ㅂ: 앞 → [압]. ㅅ after a final ㅂ is said tense, as ㅆ: 앞서 → [압써].",
+				"da": "Et ㅍ sidst i en stavelse udtales som ㅂ: 앞 → [압]. ㅅ efter et ㅂ udtales spændt, som ㅆ: 앞서 → [압써]."
+			}
+		},
+		{
+			"id": "gibonjunbiseogi",
+			"hangul": "기본준비서기",
+			"pronounced": "기본준비서기",
+			"roman": "gibon-joonbi-seogi",
+			"rr": "gibonjunbiseogi",
+			"ipa": "ki.bon.dʑun.bi.sʌ.gi",
+			"category": "stances",
+			"grade": 10,
+			"meaning": {
+				"en": "Basic ready stance",
+				"da": "Klarstand ved grundteknik"
+			},
+			"syllables": [
+				[
+					"g",
+					"i"
+				],
+				[
+					"b-voiced",
+					"o",
+					"n"
+				],
+				[
+					"j-voiced",
+					"u",
+					"n"
+				],
+				[
+					"b-voiced",
+					"i"
+				],
+				[
+					"s",
+					"eo"
+				],
+				[
+					"g-voiced",
+					"i"
+				]
+			]
+		},
+		{
+			"id": "araehecheomakgi",
+			"hangul": "아래헤쳐막기",
+			"pronounced": "아래헤처막끼",
+			"roman": "arae hechyomakki",
+			"rr": "araehechyeomakgi",
+			"ipa": "a.ɾɛ.he.tɕʰʌ.mak̚.k͈i",
+			"category": "hand",
+			"grade": 10,
+			"meaning": {
+				"en": "Low section spreading block",
+				"da": "Lav sektion \"adskille\" blokering"
+			},
+			"syllables": [
+				[
+					"silent",
+					"a"
+				],
+				[
+					"r",
+					"ae"
+				],
+				[
+					"h",
+					"e"
+				],
+				[
+					"ch",
+					"eo"
+				],
+				[
+					"m",
+					"a",
+					"k-final"
+				],
+				[
+					"kk",
+					"i"
+				]
+			],
+			"note": {
+				"en": "After ㅊ, the vowel ㅕ is said as ㅓ: 쳐 → [처]. ㄱ after a final ㄱ is said tense, as ㄲ: 막기 → [막끼].",
+				"da": "Efter ㅊ udtales ㅕ som ㅓ: 쳐 → [처]. ㄱ efter et ㄱ udtales spændt, som ㄲ: 막기 → [막끼]."
+			}
+		},
+		{
+			"id": "momtongmakgi",
+			"hangul": "몸통막기",
+			"pronounced": "몸통막끼",
+			"roman": "momtongmakki",
+			"rr": "momtongmakgi",
+			"ipa": "mom.tʰoŋ.mak̚.k͈i",
+			"category": "hand",
+			"grade": 10,
+			"meaning": {
+				"en": "Middle section block",
+				"da": "Midter sektion blokering"
+			},
+			"syllables": [
+				[
+					"m",
+					"o",
+					"m"
+				],
+				[
+					"t",
+					"o",
+					"ng"
+				],
+				[
+					"m",
+					"a",
+					"k-final"
+				],
+				[
+					"kk",
+					"i"
+				]
+			],
+			"note": {
+				"en": "ㄱ after a final ㄱ is said tense, as ㄲ: 막기 → [막끼].",
+				"da": "ㄱ efter et ㄱ udtales spændt, som ㄲ: 막기 → [막끼]."
+			}
+		},
+		{
+			"id": "momtonganmakgi",
+			"hangul": "몸통안막기",
+			"pronounced": "몸통안막끼",
+			"roman": "momtong anmakki",
+			"rr": "momtonganmakgi",
+			"ipa": "mom.tʰoŋ.an.mak̚.k͈i",
+			"category": "hand",
+			"grade": 10,
+			"meaning": {
+				"en": "Middle section inward block (opposite arm and leg)",
+				"da": "Midter sektion blokering (modsat arm / ben)"
+			},
+			"syllables": [
+				[
+					"m",
+					"o",
+					"m"
+				],
+				[
+					"t",
+					"o",
+					"ng"
+				],
+				[
+					"silent",
+					"a",
+					"n"
+				],
+				[
+					"m",
+					"a",
+					"k-final"
+				],
+				[
+					"kk",
+					"i"
+				]
+			],
+			"note": {
+				"en": "ㄱ after a final ㄱ is said tense, as ㄲ: 막기 → [막끼].",
+				"da": "ㄱ efter et ㄱ udtales spændt, som ㄲ: 막기 → [막끼]."
+			}
+		},
+		{
+			"id": "eolgulmakgi",
+			"hangul": "얼굴막기",
+			"pronounced": "얼굴막끼",
+			"roman": "eolgulmakki",
+			"rr": "eolgulmakgi",
+			"ipa": "ʌl.gul.mak̚.k͈i",
+			"category": "hand",
+			"grade": 10,
+			"meaning": {
+				"en": "High section block",
+				"da": "Høj sektion blokering"
+			},
+			"syllables": [
+				[
+					"silent",
+					"eo",
+					"l"
+				],
+				[
+					"g-voiced",
+					"u",
+					"l"
+				],
+				[
+					"m",
+					"a",
+					"k-final"
+				],
+				[
+					"kk",
+					"i"
+				]
+			],
+			"note": {
+				"en": "ㄱ after a final ㄱ is said tense, as ㄲ: 막기 → [막끼].",
+				"da": "ㄱ efter et ㄱ udtales spændt, som ㄲ: 막기 → [막끼]."
+			}
+		},
+		{
+			"id": "eolguljireugi",
+			"hangul": "얼굴지르기",
+			"pronounced": "얼굴지르기",
+			"roman": "eolgul jireugi",
+			"rr": "eolguljireugi",
+			"ipa": "ʌl.gul.dʑi.ɾɯ.gi",
+			"category": "hand",
+			"grade": 10,
+			"meaning": {
+				"en": "High section punch",
+				"da": "Slag høj sektion"
+			},
+			"syllables": [
+				[
+					"silent",
+					"eo",
+					"l"
+				],
+				[
+					"g-voiced",
+					"u",
+					"l"
+				],
+				[
+					"j-voiced",
+					"i"
+				],
+				[
+					"r",
+					"eu"
+				],
+				[
+					"g-voiced",
+					"i"
+				]
+			]
+		},
+		{
+			"id": "momtongjireugi",
+			"hangul": "몸통지르기",
+			"pronounced": "몸통지르기",
+			"roman": "momtong jireugi",
+			"rr": "momtongjireugi",
+			"ipa": "mom.tʰoŋ.dʑi.ɾɯ.gi",
+			"category": "hand",
+			"grade": 10,
+			"meaning": {
+				"en": "Middle section punch",
+				"da": "Slag midter sektion"
+			},
+			"syllables": [
+				[
+					"m",
+					"o",
+					"m"
+				],
+				[
+					"t",
+					"o",
+					"ng"
+				],
+				[
+					"j-voiced",
+					"i"
+				],
+				[
+					"r",
+					"eu"
+				],
+				[
+					"g-voiced",
+					"i"
+				]
+			]
+		},
+		{
+			"id": "araejireugi",
+			"hangul": "아래지르기",
+			"pronounced": "아래지르기",
+			"roman": "arae jireugi",
+			"rr": "araejireugi",
+			"ipa": "a.ɾɛ.dʑi.ɾɯ.gi",
+			"category": "hand",
+			"grade": 10,
+			"meaning": {
+				"en": "Low section punch",
+				"da": "Slag lav sektion"
+			},
+			"syllables": [
+				[
+					"silent",
+					"a"
+				],
+				[
+					"r",
+					"ae"
+				],
+				[
+					"j-voiced",
+					"i"
+				],
+				[
+					"r",
+					"eu"
+				],
+				[
+					"g-voiced",
+					"i"
+				]
+			]
+		},
+		{
+			"id": "bakkatchagi",
+			"hangul": "바깥차기",
+			"pronounced": "바깓차기",
+			"roman": "bakat-chagi",
+			"rr": "bakkatchagi",
+			"ipa": "pa.k͈at̚.tɕʰa.gi",
+			"category": "kicks",
+			"grade": 10,
+			"meaning": {
+				"en": "Outward kick",
+				"da": "Udadgående spark"
+			},
+			"syllables": [
+				[
+					"b",
+					"a"
+				],
+				[
+					"kk",
+					"a",
+					"t-final"
+				],
+				[
+					"ch",
+					"a"
+				],
+				[
+					"g-voiced",
+					"i"
+				]
+			],
+			"note": {
+				"en": "A final ㅌ is said as ㄷ: 깥 → [깓].",
+				"da": "Et ㅌ sidst i en stavelse udtales som ㄷ: 깥 → [깓]."
+			}
+		},
+		{
+			"id": "anchagi",
+			"hangul": "안차기",
+			"pronounced": "안차기",
+			"roman": "an-chagi",
+			"rr": "anchagi",
+			"ipa": "an.tɕʰa.gi",
+			"category": "kicks",
+			"grade": 10,
+			"meaning": {
+				"en": "Inward kick",
+				"da": "Indadgående spark"
+			},
+			"syllables": [
+				[
+					"silent",
+					"a",
+					"n"
+				],
+				[
+					"ch",
+					"a"
+				],
+				[
+					"g-voiced",
+					"i"
+				]
+			]
+		},
+		{
+			"id": "jumeok",
+			"hangul": "주먹",
+			"pronounced": "주먹",
+			"roman": "jumeok",
+			"rr": "jumeok",
+			"ipa": "tɕu.mʌk̚",
+			"category": "body",
+			"grade": 10,
+			"meaning": {
+				"en": "Fist",
+				"da": "Knyttet hånd"
+			},
+			"syllables": [
+				[
+					"j",
+					"u"
+				],
+				[
+					"m",
+					"eo",
+					"k-final"
+				]
+			]
+		},
+		{
+			"id": "chagi",
+			"hangul": "차기",
+			"pronounced": "차기",
+			"roman": "chagi",
+			"rr": "chagi",
+			"ipa": "tɕʰa.gi",
+			"category": "words",
+			"grade": 10,
+			"meaning": {
+				"en": "Kick",
+				"da": "Spark"
+			},
+			"syllables": [
+				[
+					"ch",
+					"a"
+				],
+				[
+					"g-voiced",
+					"i"
+				]
+			]
+		},
+		{
+			"id": "ap",
+			"hangul": "앞",
+			"pronounced": "압",
+			"roman": "ap",
+			"rr": "ap",
+			"ipa": "ap̚",
+			"category": "words",
+			"grade": 10,
+			"meaning": {
+				"en": "Front",
+				"da": "Front"
+			},
+			"syllables": [
+				[
+					"silent",
+					"a",
+					"p-final"
+				]
+			],
+			"note": {
+				"en": "A final ㅍ is said as ㅂ: 앞 → [압].",
+				"da": "Et ㅍ sidst i en stavelse udtales som ㅂ: 앞 → [압]."
+			}
+		},
+		{
+			"id": "an",
+			"hangul": "안",
+			"pronounced": "안",
+			"roman": "an",
+			"rr": "an",
+			"ipa": "an",
+			"category": "words",
+			"grade": 10,
+			"meaning": {
+				"en": "Inside, inward",
+				"da": "Inderside, indadgående"
+			},
+			"syllables": [
+				[
+					"silent",
+					"a",
+					"n"
+				]
+			]
+		},
+		{
+			"id": "bakkat",
+			"hangul": "바깥",
+			"pronounced": "바깓",
+			"roman": "bakat",
+			"rr": "bakkat",
+			"ipa": "pa.k͈at̚",
+			"category": "words",
+			"grade": 10,
+			"meaning": {
+				"en": "Outside, outward",
+				"da": "Yderside, udadgående"
+			},
+			"syllables": [
+				[
+					"b",
+					"a"
+				],
+				[
+					"kk",
+					"a",
+					"t-final"
+				]
+			],
+			"note": {
+				"en": "A final ㅌ is said as ㄷ: 깥 → [깓].",
+				"da": "Et ㅌ sidst i en stavelse udtales som ㄷ: 깥 → [깓]."
+			}
+		},
+		{
+			"id": "arae",
+			"hangul": "아래",
+			"pronounced": "아래",
+			"roman": "arae",
+			"rr": "arae",
+			"ipa": "a.ɾɛ",
+			"category": "words",
+			"grade": 10,
+			"meaning": {
+				"en": "Low section",
+				"da": "Lav sektion"
+			},
+			"syllables": [
+				[
+					"silent",
+					"a"
+				],
+				[
+					"r",
+					"ae"
+				]
+			]
+		},
+		{
+			"id": "dwirodora",
+			"hangul": "뒤로돌아",
+			"pronounced": "뒤로도라",
+			"roman": "dirro dorra",
+			"rr": "dwirodora",
+			"ipa": "tɥi.ɾo.do.ɾa",
+			"category": "commands",
+			"grade": 10,
+			"meaning": {
+				"en": "About turn (turn 180 degrees)",
+				"da": "180 graders vending"
+			},
+			"syllables": [
+				[
+					"d",
+					"wi"
+				],
+				[
+					"r",
+					"o"
+				],
+				[
+					"d-voiced",
+					"o"
+				],
+				[
+					"r",
+					"a"
+				]
+			],
+			"note": {
+				"en": "The final ㄹ moves on to the next syllable: 돌아 → [도라].",
+				"da": "Det sidste ㄹ flytter over i næste stavelse: 돌아 → [도라]."
+			}
+		},
+		{
+			"id": "gyosanim",
+			"hangul": "교사님",
+			"pronounced": "교사님",
+			"roman": "kyosa-nim",
+			"rr": "gyosanim",
+			"ipa": "kjo.sa.nim",
+			"category": "basics",
+			"grade": 10,
+			"meaning": {
+				"en": "Instructor, 1st to 3rd dan",
+				"da": "Træner 1.-3. dan"
+			},
+			"syllables": [
+				[
+					"g",
+					"yo"
+				],
+				[
+					"s",
+					"a"
+				],
+				[
+					"n",
+					"i",
+					"m"
+				]
+			]
+		},
+		{
+			"id": "gukgiedaehayeogyeongnye",
+			"hangul": "국기에 대하여 경례",
+			"pronounced": "국끼에 대하여 경녜",
+			"roman": "kukki jedeharjo kyeongne",
+			"rr": "gukgie daehayeo gyeongnye",
+			"ipa": "kuk̚.k͈i.e.tɛ.ha.jʌ.kjʌŋ.nje",
+			"category": "commands",
+			"grade": 10,
+			"meaning": {
+				"en": "Salute to the flag",
+				"da": "Hilsen til nationalflaget"
+			},
+			"syllables": [
+				[
+					"g",
+					"u",
+					"k-final"
+				],
+				[
+					"kk",
+					"i"
+				],
+				[
+					"silent",
+					"e"
+				],
+				[
+					"d",
+					"ae"
+				],
+				[
+					"h",
+					"a"
+				],
+				[
+					"silent",
+					"yeo"
+				],
+				[
+					"g",
+					"yeo",
+					"ng"
+				],
+				[
+					"n",
+					"ye"
+				]
+			],
+			"note": {
+				"en": "ㄱ after a final ㄱ is said tense, as ㄲ: 국기 → [국끼]. ㄹ after ㅇ is said as ㄴ: 경례 → [경녜].",
+				"da": "ㄱ efter et ㄱ udtales spændt, som ㄲ: 국기 → [국끼]. ㄹ efter ㅇ udtales som ㄴ: 경례 → [경녜]."
+			}
+		},
+		{
+			"id": "pyeonhiseogi",
+			"hangul": "편히서기",
+			"pronounced": "편히서기",
+			"roman": "pyeonhi-seogi",
+			"rr": "pyeonhiseogi",
+			"ipa": "pʰjʌn.hi.sʌ.gi",
+			"category": "stances",
+			"grade": 9,
+			"meaning": {
+				"en": "At-ease stance",
+				"da": "Hvilestand"
+			},
+			"syllables": [
+				[
+					"p",
+					"yeo",
+					"n"
+				],
+				[
+					"h",
+					"i"
+				],
+				[
+					"s",
+					"eo"
+				],
+				[
+					"g-voiced",
+					"i"
+				]
+			]
+		},
+		{
+			"id": "momtongbakkatmakgi",
+			"hangul": "몸통바깥막기",
+			"pronounced": "몸통바깐막끼",
+			"roman": "momtong bakatmakki",
+			"rr": "momtongbakkanmakgi",
+			"ipa": "mom.tʰoŋ.ba.k͈an.mak̚.k͈i",
+			"category": "hand",
+			"grade": 9,
+			"meaning": {
+				"en": "Middle section outward block",
+				"da": "Udadgående blokering i midter sektion"
+			},
+			"syllables": [
+				[
+					"m",
+					"o",
+					"m"
+				],
+				[
+					"t",
+					"o",
+					"ng"
+				],
+				[
+					"b-voiced",
+					"a"
+				],
+				[
+					"kk",
+					"a",
+					"n"
+				],
+				[
+					"m",
+					"a",
+					"k-final"
+				],
+				[
+					"kk",
+					"i"
+				]
+			],
+			"note": {
+				"en": "Before ㅁ, a final ㅌ is said as ㄴ: 깥막 → [깐막]. ㄱ after a final ㄱ is said tense, as ㄲ: 막기 → [막끼].",
+				"da": "Før ㅁ udtales et ㅌ sidst i stavelsen som ㄴ: 깥막 → [깐막]. ㄱ efter et ㄱ udtales spændt, som ㄲ: 막기 → [막끼]."
+			}
+		},
+		{
+			"id": "bandaejireugi",
+			"hangul": "반대지르기",
+			"pronounced": "반대지르기",
+			"roman": "bandae jireugi",
+			"rr": "bandaejireugi",
+			"ipa": "pan.dɛ.dʑi.ɾɯ.gi",
+			"category": "hand",
+			"grade": 9,
+			"meaning": {
+				"en": "Punch on the same side as the front leg",
+				"da": "Slag \"over forreste ben\""
+			},
+			"syllables": [
+				[
+					"b",
+					"a",
+					"n"
+				],
+				[
+					"d-voiced",
+					"ae"
+				],
+				[
+					"j-voiced",
+					"i"
+				],
+				[
+					"r",
+					"eu"
+				],
+				[
+					"g-voiced",
+					"i"
+				]
+			]
+		},
+		{
+			"id": "barojireugi",
+			"hangul": "바로지르기",
+			"pronounced": "바로지르기",
+			"roman": "baro jireugi",
+			"rr": "barojireugi",
+			"ipa": "pa.ɾo.dʑi.ɾɯ.gi",
+			"category": "hand",
+			"grade": 9,
+			"meaning": {
+				"en": "Punch with the arm opposite the front leg",
+				"da": "Slag (modsat arm / ben)"
+			},
+			"syllables": [
+				[
+					"b",
+					"a"
+				],
+				[
+					"r",
+					"o"
+				],
+				[
+					"j-voiced",
+					"i"
+				],
+				[
+					"r",
+					"eu"
+				],
+				[
+					"g-voiced",
+					"i"
+				]
+			]
+		},
+		{
+			"id": "sonnaleolgulbakkatchigi",
+			"hangul": "손날 얼굴바깥치기",
+			"pronounced": "손날 얼굴바깓치기",
+			"roman": "sonnal eolgul bakat-chigi",
+			"rr": "sonnal eolgulbakkatchigi",
+			"ipa": "son.nal.ʌl.gul.ba.k͈at̚.tɕʰi.gi",
+			"category": "hand",
+			"grade": 9,
+			"meaning": {
+				"en": "Knife-hand outward strike, high section",
+				"da": "Udadgående slag m. knivhånd"
+			},
+			"syllables": [
+				[
+					"s",
+					"o",
+					"n"
+				],
+				[
+					"n",
+					"a",
+					"l"
+				],
+				[
+					"silent",
+					"eo",
+					"l"
+				],
+				[
+					"g-voiced",
+					"u",
+					"l"
+				],
+				[
+					"b-voiced",
+					"a"
+				],
+				[
+					"kk",
+					"a",
+					"t-final"
+				],
+				[
+					"ch",
+					"i"
+				],
+				[
+					"g-voiced",
+					"i"
+				]
+			],
+			"note": {
+				"en": "A final ㅌ is said as ㄷ: 깥 → [깓].",
+				"da": "Et ㅌ sidst i en stavelse udtales som ㄷ: 깥 → [깓]."
+			}
+		},
+		{
+			"id": "baldeungdollyeochagi",
+			"hangul": "발등 돌려차기",
+			"pronounced": "발뜽 돌려차기",
+			"roman": "baldeung dollyo-chagi",
+			"rr": "baldeung dollyeochagi",
+			"ipa": "pal.t͈ɯŋ.tol.ljʌ.tɕʰa.gi",
+			"category": "kicks",
+			"grade": 9,
+			"meaning": {
+				"en": "Roundhouse kick with the instep",
+				"da": "Cirkelspark, hvor der rammes med vrist"
+			},
+			"syllables": [
+				[
+					"b",
+					"a",
+					"l"
+				],
+				[
+					"tt",
+					"eu",
+					"ng"
+				],
+				[
+					"d",
+					"o",
+					"l"
+				],
+				[
+					"l",
+					"yeo"
+				],
+				[
+					"ch",
+					"a"
+				],
+				[
+					"g-voiced",
+					"i"
+				]
+			],
+			"note": {
+				"en": "In this compound, ㄷ is said tense, as ㄸ: 발등 → [발뜽].",
+				"da": "I dette sammensatte ord udtales ㄷ spændt, som ㄸ: 발등 → [발뜽]."
+			}
+		},
+		{
+			"id": "hanbeongyeorugi",
+			"hangul": "한번겨루기",
+			"pronounced": "한번겨루기",
+			"roman": "han bon kireugi",
+			"rr": "hanbeongyeorugi",
+			"ipa": "han.bʌn.gjʌ.ɾu.gi",
+			"category": "basics",
+			"grade": 9,
+			"meaning": {
+				"en": "One-step sparring",
+				"da": "Et skridts kamp"
+			},
+			"syllables": [
+				[
+					"h",
+					"a",
+					"n"
+				],
+				[
+					"b-voiced",
+					"eo",
+					"n"
+				],
+				[
+					"g-voiced",
+					"yeo"
+				],
+				[
+					"r",
+					"u"
+				],
+				[
+					"g-voiced",
+					"i"
+				]
+			]
+		},
+		{
+			"id": "taegeugiljang",
+			"hangul": "태극일장",
+			"pronounced": "태그길짱",
+			"roman": "taegeuk il jang",
+			"rr": "taegeugiljang",
+			"ipa": "tʰɛ.gɯ.gil.t͈ɕaŋ",
+			"category": "poomsae",
+			"grade": 9,
+			"meaning": {
+				"en": "Taegeuk 1, the first poomsae",
+				"da": "Taegeuk 1, den første poomse"
+			},
+			"syllables": [
+				[
+					"t",
+					"ae"
+				],
+				[
+					"g-voiced",
+					"eu"
+				],
+				[
+					"g-voiced",
+					"i",
+					"l"
+				],
+				[
+					"jj",
+					"a",
+					"ng"
+				]
+			],
+			"note": {
+				"en": "The ㄱ of 극 moves on to 일, and 장 after ㄹ turns tense: 태극일장 → [태그길짱].",
+				"da": "ㄱ i 극 flytter over i 일, og 장 bliver spændt efter ㄹ: 태극일장 → [태그길짱]."
+			}
+		},
+		{
+			"id": "son",
+			"hangul": "손",
+			"pronounced": "손",
+			"roman": "son",
+			"rr": "son",
+			"ipa": "son",
+			"category": "body",
+			"grade": 9,
+			"meaning": {
+				"en": "Hand",
+				"da": "Hånd"
+			},
+			"syllables": [
+				[
+					"s",
+					"o",
+					"n"
+				]
+			]
+		},
+		{
+			"id": "sonnal",
+			"hangul": "손날",
+			"pronounced": "손날",
+			"roman": "sonnal",
+			"rr": "sonnal",
+			"ipa": "son.nal",
+			"category": "body",
+			"grade": 9,
+			"meaning": {
+				"en": "Knife hand",
+				"da": "Knivhånd"
+			},
+			"syllables": [
+				[
+					"s",
+					"o",
+					"n"
+				],
+				[
+					"n",
+					"a",
+					"l"
+				]
+			]
+		},
+		{
+			"id": "baldeung",
+			"hangul": "발등",
+			"pronounced": "발뜽",
+			"roman": "baldeung",
+			"rr": "baldeung",
+			"ipa": "pal.t͈ɯŋ",
+			"category": "body",
+			"grade": 9,
+			"meaning": {
+				"en": "Instep",
+				"da": "Vrist"
+			},
+			"syllables": [
+				[
+					"b",
+					"a",
+					"l"
+				],
+				[
+					"tt",
+					"eu",
+					"ng"
+				]
+			],
+			"note": {
+				"en": "In this compound, ㄷ is said tense, as ㄸ: 발등 → [발뜽].",
+				"da": "I dette sammensatte ord udtales ㄷ spændt, som ㄸ: 발등 → [발뜽]."
+			}
+		},
+		{
+			"id": "dwichuk",
+			"hangul": "뒤축",
+			"pronounced": "뒤축",
+			"roman": "dwichook",
+			"rr": "dwichuk",
+			"ipa": "tɥi.tɕʰuk̚",
+			"category": "body",
+			"grade": 9,
+			"meaning": {
+				"en": "Underside of the heel",
+				"da": "Underside af hæl"
+			},
+			"syllables": [
+				[
+					"d",
+					"wi"
+				],
+				[
+					"ch",
+					"u",
+					"k-final"
+				]
+			]
+		},
+		{
+			"id": "chigi",
+			"hangul": "치기",
+			"pronounced": "치기",
+			"roman": "chigi",
+			"rr": "chigi",
+			"ipa": "tɕʰi.gi",
+			"category": "words",
+			"grade": 9,
+			"meaning": {
+				"en": "Strike (from the shoulder)",
+				"da": "Slag, der kommer fra skulderen"
+			},
+			"syllables": [
+				[
+					"ch",
+					"i"
+				],
+				[
+					"g-voiced",
+					"i"
+				]
+			]
+		},
+		{
+			"id": "dollyeo",
+			"hangul": "돌려",
+			"pronounced": "돌려",
+			"roman": "dollyo",
+			"rr": "dollyeo",
+			"ipa": "tol.ljʌ",
+			"category": "words",
+			"grade": 9,
+			"meaning": {
+				"en": "Circular, turning",
+				"da": "Cirkel"
+			},
+			"syllables": [
+				[
+					"d",
+					"o",
+					"l"
+				],
+				[
+					"l",
+					"yeo"
+				]
+			]
+		},
+		{
+			"id": "pum",
+			"hangul": "품",
+			"pronounced": "품",
+			"roman": "poom",
+			"rr": "pum",
+			"ipa": "pʰum",
+			"category": "words",
+			"grade": 9,
+			"meaning": {
+				"en": "Form, basic technique",
+				"da": "Grundteknik"
+			},
+			"syllables": [
+				[
+					"p",
+					"u",
+					"m"
+				]
+			]
+		},
+		{
+			"id": "il",
+			"hangul": "일",
+			"pronounced": "일",
+			"roman": "il",
+			"rr": "il",
+			"ipa": "il",
+			"category": "ordinals",
+			"grade": 9,
+			"meaning": {
+				"en": "One, first (as in Taegeuk il jang)",
+				"da": "En, første (som i Taegeuk il jang)"
+			},
+			"syllables": [
+				[
+					"silent",
+					"i",
+					"l"
+				]
+			]
+		},
+		{
+			"id": "i",
+			"hangul": "이",
+			"pronounced": "이",
+			"roman": "yi",
+			"rr": "i",
+			"ipa": "i",
+			"category": "ordinals",
+			"grade": 9,
+			"meaning": {
+				"en": "Two, second",
+				"da": "To, anden"
+			},
+			"syllables": [
+				[
+					"silent",
+					"i"
+				]
+			]
+		},
+		{
+			"id": "dwitgubi",
+			"hangul": "뒷굽이",
+			"pronounced": "뒤꾸비",
+			"roman": "dwit-koobi",
+			"rr": "dwitgubi",
+			"ipa": "tɥi.k͈u.bi",
+			"category": "stances",
+			"grade": 8,
+			"meaning": {
+				"en": "Back stance",
+				"da": "Sidestand"
+			},
+			"syllables": [
+				[
+					"d",
+					"wi"
+				],
+				[
+					"kk",
+					"u"
+				],
+				[
+					"b-voiced",
+					"i"
+				]
+			],
+			"note": {
+				"en": "The ㅅ in 뒷 is not said, but it makes the next ㄱ tense, and the ㅂ moves on to 이: 뒷굽이 → [뒤꾸비].",
+				"da": "ㅅ i 뒷 udtales ikke, men gør det næste ㄱ spændt, og ㅂ flytter over i 이: 뒷굽이 → [뒤꾸비]."
+			}
+		},
+		{
+			"id": "anpalmokmomtongbakkatmakgi",
+			"hangul": "안팔목 몸통바깥막기",
+			"pronounced": "안팔목 몸통바깐막끼",
+			"roman": "anpalmok momtong bakatmakki",
+			"rr": "anpalmok momtongbakkanmakgi",
+			"ipa": "an.pʰal.mok̚.mom.tʰoŋ.ba.k͈an.mak̚.k͈i",
+			"category": "hand",
+			"grade": 8,
+			"meaning": {
+				"en": "Middle section outward block with the inner forearm",
+				"da": "Udadgående blokering m. inderside af underarm"
+			},
+			"syllables": [
+				[
+					"silent",
+					"a",
+					"n"
+				],
+				[
+					"p",
+					"a",
+					"l"
+				],
+				[
+					"m",
+					"o",
+					"k-final"
+				],
+				[
+					"m",
+					"o",
+					"m"
+				],
+				[
+					"t",
+					"o",
+					"ng"
+				],
+				[
+					"b-voiced",
+					"a"
+				],
+				[
+					"kk",
+					"a",
+					"n"
+				],
+				[
+					"m",
+					"a",
+					"k-final"
+				],
+				[
+					"kk",
+					"i"
+				]
+			],
+			"note": {
+				"en": "Before ㅁ, a final ㅌ is said as ㄴ: 깥막 → [깐막]. ㄱ after a final ㄱ is said tense, as ㄲ: 막기 → [막끼].",
+				"da": "Før ㅁ udtales et ㅌ sidst i stavelsen som ㄴ: 깥막 → [깐막]. ㄱ efter et ㄱ udtales spændt, som ㄲ: 막기 → [막끼]."
+			}
+		},
+		{
+			"id": "sonnaleolgulanchigi",
+			"hangul": "손날 얼굴안치기",
+			"pronounced": "손날 얼굴안치기",
+			"roman": "sonnal eolgul anchigi",
+			"rr": "sonnal eolgulanchigi",
+			"ipa": "son.nal.ʌl.gul.an.tɕʰi.gi",
+			"category": "hand",
+			"grade": 8,
+			"meaning": {
+				"en": "Knife-hand inward strike, high section",
+				"da": "Slag med knivhånd i høj sektion"
+			},
+			"syllables": [
+				[
+					"s",
+					"o",
+					"n"
+				],
+				[
+					"n",
+					"a",
+					"l"
+				],
+				[
+					"silent",
+					"eo",
+					"l"
+				],
+				[
+					"g-voiced",
+					"u",
+					"l"
+				],
+				[
+					"silent",
+					"a",
+					"n"
+				],
+				[
+					"ch",
+					"i"
+				],
+				[
+					"g-voiced",
+					"i"
+				]
+			]
+		},
+		{
+			"id": "hansonnaljebipummokchigi",
+			"hangul": "한손날 제비품목치기",
+			"pronounced": "한손날 제비품목치기",
+			"roman": "hansonnal jebipoom mok-chigi",
+			"rr": "hansonnal jebipummokchigi",
+			"ipa": "han.son.nal.tɕe.bi.pʰum.mok̚.tɕʰi.gi",
+			"category": "hand",
+			"grade": 8,
+			"meaning": {
+				"en": "Swallow-form neck strike with one knife hand",
+				"da": "Slag mod hals (modsat arm / ben)"
+			},
+			"syllables": [
+				[
+					"h",
+					"a",
+					"n"
+				],
+				[
+					"s",
+					"o",
+					"n"
+				],
+				[
+					"n",
+					"a",
+					"l"
+				],
+				[
+					"j",
+					"e"
+				],
+				[
+					"b-voiced",
+					"i"
+				],
+				[
+					"p",
+					"u",
+					"m"
+				],
+				[
+					"m",
+					"o",
+					"k-final"
+				],
+				[
+					"ch",
+					"i"
+				],
+				[
+					"g-voiced",
+					"i"
+				]
+			]
+		},
+		{
+			"id": "sonnalmomtongmakgi",
+			"hangul": "손날 몸통막기",
+			"pronounced": "손날 몸통막끼",
+			"roman": "sonnal momtongmakki",
+			"rr": "sonnal momtongmakgi",
+			"ipa": "son.nal.mom.tʰoŋ.mak̚.k͈i",
+			"category": "hand",
+			"grade": 8,
+			"meaning": {
+				"en": "Knife-hand block, middle section",
+				"da": "Knivhånds blokering"
+			},
+			"syllables": [
+				[
+					"s",
+					"o",
+					"n"
+				],
+				[
+					"n",
+					"a",
+					"l"
+				],
+				[
+					"m",
+					"o",
+					"m"
+				],
+				[
+					"t",
+					"o",
+					"ng"
+				],
+				[
+					"m",
+					"a",
+					"k-final"
+				],
+				[
+					"kk",
+					"i"
+				]
+			],
+			"note": {
+				"en": "ㄱ after a final ㄱ is said tense, as ㄲ: 막기 → [막끼].",
+				"da": "ㄱ efter et ㄱ udtales spændt, som ㄲ: 막기 → [막끼]."
+			}
+		},
+		{
+			"id": "hansonnalmomtongbakkatmakgi",
+			"hangul": "한손날 몸통바깥막기",
+			"pronounced": "한손날 몸통바깐막끼",
+			"roman": "hansonnal momtong bakatmakki",
+			"rr": "hansonnal momtongbakkanmakgi",
+			"ipa": "han.son.nal.mom.tʰoŋ.ba.k͈an.mak̚.k͈i",
+			"category": "hand",
+			"grade": 8,
+			"meaning": {
+				"en": "Single knife-hand outward block, middle section",
+				"da": "Enkelt knivhånds blokering"
+			},
+			"syllables": [
+				[
+					"h",
+					"a",
+					"n"
+				],
+				[
+					"s",
+					"o",
+					"n"
+				],
+				[
+					"n",
+					"a",
+					"l"
+				],
+				[
+					"m",
+					"o",
+					"m"
+				],
+				[
+					"t",
+					"o",
+					"ng"
+				],
+				[
+					"b-voiced",
+					"a"
+				],
+				[
+					"kk",
+					"a",
+					"n"
+				],
+				[
+					"m",
+					"a",
+					"k-final"
+				],
+				[
+					"kk",
+					"i"
+				]
+			],
+			"note": {
+				"en": "Before ㅁ, a final ㅌ is said as ㄴ: 깥막 → [깐막]. ㄱ after a final ㄱ is said tense, as ㄲ: 막기 → [막끼].",
+				"da": "Før ㅁ udtales et ㅌ sidst i stavelsen som ㄴ: 깥막 → [깐막]. ㄱ efter et ㄱ udtales spændt, som ㄲ: 막기 → [막끼]."
+			}
+		},
+		{
+			"id": "dubeonmomtongjireugi",
+			"hangul": "두번 몸통지르기",
+			"pronounced": "두번 몸통지르기",
+			"roman": "doo bon momtong jireugi",
+			"rr": "dubeon momtongjireugi",
+			"ipa": "tu.bʌn.mom.tʰoŋ.dʑi.ɾɯ.gi",
+			"category": "hand",
+			"grade": 8,
+			"meaning": {
+				"en": "Double punch, middle section",
+				"da": "Dobbelt slag"
+			},
+			"syllables": [
+				[
+					"d",
+					"u"
+				],
+				[
+					"b-voiced",
+					"eo",
+					"n"
+				],
+				[
+					"m",
+					"o",
+					"m"
+				],
+				[
+					"t",
+					"o",
+					"ng"
+				],
+				[
+					"j-voiced",
+					"i"
+				],
+				[
+					"r",
+					"eu"
+				],
+				[
+					"g-voiced",
+					"i"
+				]
+			]
+		},
+		{
+			"id": "apchukdollyeochagi",
+			"hangul": "앞축 돌려차기",
+			"pronounced": "압축 돌려차기",
+			"roman": "apchook dollyo-chagi",
+			"rr": "apchuk dollyeochagi",
+			"ipa": "ap̚.tɕʰuk̚.tol.ljʌ.tɕʰa.gi",
+			"category": "kicks",
+			"grade": 8,
+			"meaning": {
+				"en": "Roundhouse kick with the ball of the foot",
+				"da": "Cirkelspark, hvor der rammes med fodballe"
+			},
+			"syllables": [
+				[
+					"silent",
+					"a",
+					"p-final"
+				],
+				[
+					"ch",
+					"u",
+					"k-final"
+				],
+				[
+					"d",
+					"o",
+					"l"
+				],
+				[
+					"l",
+					"yeo"
+				],
+				[
+					"ch",
+					"a"
+				],
+				[
+					"g-voiced",
+					"i"
+				]
+			],
+			"note": {
+				"en": "A final ㅍ is said as ㅂ: 앞 → [압].",
+				"da": "Et ㅍ sidst i en stavelse udtales som ㅂ: 앞 → [압]."
+			}
+		},
+		{
+			"id": "taegeugijang",
+			"hangul": "태극이장",
+			"pronounced": "태그기장",
+			"roman": "taegeuk yi jang",
+			"rr": "taegeugijang",
+			"ipa": "tʰɛ.gɯ.gi.dʑaŋ",
+			"category": "poomsae",
+			"grade": 8,
+			"meaning": {
+				"en": "Taegeuk 2",
+				"da": "Taegeuk 2"
+			},
+			"syllables": [
+				[
+					"t",
+					"ae"
+				],
+				[
+					"g-voiced",
+					"eu"
+				],
+				[
+					"g-voiced",
+					"i"
+				],
+				[
+					"j-voiced",
+					"a",
+					"ng"
+				]
+			],
+			"note": {
+				"en": "The final ㄱ moves on to the next syllable: 극이 → [그기].",
+				"da": "Det sidste ㄱ flytter over i næste stavelse: 극이 → [그기]."
+			}
+		},
+		{
+			"id": "pal-arm",
+			"hangul": "팔",
+			"pronounced": "팔",
+			"roman": "pal",
+			"rr": "pal",
+			"ipa": "pʰal",
+			"category": "body",
+			"grade": 8,
+			"meaning": {
+				"en": "Arm",
+				"da": "Arm"
+			},
+			"syllables": [
+				[
+					"p",
+					"a",
+					"l"
+				]
+			]
+		},
+		{
+			"id": "palmok",
+			"hangul": "팔목",
+			"pronounced": "팔목",
+			"roman": "palmok",
+			"rr": "palmok",
+			"ipa": "pʰal.mok̚",
+			"category": "body",
+			"grade": 8,
+			"meaning": {
+				"en": "Forearm (wrist)",
+				"da": "Underarm (armhals)"
+			},
+			"syllables": [
+				[
+					"p",
+					"a",
+					"l"
+				],
+				[
+					"m",
+					"o",
+					"k-final"
+				]
+			]
+		},
+		{
+			"id": "anpalmok",
+			"hangul": "안팔목",
+			"pronounced": "안팔목",
+			"roman": "an-palmok",
+			"rr": "anpalmok",
+			"ipa": "an.pʰal.mok̚",
+			"category": "body",
+			"grade": 8,
+			"meaning": {
+				"en": "Inner forearm",
+				"da": "Inderside af underarm"
+			},
+			"syllables": [
+				[
+					"silent",
+					"a",
+					"n"
+				],
+				[
+					"p",
+					"a",
+					"l"
+				],
+				[
+					"m",
+					"o",
+					"k-final"
+				]
+			]
+		},
+		{
+			"id": "bakkatpalmok",
+			"hangul": "바깥팔목",
+			"pronounced": "바깓팔목",
+			"roman": "bakat-palmok",
+			"rr": "bakkatpalmok",
+			"ipa": "pa.k͈at̚.pʰal.mok̚",
+			"category": "body",
+			"grade": 8,
+			"meaning": {
+				"en": "Outer forearm",
+				"da": "Yderside af underarm"
+			},
+			"syllables": [
+				[
+					"b",
+					"a"
+				],
+				[
+					"kk",
+					"a",
+					"t-final"
+				],
+				[
+					"p",
+					"a",
+					"l"
+				],
+				[
+					"m",
+					"o",
+					"k-final"
+				]
+			],
+			"note": {
+				"en": "A final ㅌ is said as ㄷ: 깥 → [깓].",
+				"da": "Et ㅌ sidst i en stavelse udtales som ㄷ: 깥 → [깓]."
+			}
+		},
+		{
+			"id": "balnal",
+			"hangul": "발날",
+			"pronounced": "발랄",
+			"roman": "balnal",
+			"rr": "ballal",
+			"ipa": "pal.lal",
+			"category": "body",
+			"grade": 8,
+			"meaning": {
+				"en": "Foot blade (knife foot)",
+				"da": "Knivfod"
+			},
+			"syllables": [
+				[
+					"b",
+					"a",
+					"l"
+				],
+				[
+					"l",
+					"a",
+					"l"
+				]
+			],
+			"note": {
+				"en": "ㄴ after ㄹ is said as ㄹ: 발날 → [발랄].",
+				"da": "ㄴ efter ㄹ udtales som ㄹ: 발날 → [발랄]."
+			}
+		},
+		{
+			"id": "apchuk",
+			"hangul": "앞축",
+			"pronounced": "압축",
+			"roman": "apchook",
+			"rr": "apchuk",
+			"ipa": "ap̚.tɕʰuk̚",
+			"category": "body",
+			"grade": 8,
+			"meaning": {
+				"en": "Ball of the foot",
+				"da": "Fodballe"
+			},
+			"syllables": [
+				[
+					"silent",
+					"a",
+					"p-final"
+				],
+				[
+					"ch",
+					"u",
+					"k-final"
+				]
+			],
+			"note": {
+				"en": "A final ㅍ is said as ㅂ: 앞 → [압].",
+				"da": "Et ㅍ sidst i en stavelse udtales som ㅂ: 앞 → [압]."
+			}
+		},
+		{
+			"id": "jebipum",
+			"hangul": "제비품",
+			"pronounced": "제비품",
+			"roman": "jebipoom",
+			"rr": "jebipum",
+			"ipa": "tɕe.bi.pʰum",
+			"category": "words",
+			"grade": 8,
+			"meaning": {
+				"en": "Swallow form",
+				"da": "Svaleteknik"
+			},
+			"syllables": [
+				[
+					"j",
+					"e"
+				],
+				[
+					"b-voiced",
+					"i"
+				],
+				[
+					"p",
+					"u",
+					"m"
+				]
+			]
+		},
+		{
+			"id": "mok",
+			"hangul": "목",
+			"pronounced": "목",
+			"roman": "mok",
+			"rr": "mok",
+			"ipa": "mok̚",
+			"category": "body",
+			"grade": 8,
+			"meaning": {
+				"en": "Neck",
+				"da": "Hals"
+			},
+			"syllables": [
+				[
+					"m",
+					"o",
+					"k-final"
+				]
+			]
+		},
+		{
+			"id": "yeop",
+			"hangul": "옆",
+			"pronounced": "엽",
+			"roman": "yeop",
+			"rr": "yeop",
+			"ipa": "jʌp̚",
+			"category": "words",
+			"grade": 8,
+			"meaning": {
+				"en": "Side",
+				"da": "Side"
+			},
+			"syllables": [
+				[
+					"silent",
+					"yeo",
+					"p-final"
+				]
+			],
+			"note": {
+				"en": "A final ㅍ is said as ㅂ: 옆 → [엽].",
+				"da": "Et ㅍ sidst i en stavelse udtales som ㅂ: 옆 → [엽]."
+			}
+		},
+		{
+			"id": "sam",
+			"hangul": "삼",
+			"pronounced": "삼",
+			"roman": "sam",
+			"rr": "sam",
+			"ipa": "sam",
+			"category": "ordinals",
+			"grade": 8,
+			"meaning": {
+				"en": "Three, third",
+				"da": "Tre, tredje"
+			},
+			"syllables": [
+				[
+					"s",
+					"a",
+					"m"
+				]
+			]
+		},
+		{
+			"id": "jebipummokchigi",
+			"hangul": "제비품목치기",
+			"pronounced": "제비품목치기",
+			"roman": "jebipoom mok-chigi",
+			"rr": "jebipummokchigi",
+			"ipa": "tɕe.bi.pʰum.mok̚.tɕʰi.gi",
+			"category": "hand",
+			"grade": 7,
+			"meaning": {
+				"en": "Swallow-form neck strike",
+				"da": "Slag mod hals, svaleteknik"
+			},
+			"syllables": [
+				[
+					"j",
+					"e"
+				],
+				[
+					"b-voiced",
+					"i"
+				],
+				[
+					"p",
+					"u",
+					"m"
+				],
+				[
+					"m",
+					"o",
+					"k-final"
+				],
+				[
+					"ch",
+					"i"
+				],
+				[
+					"g-voiced",
+					"i"
+				]
+			]
+		},
+		{
+			"id": "batangsonmomtongnulleomakgi",
+			"hangul": "바탕손 몸통눌러막기",
+			"pronounced": "바탕손 몸통눌러막끼",
+			"roman": "batangson momtong nulleomakki",
+			"rr": "batangson momtongnulleomakgi",
+			"ipa": "pa.tʰaŋ.son.mom.tʰoŋ.nul.lʌ.mak̚.k͈i",
+			"category": "hand",
+			"grade": 7,
+			"meaning": {
+				"en": "Palm-heel pressing block, middle section",
+				"da": "Nedadgående blokering med håndrod"
+			},
+			"syllables": [
+				[
+					"b",
+					"a"
+				],
+				[
+					"t",
+					"a",
+					"ng"
+				],
+				[
+					"s",
+					"o",
+					"n"
+				],
+				[
+					"m",
+					"o",
+					"m"
+				],
+				[
+					"t",
+					"o",
+					"ng"
+				],
+				[
+					"n",
+					"u",
+					"l"
+				],
+				[
+					"l",
+					"eo"
+				],
+				[
+					"m",
+					"a",
+					"k-final"
+				],
+				[
+					"kk",
+					"i"
+				]
+			],
+			"note": {
+				"en": "ㄱ after a final ㄱ is said tense, as ㄲ: 막기 → [막끼].",
+				"da": "ㄱ efter et ㄱ udtales spændt, som ㄲ: 막기 → [막끼]."
+			}
+		},
+		{
+			"id": "pyeonsonkkeutsewojjireugi",
+			"hangul": "편손끝 세워찌르기",
+			"pronounced": "편손끋 세워찌르기",
+			"roman": "pyeonson-keut seweo chireugi",
+			"rr": "pyeonsonkkeut sewojjireugi",
+			"ipa": "pʰjʌn.son.k͈ɯt̚.se.wʌ.t͈ɕi.ɾɯ.gi",
+			"category": "hand",
+			"grade": 7,
+			"meaning": {
+				"en": "Vertical spear-hand thrust",
+				"da": "Fingerstik med lodret håndstilling"
+			},
+			"syllables": [
+				[
+					"p",
+					"yeo",
+					"n"
+				],
+				[
+					"s",
+					"o",
+					"n"
+				],
+				[
+					"kk",
+					"eu",
+					"t-final"
+				],
+				[
+					"s",
+					"e"
+				],
+				[
+					"silent",
+					"wo"
+				],
+				[
+					"jj",
+					"i"
+				],
+				[
+					"r",
+					"eu"
+				],
+				[
+					"g-voiced",
+					"i"
+				]
+			],
+			"note": {
+				"en": "A final ㅌ is said as ㄷ: 끝 → [끋].",
+				"da": "Et ㅌ sidst i en stavelse udtales som ㄷ: 끝 → [끋]."
+			}
+		},
+		{
+			"id": "hansonnalmomtongyeopmakgi",
+			"hangul": "한손날 몸통옆막기",
+			"pronounced": "한손날 몸통염막끼",
+			"roman": "hansonnal momtong yeopmakki",
+			"rr": "hansonnal momtongyeommakgi",
+			"ipa": "han.son.nal.mom.tʰoŋ.jʌm.mak̚.k͈i",
+			"category": "hand",
+			"grade": 7,
+			"meaning": {
+				"en": "Single knife-hand side block, middle section",
+				"da": "Enkelt knivhånds blokering til siden"
+			},
+			"syllables": [
+				[
+					"h",
+					"a",
+					"n"
+				],
+				[
+					"s",
+					"o",
+					"n"
+				],
+				[
+					"n",
+					"a",
+					"l"
+				],
+				[
+					"m",
+					"o",
+					"m"
+				],
+				[
+					"t",
+					"o",
+					"ng"
+				],
+				[
+					"silent",
+					"yeo",
+					"m"
+				],
+				[
+					"m",
+					"a",
+					"k-final"
+				],
+				[
+					"kk",
+					"i"
+				]
+			],
+			"note": {
+				"en": "Before ㅁ, a final ㅍ is said as ㅁ: 옆막 → [염막]. ㄱ after a final ㄱ is said tense, as ㄲ: 막기 → [막끼].",
+				"da": "Før ㅁ udtales et ㅍ sidst i stavelsen som ㅁ: 옆막 → [염막]. ㄱ efter et ㄱ udtales spændt, som ㄲ: 막기 → [막끼]."
+			}
+		},
+		{
+			"id": "bandalchagi",
+			"hangul": "반달차기",
+			"pronounced": "반달차기",
+			"roman": "bandal-chagi",
+			"rr": "bandalchagi",
+			"ipa": "pan.dal.tɕʰa.gi",
+			"category": "kicks",
+			"grade": 7,
+			"meaning": {
+				"en": "Half-moon kick",
+				"da": "Halvmånespark"
+			},
+			"syllables": [
+				[
+					"b",
+					"a",
+					"n"
+				],
+				[
+					"d-voiced",
+					"a",
+					"l"
+				],
+				[
+					"ch",
+					"a"
+				],
+				[
+					"g-voiced",
+					"i"
+				]
+			]
+		},
+		{
+			"id": "mireochagi",
+			"hangul": "밀어차기",
+			"pronounced": "미러차기",
+			"roman": "mileo-chagi",
+			"rr": "mireochagi",
+			"ipa": "mi.ɾʌ.tɕʰa.gi",
+			"category": "kicks",
+			"grade": 7,
+			"meaning": {
+				"en": "Pushing kick",
+				"da": "Skubbe spark"
+			},
+			"syllables": [
+				[
+					"m",
+					"i"
+				],
+				[
+					"r",
+					"eo"
+				],
+				[
+					"ch",
+					"a"
+				],
+				[
+					"g-voiced",
+					"i"
+				]
+			],
+			"note": {
+				"en": "The final ㄹ moves on to the next syllable: 밀어 → [미러].",
+				"da": "Det sidste ㄹ flytter over i næste stavelse: 밀어 → [미러]."
+			}
+		},
+		{
+			"id": "taegeuksamjang",
+			"hangul": "태극삼장",
+			"pronounced": "태극쌈장",
+			"roman": "taegeuk sam jang",
+			"rr": "taegeuksamjang",
+			"ipa": "tʰɛ.gɯk̚.s͈am.dʑaŋ",
+			"category": "poomsae",
+			"grade": 7,
+			"meaning": {
+				"en": "Taegeuk 3",
+				"da": "Taegeuk 3"
+			},
+			"syllables": [
+				[
+					"t",
+					"ae"
+				],
+				[
+					"g-voiced",
+					"eu",
+					"k-final"
+				],
+				[
+					"ss",
+					"a",
+					"m"
+				],
+				[
+					"j-voiced",
+					"a",
+					"ng"
+				]
+			],
+			"note": {
+				"en": "ㅅ after a final ㄱ is said tense, as ㅆ: 극삼 → [극쌈].",
+				"da": "ㅅ efter et ㄱ udtales spændt, som ㅆ: 극삼 → [극쌈]."
+			}
+		},
+		{
+			"id": "hosinsul",
+			"hangul": "호신술",
+			"pronounced": "호신술",
+			"roman": "hosinsul",
+			"rr": "hosinsul",
+			"ipa": "ho.ɕin.sul",
+			"category": "basics",
+			"grade": 7,
+			"meaning": {
+				"en": "Self-defence",
+				"da": "Selvforsvar"
+			},
+			"syllables": [
+				[
+					"h",
+					"o"
+				],
+				[
+					"s-palatal",
+					"i",
+					"n"
+				],
+				[
+					"s",
+					"u",
+					"l"
+				]
+			]
+		},
+		{
+			"id": "sewunjumeok",
+			"hangul": "세운주먹",
+			"pronounced": "세운주먹",
+			"roman": "sewoon-jumeok",
+			"rr": "seunjumeok",
+			"ipa": "se.un.dʑu.mʌk̚",
+			"category": "body",
+			"grade": 7,
+			"meaning": {
+				"en": "Vertical fist",
+				"da": "Lodret håndstilling med knyttet hånd"
+			},
+			"syllables": [
+				[
+					"s",
+					"e"
+				],
+				[
+					"silent",
+					"u",
+					"n"
+				],
+				[
+					"j-voiced",
+					"u"
+				],
+				[
+					"m",
+					"eo",
+					"k-final"
+				]
+			]
+		},
+		{
+			"id": "batangson",
+			"hangul": "바탕손",
+			"pronounced": "바탕손",
+			"roman": "batangson",
+			"rr": "batangson",
+			"ipa": "pa.tʰaŋ.son",
+			"category": "body",
+			"grade": 7,
+			"meaning": {
+				"en": "Palm heel",
+				"da": "Håndrod"
+			},
+			"syllables": [
+				[
+					"b",
+					"a"
+				],
+				[
+					"t",
+					"a",
+					"ng"
+				],
+				[
+					"s",
+					"o",
+					"n"
+				]
+			]
+		},
+		{
+			"id": "sondeung",
+			"hangul": "손등",
+			"pronounced": "손뜽",
+			"roman": "son-deung",
+			"rr": "sondeung",
+			"ipa": "son.t͈ɯŋ",
+			"category": "body",
+			"grade": 7,
+			"meaning": {
+				"en": "Back of the hand",
+				"da": "Håndryggen"
+			},
+			"syllables": [
+				[
+					"s",
+					"o",
+					"n"
+				],
+				[
+					"tt",
+					"eu",
+					"ng"
+				]
+			],
+			"note": {
+				"en": "In this compound, ㄷ is said tense, as ㄸ: 손등 → [손뜽].",
+				"da": "I dette sammensatte ord udtales ㄷ spændt, som ㄸ: 손등 → [손뜽]."
+			}
+		},
+		{
+			"id": "sonkkeut",
+			"hangul": "손끝",
+			"pronounced": "손끋",
+			"roman": "son-keut",
+			"rr": "sonkkeut",
+			"ipa": "son.k͈ɯt̚",
+			"category": "body",
+			"grade": 7,
+			"meaning": {
+				"en": "Fingertips",
+				"da": "Fingerspidserne"
+			},
+			"syllables": [
+				[
+					"s",
+					"o",
+					"n"
+				],
+				[
+					"kk",
+					"eu",
+					"t-final"
+				]
+			],
+			"note": {
+				"en": "A final ㅌ is said as ㄷ: 끝 → [끋].",
+				"da": "Et ㅌ sidst i en stavelse udtales som ㄷ: 끝 → [끋]."
+			}
+		},
+		{
+			"id": "pyeonsonkkeut",
+			"hangul": "편손끝",
+			"pronounced": "편손끋",
+			"roman": "pyeonson-keut",
+			"rr": "pyeonsonkkeut",
+			"ipa": "pʰjʌn.son.k͈ɯt̚",
+			"category": "body",
+			"grade": 7,
+			"meaning": {
+				"en": "Spear hand",
+				"da": "Fingerstik"
+			},
+			"syllables": [
+				[
+					"p",
+					"yeo",
+					"n"
+				],
+				[
+					"s",
+					"o",
+					"n"
+				],
+				[
+					"kk",
+					"eu",
+					"t-final"
+				]
+			],
+			"note": {
+				"en": "A final ㅌ is said as ㄷ: 끝 → [끋].",
+				"da": "Et ㅌ sidst i en stavelse udtales som ㄷ: 끝 → [끋]."
+			}
+		},
+		{
+			"id": "balbadak",
+			"hangul": "발바닥",
+			"pronounced": "발빠닥",
+			"roman": "balbadak",
+			"rr": "balbadak",
+			"ipa": "pal.p͈a.dak̚",
+			"category": "body",
+			"grade": 7,
+			"meaning": {
+				"en": "Sole of the foot",
+				"da": "Fodsål"
+			},
+			"syllables": [
+				[
+					"b",
+					"a",
+					"l"
+				],
+				[
+					"pp",
+					"a"
+				],
+				[
+					"d-voiced",
+					"a",
+					"k-final"
+				]
+			],
+			"note": {
+				"en": "In this compound, ㅂ is said tense, as ㅃ: 발바 → [발빠].",
+				"da": "I dette sammensatte ord udtales ㅂ spændt, som ㅃ: 발바 → [발빠]."
+			}
+		},
+		{
+			"id": "jjireugi",
+			"hangul": "찌르기",
+			"pronounced": "찌르기",
+			"roman": "chireugi",
+			"rr": "jjireugi",
+			"ipa": "t͈ɕi.ɾɯ.gi",
+			"category": "words",
+			"grade": 7,
+			"meaning": {
+				"en": "Thrust (with the fingertips)",
+				"da": "Stikslag"
+			},
+			"syllables": [
+				[
+					"jj",
+					"i"
+				],
+				[
+					"r",
+					"eu"
+				],
+				[
+					"g-voiced",
+					"i"
+				]
+			]
+		},
+		{
+			"id": "dubeon",
+			"hangul": "두번",
+			"pronounced": "두번",
+			"roman": "doo bon",
+			"rr": "dubeon",
+			"ipa": "tu.bʌn",
+			"category": "words",
+			"grade": 7,
+			"meaning": {
+				"en": "Twice, double",
+				"da": "To gange, dobbelt"
+			},
+			"syllables": [
+				[
+					"d",
+					"u"
+				],
+				[
+					"b-voiced",
+					"eo",
+					"n"
+				]
+			]
+		},
+		{
+			"id": "mireo",
+			"hangul": "밀어",
+			"pronounced": "미러",
+			"roman": "mileo",
+			"rr": "mireo",
+			"ipa": "mi.ɾʌ",
+			"category": "words",
+			"grade": 7,
+			"meaning": {
+				"en": "Push",
+				"da": "Skubbe"
+			},
+			"syllables": [
+				[
+					"m",
+					"i"
+				],
+				[
+					"r",
+					"eo"
+				]
+			],
+			"note": {
+				"en": "The final ㄹ moves on to the next syllable: 밀어 → [미러].",
+				"da": "Det sidste ㄹ flytter over i næste stavelse: 밀어 → [미러]."
+			}
+		},
+		{
+			"id": "sa",
+			"hangul": "사",
+			"pronounced": "사",
+			"roman": "sah",
+			"rr": "sa",
+			"ipa": "sa",
+			"category": "ordinals",
+			"grade": 7,
+			"meaning": {
+				"en": "Four, fourth",
+				"da": "Fire, fjerde"
+			},
+			"syllables": [
+				[
+					"s",
+					"a"
+				]
+			]
+		},
+		{
+			"id": "galyeo",
+			"hangul": "갈려",
+			"pronounced": "갈려",
+			"roman": "kalyeo",
+			"rr": "gallyeo",
+			"ipa": "kal.ljʌ",
+			"category": "commands",
+			"grade": 7,
+			"meaning": {
+				"en": "Break! (separate)",
+				"da": "Stop / \"break\""
+			},
+			"syllables": [
+				[
+					"g",
+					"a",
+					"l"
+				],
+				[
+					"l",
+					"yeo"
+				]
+			]
+		},
+		{
+			"id": "gyesok",
+			"hangul": "계속",
+			"pronounced": "계속",
+			"roman": "gyesok",
+			"rr": "gyesok",
+			"ipa": "kje.sok̚",
+			"category": "commands",
+			"grade": 7,
+			"meaning": {
+				"en": "Continue",
+				"da": "Fortsæt"
+			},
+			"syllables": [
+				[
+					"g",
+					"ye"
+				],
+				[
+					"s",
+					"o",
+					"k-final"
+				]
+			]
+		},
+		{
+			"id": "oreunseogi",
+			"hangul": "오른서기",
+			"pronounced": "오른서기",
+			"roman": "oreun-seogi",
+			"rr": "oreunseogi",
+			"ipa": "o.ɾɯn.sʌ.gi",
+			"category": "stances",
+			"grade": 6,
+			"meaning": {
+				"en": "Right stance",
+				"da": "Højre stand"
+			},
+			"syllables": [
+				[
+					"silent",
+					"o"
+				],
+				[
+					"r",
+					"eu",
+					"n"
+				],
+				[
+					"s",
+					"eo"
+				],
+				[
+					"g-voiced",
+					"i"
+				]
+			]
+		},
+		{
+			"id": "oenseogi",
+			"hangul": "왼서기",
+			"pronounced": "왼서기",
+			"roman": "oen-seogi",
+			"rr": "oenseogi",
+			"ipa": "wen.sʌ.gi",
+			"category": "stances",
+			"grade": 6,
+			"meaning": {
+				"en": "Left stance",
+				"da": "Venstre stand"
+			},
+			"syllables": [
+				[
+					"silent",
+					"oe",
+					"n"
+				],
+				[
+					"s",
+					"eo"
+				],
+				[
+					"g-voiced",
+					"i"
+				]
+			]
+		},
+		{
+			"id": "apkkoaseogi",
+			"hangul": "앞꼬아서기",
+			"pronounced": "압꼬아서기",
+			"roman": "ap-koa-seogi",
+			"rr": "apkkoaseogi",
+			"ipa": "ap̚.k͈o.a.sʌ.gi",
+			"category": "stances",
+			"grade": 6,
+			"meaning": {
+				"en": "Front cross stance",
+				"da": "Forlæns krydsstand"
+			},
+			"syllables": [
+				[
+					"silent",
+					"a",
+					"p-final"
+				],
+				[
+					"kk",
+					"o"
+				],
+				[
+					"silent",
+					"a"
+				],
+				[
+					"s",
+					"eo"
+				],
+				[
+					"g-voiced",
+					"i"
+				]
+			],
+			"note": {
+				"en": "A final ㅍ is said as ㅂ: 앞 → [압].",
+				"da": "Et ㅍ sidst i en stavelse udtales som ㅂ: 앞 → [압]."
+			}
+		},
+		{
+			"id": "dwikkoaseogi",
+			"hangul": "뒤꼬아서기",
+			"pronounced": "뒤꼬아서기",
+			"roman": "dwit-koa-seogi",
+			"rr": "dwikkoaseogi",
+			"ipa": "tɥi.k͈o.a.sʌ.gi",
+			"category": "stances",
+			"grade": 6,
+			"meaning": {
+				"en": "Back cross stance (support stance)",
+				"da": "Støttestand (baglæns krydsstand)"
+			},
+			"syllables": [
+				[
+					"d",
+					"wi"
+				],
+				[
+					"kk",
+					"o"
+				],
+				[
+					"silent",
+					"a"
+				],
+				[
+					"s",
+					"eo"
+				],
+				[
+					"g-voiced",
+					"i"
+				]
+			]
+		},
+		{
+			"id": "mejumeokmomtongnaeryeochigi",
+			"hangul": "메주먹 몸통내려치기",
+			"pronounced": "메주먹 몸통내려치기",
+			"roman": "me-jumeok momtong naeryo-chigi",
+			"rr": "mejumeok momtongnaeryeochigi",
+			"ipa": "me.dʑu.mʌk̚.mom.tʰoŋ.nɛ.ɾjʌ.tɕʰi.gi",
+			"category": "hand",
+			"grade": 6,
+			"meaning": {
+				"en": "Hammer-fist downward strike, middle section",
+				"da": "Nedadgående slag med ydersiden af knyttet hånd"
+			},
+			"syllables": [
+				[
+					"m",
+					"e"
+				],
+				[
+					"j-voiced",
+					"u"
+				],
+				[
+					"m",
+					"eo",
+					"k-final"
+				],
+				[
+					"m",
+					"o",
+					"m"
+				],
+				[
+					"t",
+					"o",
+					"ng"
+				],
+				[
+					"n",
+					"ae"
+				],
+				[
+					"r",
+					"yeo"
+				],
+				[
+					"ch",
+					"i"
+				],
+				[
+					"g-voiced",
+					"i"
+				]
+			]
+		},
+		{
+			"id": "palgupdollyeochigi",
+			"hangul": "팔굽 돌려치기",
+			"pronounced": "팔굽 돌려치기",
+			"roman": "palkoop dollyo-chigi",
+			"rr": "palgup dollyeochigi",
+			"ipa": "pʰal.gup̚.tol.ljʌ.tɕʰi.gi",
+			"category": "hand",
+			"grade": 6,
+			"meaning": {
+				"en": "Turning elbow strike",
+				"da": "Cirkel albueslag"
+			},
+			"syllables": [
+				[
+					"p",
+					"a",
+					"l"
+				],
+				[
+					"g-voiced",
+					"u",
+					"p-final"
+				],
+				[
+					"d",
+					"o",
+					"l"
+				],
+				[
+					"l",
+					"yeo"
+				],
+				[
+					"ch",
+					"i"
+				],
+				[
+					"g-voiced",
+					"i"
+				]
+			]
+		},
+		{
+			"id": "palguppyojeokchigi",
+			"hangul": "팔굽 표적치기",
+			"pronounced": "팔굽 표적치기",
+			"roman": "palkoop pyojeok-chigi",
+			"rr": "palgup pyojeokchigi",
+			"ipa": "pʰal.gup̚.pʰjo.dʑʌk̚.tɕʰi.gi",
+			"category": "hand",
+			"grade": 6,
+			"meaning": {
+				"en": "Elbow target strike",
+				"da": "Albue pletslag"
+			},
+			"syllables": [
+				[
+					"p",
+					"a",
+					"l"
+				],
+				[
+					"g-voiced",
+					"u",
+					"p-final"
+				],
+				[
+					"p",
+					"yo"
+				],
+				[
+					"j-voiced",
+					"eo",
+					"k-final"
+				],
+				[
+					"ch",
+					"i"
+				],
+				[
+					"g-voiced",
+					"i"
+				]
+			]
+		},
+		{
+			"id": "yeopjireugi",
+			"hangul": "옆지르기",
+			"pronounced": "엽찌르기",
+			"roman": "yeop-jireugi",
+			"rr": "yeopjireugi",
+			"ipa": "jʌp̚.t͈ɕi.ɾɯ.gi",
+			"category": "hand",
+			"grade": 6,
+			"meaning": {
+				"en": "Side punch",
+				"da": "Sideslag"
+			},
+			"syllables": [
+				[
+					"silent",
+					"yeo",
+					"p-final"
+				],
+				[
+					"jj",
+					"i"
+				],
+				[
+					"r",
+					"eu"
+				],
+				[
+					"g-voiced",
+					"i"
+				]
+			],
+			"note": {
+				"en": "A final ㅍ is said as ㅂ: 옆 → [엽]. ㅈ after a final ㅂ is said tense, as ㅉ: 옆지 → [엽찌].",
+				"da": "Et ㅍ sidst i en stavelse udtales som ㅂ: 옆 → [엽]. ㅈ efter et ㅂ udtales spændt, som ㅉ: 옆지 → [엽찌]."
+			}
+		},
+		{
+			"id": "biteureochagi",
+			"hangul": "비틀어차기",
+			"pronounced": "비트러차기",
+			"roman": "biteureo-chagi",
+			"rr": "biteureochagi",
+			"ipa": "pi.tʰɯ.ɾʌ.tɕʰa.gi",
+			"category": "kicks",
+			"grade": 6,
+			"meaning": {
+				"en": "Twisting kick",
+				"da": "Vridespark"
+			},
+			"syllables": [
+				[
+					"b",
+					"i"
+				],
+				[
+					"t",
+					"eu"
+				],
+				[
+					"r",
+					"eo"
+				],
+				[
+					"ch",
+					"a"
+				],
+				[
+					"g-voiced",
+					"i"
+				]
+			],
+			"note": {
+				"en": "The final ㄹ moves on to the next syllable: 틀어 → [트러].",
+				"da": "Det sidste ㄹ flytter over i næste stavelse: 틀어 → [트러]."
+			}
+		},
+		{
+			"id": "ppeodeochagi",
+			"hangul": "뻗어차기",
+			"pronounced": "뻐더차기",
+			"roman": "beodeo-chagi",
+			"rr": "ppeodeochagi",
+			"ipa": "p͈ʌ.dʌ.tɕʰa.gi",
+			"category": "kicks",
+			"grade": 6,
+			"meaning": {
+				"en": "Stretching kick",
+				"da": "Bøje-stræk spark"
+			},
+			"syllables": [
+				[
+					"pp",
+					"eo"
+				],
+				[
+					"d-voiced",
+					"eo"
+				],
+				[
+					"ch",
+					"a"
+				],
+				[
+					"g-voiced",
+					"i"
+				]
+			],
+			"note": {
+				"en": "The final ㄷ moves on to the next syllable: 뻗어 → [뻐더].",
+				"da": "Det sidste ㄷ flytter over i næste stavelse: 뻗어 → [뻐더]."
+			}
+		},
+		{
+			"id": "ieochagi",
+			"hangul": "이어차기",
+			"pronounced": "이어차기",
+			"roman": "ieo-chagi",
+			"rr": "ieochagi",
+			"ipa": "i.ʌ.tɕʰa.gi",
+			"category": "kicks",
+			"grade": 6,
+			"meaning": {
+				"en": "Consecutive kicks",
+				"da": "To ens spark lige efter hinanden (forskellige ben)"
+			},
+			"syllables": [
+				[
+					"silent",
+					"i"
+				],
+				[
+					"silent",
+					"eo"
+				],
+				[
+					"ch",
+					"a"
+				],
+				[
+					"g-voiced",
+					"i"
+				]
+			]
+		},
+		{
+			"id": "seokkeochagi",
+			"hangul": "섞어차기",
+			"pronounced": "서꺼차기",
+			"roman": "seokeo-chagi",
+			"rr": "seokkeochagi",
+			"ipa": "sʌ.k͈ʌ.tɕʰa.gi",
+			"category": "kicks",
+			"grade": 6,
+			"meaning": {
+				"en": "Mixed kicks",
+				"da": "To forskellige spark lige efter hinanden (samme ben)"
+			},
+			"syllables": [
+				[
+					"s",
+					"eo"
+				],
+				[
+					"kk",
+					"eo"
+				],
+				[
+					"ch",
+					"a"
+				],
+				[
+					"g-voiced",
+					"i"
+				]
+			],
+			"note": {
+				"en": "The final ㄲ moves on to the next syllable: 섞어 → [서꺼].",
+				"da": "Det sidste ㄲ flytter over i næste stavelse: 섞어 → [서꺼]."
+			}
+		},
+		{
+			"id": "taegeuksajang",
+			"hangul": "태극사장",
+			"pronounced": "태극싸장",
+			"roman": "taegeuk sah jang",
+			"rr": "taegeuksajang",
+			"ipa": "tʰɛ.gɯk̚.s͈a.dʑaŋ",
+			"category": "poomsae",
+			"grade": 6,
+			"meaning": {
+				"en": "Taegeuk 4",
+				"da": "Taegeuk 4"
+			},
+			"syllables": [
+				[
+					"t",
+					"ae"
+				],
+				[
+					"g-voiced",
+					"eu",
+					"k-final"
+				],
+				[
+					"ss",
+					"a"
+				],
+				[
+					"j-voiced",
+					"a",
+					"ng"
+				]
+			],
+			"note": {
+				"en": "ㅅ after a final ㄱ is said tense, as ㅆ: 극사 → [극싸].",
+				"da": "ㅅ efter et ㄱ udtales spændt, som ㅆ: 극사 → [극싸]."
+			}
+		},
+		{
+			"id": "mitpalmok",
+			"hangul": "밑팔목",
+			"pronounced": "믿팔목",
+			"roman": "mit-palmok",
+			"rr": "mitpalmok",
+			"ipa": "mit̚.pʰal.mok̚",
+			"category": "body",
+			"grade": 6,
+			"meaning": {
+				"en": "Underside of the forearm",
+				"da": "Undersiden af underarm"
+			},
+			"syllables": [
+				[
+					"m",
+					"i",
+					"t-final"
+				],
+				[
+					"p",
+					"a",
+					"l"
+				],
+				[
+					"m",
+					"o",
+					"k-final"
+				]
+			],
+			"note": {
+				"en": "A final ㅌ is said as ㄷ: 밑 → [믿].",
+				"da": "Et ㅌ sidst i en stavelse udtales som ㄷ: 밑 → [믿]."
+			}
+		},
+		{
+			"id": "mejumeok",
+			"hangul": "메주먹",
+			"pronounced": "메주먹",
+			"roman": "me-jumeok",
+			"rr": "mejumeok",
+			"ipa": "me.dʑu.mʌk̚",
+			"category": "body",
+			"grade": 6,
+			"meaning": {
+				"en": "Hammer fist",
+				"da": "Ydersiden af den knyttede hånd"
+			},
+			"syllables": [
+				[
+					"m",
+					"e"
+				],
+				[
+					"j-voiced",
+					"u"
+				],
+				[
+					"m",
+					"eo",
+					"k-final"
+				]
+			]
+		},
+		{
+			"id": "palgup",
+			"hangul": "팔굽",
+			"pronounced": "팔굽",
+			"roman": "palkoop",
+			"rr": "palgup",
+			"ipa": "pʰal.gup̚",
+			"category": "body",
+			"grade": 6,
+			"meaning": {
+				"en": "Elbow",
+				"da": "Albue"
+			},
+			"syllables": [
+				[
+					"p",
+					"a",
+					"l"
+				],
+				[
+					"g-voiced",
+					"u",
+					"p-final"
+				]
+			]
+		},
+		{
+			"id": "dari",
+			"hangul": "다리",
+			"pronounced": "다리",
+			"roman": "dari",
+			"rr": "dari",
+			"ipa": "ta.ɾi",
+			"category": "body",
+			"grade": 6,
+			"meaning": {
+				"en": "Leg",
+				"da": "Ben"
+			},
+			"syllables": [
+				[
+					"d",
+					"a"
+				],
+				[
+					"r",
+					"i"
+				]
+			]
+		},
+		{
+			"id": "mureup",
+			"hangul": "무릎",
+			"pronounced": "무릅",
+			"roman": "mooreup",
+			"rr": "mureup",
+			"ipa": "mu.ɾɯp̚",
+			"category": "body",
+			"grade": 6,
+			"meaning": {
+				"en": "Knee",
+				"da": "Knæ"
+			},
+			"syllables": [
+				[
+					"m",
+					"u"
+				],
+				[
+					"r",
+					"eu",
+					"p-final"
+				]
+			],
+			"note": {
+				"en": "A final ㅍ is said as ㅂ: 릎 → [릅].",
+				"da": "Et ㅍ sidst i en stavelse udtales som ㅂ: 릎 → [릅]."
+			}
+		},
+		{
+			"id": "pyojeok",
+			"hangul": "표적",
+			"pronounced": "표적",
+			"roman": "pyojeok",
+			"rr": "pyojeok",
+			"ipa": "pʰjo.dʑʌk̚",
+			"category": "words",
+			"grade": 6,
+			"meaning": {
+				"en": "Target",
+				"da": "Plet, punkt"
+			},
+			"syllables": [
+				[
+					"p",
+					"yo"
+				],
+				[
+					"j-voiced",
+					"eo",
+					"k-final"
+				]
+			]
+		},
+		{
+			"id": "o",
+			"hangul": "오",
+			"pronounced": "오",
+			"roman": "oh",
+			"rr": "o",
+			"ipa": "o",
+			"category": "ordinals",
+			"grade": 6,
+			"meaning": {
+				"en": "Five, fifth",
+				"da": "Fem, femte"
+			},
+			"syllables": [
+				[
+					"silent",
+					"o"
+				]
+			]
+		},
+		{
+			"id": "hansonnaleolgulbiteureomakgi",
+			"hangul": "한손날 얼굴비틀어막기",
+			"pronounced": "한손날 얼굴비트러막끼",
+			"roman": "hansonnal eolgul biteureomakki",
+			"rr": "hansonnal eolgulbiteureomakgi",
+			"ipa": "han.son.nal.ʌl.gul.bi.tʰɯ.ɾʌ.mak̚.k͈i",
+			"category": "hand",
+			"grade": 5,
+			"meaning": {
+				"en": "Single knife-hand twisting block, high section",
+				"da": "Vride blokering med enkelt knivhånd"
+			},
+			"syllables": [
+				[
+					"h",
+					"a",
+					"n"
+				],
+				[
+					"s",
+					"o",
+					"n"
+				],
+				[
+					"n",
+					"a",
+					"l"
+				],
+				[
+					"silent",
+					"eo",
+					"l"
+				],
+				[
+					"g-voiced",
+					"u",
+					"l"
+				],
+				[
+					"b-voiced",
+					"i"
+				],
+				[
+					"t",
+					"eu"
+				],
+				[
+					"r",
+					"eo"
+				],
+				[
+					"m",
+					"a",
+					"k-final"
+				],
+				[
+					"kk",
+					"i"
+				]
+			],
+			"note": {
+				"en": "The final ㄹ moves on to the next syllable: 틀어 → [트러]. ㄱ after a final ㄱ is said tense, as ㄲ: 막기 → [막끼].",
+				"da": "Det sidste ㄹ flytter over i næste stavelse: 틀어 → [트러]. ㄱ efter et ㄱ udtales spændt, som ㄲ: 막기 → [막끼]."
+			}
+		},
+		{
+			"id": "eolgulbakkatmakgi",
+			"hangul": "얼굴바깥막기",
+			"pronounced": "얼굴바깐막끼",
+			"roman": "eolgul bakatmakki",
+			"rr": "eolgulbakkanmakgi",
+			"ipa": "ʌl.gul.ba.k͈an.mak̚.k͈i",
+			"category": "hand",
+			"grade": 5,
+			"meaning": {
+				"en": "Outward block, high section",
+				"da": "Udadgående blokering i høj sektion"
+			},
+			"syllables": [
+				[
+					"silent",
+					"eo",
+					"l"
+				],
+				[
+					"g-voiced",
+					"u",
+					"l"
+				],
+				[
+					"b-voiced",
+					"a"
+				],
+				[
+					"kk",
+					"a",
+					"n"
+				],
+				[
+					"m",
+					"a",
+					"k-final"
+				],
+				[
+					"kk",
+					"i"
+				]
+			],
+			"note": {
+				"en": "Before ㅁ, a final ㅌ is said as ㄴ: 깥막 → [깐막]. ㄱ after a final ㄱ is said tense, as ㄲ: 막기 → [막끼].",
+				"da": "Før ㅁ udtales et ㅌ sidst i stavelsen som ㄴ: 깥막 → [깐막]. ㄱ efter et ㄱ udtales spændt, som ㄲ: 막기 → [막끼]."
+			}
+		},
+		{
+			"id": "batangsonmomtongmakgi",
+			"hangul": "바탕손 몸통막기",
+			"pronounced": "바탕손 몸통막끼",
+			"roman": "batangson momtongmakki",
+			"rr": "batangson momtongmakgi",
+			"ipa": "pa.tʰaŋ.son.mom.tʰoŋ.mak̚.k͈i",
+			"category": "hand",
+			"grade": 5,
+			"meaning": {
+				"en": "Palm-heel block, middle section",
+				"da": "Håndrods blokering i midter sektion"
+			},
+			"syllables": [
+				[
+					"b",
+					"a"
+				],
+				[
+					"t",
+					"a",
+					"ng"
+				],
+				[
+					"s",
+					"o",
+					"n"
+				],
+				[
+					"m",
+					"o",
+					"m"
+				],
+				[
+					"t",
+					"o",
+					"ng"
+				],
+				[
+					"m",
+					"a",
+					"k-final"
+				],
+				[
+					"kk",
+					"i"
+				]
+			],
+			"note": {
+				"en": "ㄱ after a final ㄱ is said tense, as ㄲ: 막기 → [막끼].",
+				"da": "ㄱ efter et ㄱ udtales spændt, som ㄲ: 막기 → [막끼]."
+			}
+		},
+		{
+			"id": "ttwieochagi",
+			"hangul": "뛰어차기",
+			"pronounced": "뛰어차기",
+			"roman": "twieo-chagi",
+			"rr": "ttwieochagi",
+			"ipa": "t͈ɥi.ʌ.tɕʰa.gi",
+			"category": "kicks",
+			"grade": 5,
+			"meaning": {
+				"en": "Jumping kick",
+				"da": "Flyvende spark m. forreste ben"
+			},
+			"syllables": [
+				[
+					"tt",
+					"wi"
+				],
+				[
+					"silent",
+					"eo"
+				],
+				[
+					"ch",
+					"a"
+				],
+				[
+					"g-voiced",
+					"i"
+				]
+			]
+		},
+		{
+			"id": "gulleochagi",
+			"hangul": "굴러차기",
+			"pronounced": "굴러차기",
+			"roman": "goolleo-chagi",
+			"rr": "gulleochagi",
+			"ipa": "kul.lʌ.tɕʰa.gi",
+			"category": "kicks",
+			"grade": 5,
+			"meaning": {
+				"en": "Stamping kick",
+				"da": "Trampe spark"
+			},
+			"syllables": [
+				[
+					"g",
+					"u",
+					"l"
+				],
+				[
+					"l",
+					"eo"
+				],
+				[
+					"ch",
+					"a"
+				],
+				[
+					"g-voiced",
+					"i"
+				]
+			]
+		},
+		{
+			"id": "ieoseokkeochagi",
+			"hangul": "이어섞어차기",
+			"pronounced": "이어서꺼차기",
+			"roman": "ieo seokeo-chagi",
+			"rr": "ieoseokkeochagi",
+			"ipa": "i.ʌ.sʌ.k͈ʌ.tɕʰa.gi",
+			"category": "kicks",
+			"grade": 5,
+			"meaning": {
+				"en": "Consecutive mixed kicks",
+				"da": "Samme som ieo-chagi, men forskellige spark"
+			},
+			"syllables": [
+				[
+					"silent",
+					"i"
+				],
+				[
+					"silent",
+					"eo"
+				],
+				[
+					"s",
+					"eo"
+				],
+				[
+					"kk",
+					"eo"
+				],
+				[
+					"ch",
+					"a"
+				],
+				[
+					"g-voiced",
+					"i"
+				]
+			],
+			"note": {
+				"en": "The final ㄲ moves on to the next syllable: 섞어 → [서꺼].",
+				"da": "Det sidste ㄲ flytter over i næste stavelse: 섞어 → [서꺼]."
+			}
+		},
+		{
+			"id": "momdollyeochagi",
+			"hangul": "몸돌려차기",
+			"pronounced": "몸돌려차기",
+			"roman": "momdollyo-chagi",
+			"rr": "momdollyeochagi",
+			"ipa": "mom.dol.ljʌ.tɕʰa.gi",
+			"category": "kicks",
+			"grade": 5,
+			"meaning": {
+				"en": "Spinning kick",
+				"da": "Dreje kroppen spark"
+			},
+			"syllables": [
+				[
+					"m",
+					"o",
+					"m"
+				],
+				[
+					"d-voiced",
+					"o",
+					"l"
+				],
+				[
+					"l",
+					"yeo"
+				],
+				[
+					"ch",
+					"a"
+				],
+				[
+					"g-voiced",
+					"i"
+				]
+			]
+		},
+		{
+			"id": "huryeochagi",
+			"hangul": "후려차기",
+			"pronounced": "후려차기",
+			"roman": "hooryo-chagi",
+			"rr": "huryeochagi",
+			"ipa": "hu.ɾjʌ.tɕʰa.gi",
+			"category": "kicks",
+			"grade": 5,
+			"meaning": {
+				"en": "Whip kick",
+				"da": "Sving spark"
+			},
+			"syllables": [
+				[
+					"h",
+					"u"
+				],
+				[
+					"r",
+					"yeo"
+				],
+				[
+					"ch",
+					"a"
+				],
+				[
+					"g-voiced",
+					"i"
+				]
+			]
+		},
+		{
+			"id": "taegeugojang",
+			"hangul": "태극오장",
+			"pronounced": "태그고장",
+			"roman": "taegeuk oh jang",
+			"rr": "taegeugojang",
+			"ipa": "tʰɛ.gɯ.go.dʑaŋ",
+			"category": "poomsae",
+			"grade": 5,
+			"meaning": {
+				"en": "Taegeuk 5",
+				"da": "Taegeuk 5"
+			},
+			"syllables": [
+				[
+					"t",
+					"ae"
+				],
+				[
+					"g-voiced",
+					"eu"
+				],
+				[
+					"g-voiced",
+					"o"
+				],
+				[
+					"j-voiced",
+					"a",
+					"ng"
+				]
+			],
+			"note": {
+				"en": "The final ㄱ moves on to the next syllable: 극오 → [그고].",
+				"da": "Det sidste ㄱ flytter over i næste stavelse: 극오 → [그고]."
+			}
+		},
+		{
+			"id": "apchukmoaseogi",
+			"hangul": "앞축모아서기",
+			"pronounced": "압충모아서기",
+			"roman": "apchook-moa-seogi",
+			"rr": "apchungmoaseogi",
+			"ipa": "ap̚.tɕʰuŋ.mo.a.sʌ.gi",
+			"category": "stances",
+			"grade": 5,
+			"meaning": {
+				"en": "Toes-together stance",
+				"da": "Tæer samle stand"
+			},
+			"syllables": [
+				[
+					"silent",
+					"a",
+					"p-final"
+				],
+				[
+					"ch",
+					"u",
+					"ng"
+				],
+				[
+					"m",
+					"o"
+				],
+				[
+					"silent",
+					"a"
+				],
+				[
+					"s",
+					"eo"
+				],
+				[
+					"g-voiced",
+					"i"
+				]
+			],
+			"note": {
+				"en": "A final ㅍ is said as ㅂ: 앞 → [압]. Before ㅁ, a final ㄱ is said as ㅇ: 축모 → [충모].",
+				"da": "Et ㅍ sidst i en stavelse udtales som ㅂ: 앞 → [압]. Før ㅁ udtales et ㄱ sidst i stavelsen som ㅇ: 축모 → [충모]."
+			}
+		},
+		{
+			"id": "anjjongseogi",
+			"hangul": "안쫑서기",
+			"pronounced": "안쫑서기",
+			"roman": "anchong-seogi",
+			"rr": "anjjongseogi",
+			"ipa": "an.t͈ɕoŋ.sʌ.gi",
+			"category": "stances",
+			"grade": 5,
+			"meaning": {
+				"en": "Pigeon-toed stance (feet turned in)",
+				"da": "Hvilestand (fødderne indad)"
+			},
+			"syllables": [
+				[
+					"silent",
+					"a",
+					"n"
+				],
+				[
+					"jj",
+					"o",
+					"ng"
+				],
+				[
+					"s",
+					"eo"
+				],
+				[
+					"g-voiced",
+					"i"
+				]
+			]
+		},
+		{
+			"id": "balkkeut",
+			"hangul": "발끝",
+			"pronounced": "발끋",
+			"roman": "balkeut",
+			"rr": "balkkeut",
+			"ipa": "pal.k͈ɯt̚",
+			"category": "body",
+			"grade": 5,
+			"meaning": {
+				"en": "Tips of the toes",
+				"da": "Tåspidser"
+			},
+			"syllables": [
+				[
+					"b",
+					"a",
+					"l"
+				],
+				[
+					"kk",
+					"eu",
+					"t-final"
+				]
+			],
+			"note": {
+				"en": "A final ㅌ is said as ㄷ: 끝 → [끋].",
+				"da": "Et ㅌ sidst i en stavelse udtales som ㄷ: 끝 → [끋]."
+			}
+		},
+		{
+			"id": "dwikkumchi",
+			"hangul": "뒤꿈치",
+			"pronounced": "뒤꿈치",
+			"roman": "dwikoomchi",
+			"rr": "dwikkumchi",
+			"ipa": "tɥi.k͈um.tɕʰi",
+			"category": "body",
+			"grade": 5,
+			"meaning": {
+				"en": "Heel",
+				"da": "Hæl"
+			},
+			"syllables": [
+				[
+					"d",
+					"wi"
+				],
+				[
+					"kk",
+					"u",
+					"m"
+				],
+				[
+					"ch",
+					"i"
+				]
+			]
+		},
+		{
+			"id": "mom",
+			"hangul": "몸",
+			"pronounced": "몸",
+			"roman": "mom",
+			"rr": "mom",
+			"ipa": "mom",
+			"category": "body",
+			"grade": 5,
+			"meaning": {
+				"en": "Body",
+				"da": "Krop"
+			},
+			"syllables": [
+				[
+					"m",
+					"o",
+					"m"
+				]
+			]
+		},
+		{
+			"id": "yuk",
+			"hangul": "육",
+			"pronounced": "육",
+			"roman": "yook",
+			"rr": "yuk",
+			"ipa": "juk̚",
+			"category": "ordinals",
+			"grade": 5,
+			"meaning": {
+				"en": "Six, sixth",
+				"da": "Seks, sjette"
+			},
+			"syllables": [
+				[
+					"silent",
+					"yu",
+					"k-final"
+				]
+			]
+		},
+		{
+			"id": "beomseogi",
+			"hangul": "범서기",
+			"pronounced": "범서기",
+			"roman": "beom-seogi",
+			"rr": "beomseogi",
+			"ipa": "pʌm.sʌ.gi",
+			"category": "stances",
+			"grade": 4,
+			"meaning": {
+				"en": "Tiger stance",
+				"da": "Tigerstand"
+			},
+			"syllables": [
+				[
+					"b",
+					"eo",
+					"m"
+				],
+				[
+					"s",
+					"eo"
+				],
+				[
+					"g-voiced",
+					"i"
+				]
+			]
+		},
+		{
+			"id": "bojumeokjunbiseogi",
+			"hangul": "보주먹 준비서기",
+			"pronounced": "보주먹 준비서기",
+			"roman": "bojumeok joonbi-seogi",
+			"rr": "bojumeok junbiseogi",
+			"ipa": "po.dʑu.mʌk̚.tɕun.bi.sʌ.gi",
+			"category": "stances",
+			"grade": 4,
+			"meaning": {
+				"en": "Covered-fist ready stance",
+				"da": "Dækket næve retstand"
+			},
+			"syllables": [
+				[
+					"b",
+					"o"
+				],
+				[
+					"j-voiced",
+					"u"
+				],
+				[
+					"m",
+					"eo",
+					"k-final"
+				],
+				[
+					"j",
+					"u",
+					"n"
+				],
+				[
+					"b-voiced",
+					"i"
+				],
+				[
+					"s",
+					"eo"
+				],
+				[
+					"g-voiced",
+					"i"
+				]
+			]
+		},
+		{
+			"id": "batangsongeodeureomomtonganmakgi",
+			"hangul": "바탕손 거들어 몸통안막기",
+			"pronounced": "바탕손 거드러 몸통안막끼",
+			"roman": "batangson geodureo momtong anmakki",
+			"rr": "batangson geodeureo momtonganmakgi",
+			"ipa": "pa.tʰaŋ.son.kʌ.dɯ.ɾʌ.mom.tʰoŋ.an.mak̚.k͈i",
+			"category": "hand",
+			"grade": 4,
+			"meaning": {
+				"en": "Supported palm-heel inward block, middle section",
+				"da": "Håndrods blokering med støtte (modsat arm / ben)"
+			},
+			"syllables": [
+				[
+					"b",
+					"a"
+				],
+				[
+					"t",
+					"a",
+					"ng"
+				],
+				[
+					"s",
+					"o",
+					"n"
+				],
+				[
+					"g",
+					"eo"
+				],
+				[
+					"d-voiced",
+					"eu"
+				],
+				[
+					"r",
+					"eo"
+				],
+				[
+					"m",
+					"o",
+					"m"
+				],
+				[
+					"t",
+					"o",
+					"ng"
+				],
+				[
+					"silent",
+					"a",
+					"n"
+				],
+				[
+					"m",
+					"a",
+					"k-final"
+				],
+				[
+					"kk",
+					"i"
+				]
+			],
+			"note": {
+				"en": "The final ㄹ moves on to the next syllable: 들어 → [드러]. ㄱ after a final ㄱ is said tense, as ㄲ: 막기 → [막끼].",
+				"da": "Det sidste ㄹ flytter over i næste stavelse: 들어 → [드러]. ㄱ efter et ㄱ udtales spændt, som ㄲ: 막기 → [막끼]."
+			}
+		},
+		{
+			"id": "eotgeoreoaraemakgi",
+			"hangul": "엇걸어 아래막기",
+			"pronounced": "얻꺼러 아래막끼",
+			"roman": "eotgeoreo araemakki",
+			"rr": "eotgeoreo araemakgi",
+			"ipa": "ʌt̚.k͈ʌ.ɾʌ.a.ɾɛ.mak̚.k͈i",
+			"category": "hand",
+			"grade": 4,
+			"meaning": {
+				"en": "Cross-hands low block",
+				"da": "Krydshånds blokering i lav sektion"
+			},
+			"syllables": [
+				[
+					"silent",
+					"eo",
+					"t-final"
+				],
+				[
+					"kk",
+					"eo"
+				],
+				[
+					"r",
+					"eo"
+				],
+				[
+					"silent",
+					"a"
+				],
+				[
+					"r",
+					"ae"
+				],
+				[
+					"m",
+					"a",
+					"k-final"
+				],
+				[
+					"kk",
+					"i"
+				]
+			],
+			"note": {
+				"en": "A final ㅅ is said as ㄷ: 엇 → [얻]. The final ㄹ moves on to the next syllable: 걸어 → [꺼러]. ㄱ after a final ㄷ is said tense, as ㄲ: 엇걸 → [얻꺼]. ㄱ after a final ㄱ is said tense, as ㄲ: 막기 → [막끼].",
+				"da": "Et ㅅ sidst i en stavelse udtales som ㄷ: 엇 → [얻]. Det sidste ㄹ flytter over i næste stavelse: 걸어 → [꺼러]. ㄱ efter et ㄷ udtales spændt, som ㄲ: 엇걸 → [얻꺼]. ㄱ efter et ㄱ udtales spændt, som ㄲ: 막기 → [막끼]."
+			}
+		},
+		{
+			"id": "gawimakgi",
+			"hangul": "가위막기",
+			"pronounced": "가위막끼",
+			"roman": "gawi makki",
+			"rr": "gawimakgi",
+			"ipa": "ka.ɥi.mak̚.k͈i",
+			"category": "hand",
+			"grade": 4,
+			"meaning": {
+				"en": "Scissors block",
+				"da": "Sakse blokering"
+			},
+			"syllables": [
+				[
+					"g",
+					"a"
+				],
+				[
+					"silent",
+					"wi"
+				],
+				[
+					"m",
+					"a",
+					"k-final"
+				],
+				[
+					"kk",
+					"i"
+				]
+			],
+			"note": {
+				"en": "ㄱ after a final ㄱ is said tense, as ㄲ: 막기 → [막끼].",
+				"da": "ㄱ efter et ㄱ udtales spændt, som ㄲ: 막기 → [막끼]."
+			}
+		},
+		{
+			"id": "dujumeokjeocheojireugi",
+			"hangul": "두주먹 젖혀지르기",
+			"pronounced": "두주먹 저처지르기",
+			"roman": "doo jumeok jecheo jireugi",
+			"rr": "dujumeok jeochyeojireugi",
+			"ipa": "tu.dʑu.mʌk̚.tɕʌ.tɕʰʌ.dʑi.ɾɯ.gi",
+			"category": "hand",
+			"grade": 4,
+			"meaning": {
+				"en": "Double punch with the palms up",
+				"da": "Dobbelt slag m. knyttet næve med håndfladen opad"
+			},
+			"syllables": [
+				[
+					"d",
+					"u"
+				],
+				[
+					"j-voiced",
+					"u"
+				],
+				[
+					"m",
+					"eo",
+					"k-final"
+				],
+				[
+					"j",
+					"eo"
+				],
+				[
+					"ch",
+					"eo"
+				],
+				[
+					"j-voiced",
+					"i"
+				],
+				[
+					"r",
+					"eu"
+				],
+				[
+					"g-voiced",
+					"i"
+				]
+			],
+			"note": {
+				"en": "ㅈ and ㅎ merge into ㅊ, and after ㅊ the vowel ㅕ is said as ㅓ: 젖혀 → [저처].",
+				"da": "ㅈ og ㅎ smelter sammen til ㅊ, og efter ㅊ udtales ㅕ som ㅓ: 젖혀 → [저처]."
+			}
+		},
+		{
+			"id": "momtonghecheomakgi",
+			"hangul": "몸통헤쳐막기",
+			"pronounced": "몸통헤처막끼",
+			"roman": "momtong hechyomakki",
+			"rr": "momtonghechyeomakgi",
+			"ipa": "mom.tʰoŋ.he.tɕʰʌ.mak̚.k͈i",
+			"category": "hand",
+			"grade": 4,
+			"meaning": {
+				"en": "Spreading block, middle section",
+				"da": "Udadgående adskille blokering"
+			},
+			"syllables": [
+				[
+					"m",
+					"o",
+					"m"
+				],
+				[
+					"t",
+					"o",
+					"ng"
+				],
+				[
+					"h",
+					"e"
+				],
+				[
+					"ch",
+					"eo"
+				],
+				[
+					"m",
+					"a",
+					"k-final"
+				],
+				[
+					"kk",
+					"i"
+				]
+			],
+			"note": {
+				"en": "After ㅊ, the vowel ㅕ is said as ㅓ: 쳐 → [처]. ㄱ after a final ㄱ is said tense, as ㄲ: 막기 → [막끼].",
+				"da": "Efter ㅊ udtales ㅕ som ㅓ: 쳐 → [처]. ㄱ efter et ㄱ udtales spændt, som ㄲ: 막기 → [막끼]."
+			}
+		},
+		{
+			"id": "eolgulbakkatchigi",
+			"hangul": "얼굴바깥치기",
+			"pronounced": "얼굴바깓치기",
+			"roman": "eolgul bakatchigi",
+			"rr": "eolgulbakkatchigi",
+			"ipa": "ʌl.gul.ba.k͈at̚.tɕʰi.gi",
+			"category": "hand",
+			"grade": 4,
+			"meaning": {
+				"en": "Outward strike, high section",
+				"da": "Udadgående slag"
+			},
+			"syllables": [
+				[
+					"silent",
+					"eo",
+					"l"
+				],
+				[
+					"g-voiced",
+					"u",
+					"l"
+				],
+				[
+					"b-voiced",
+					"a"
+				],
+				[
+					"kk",
+					"a",
+					"t-final"
+				],
+				[
+					"ch",
+					"i"
+				],
+				[
+					"g-voiced",
+					"i"
+				]
+			],
+			"note": {
+				"en": "A final ㅌ is said as ㄷ: 깥 → [깓].",
+				"da": "Et ㅌ sidst i en stavelse udtales som ㄷ: 깥 → [깓]."
+			}
+		},
+		{
+			"id": "batangsonmomtonganmakgi",
+			"hangul": "바탕손 몸통안막기",
+			"pronounced": "바탕손 몸통안막끼",
+			"roman": "batangson momtong anmakki",
+			"rr": "batangson momtonganmakgi",
+			"ipa": "pa.tʰaŋ.son.mom.tʰoŋ.an.mak̚.k͈i",
+			"category": "hand",
+			"grade": 4,
+			"meaning": {
+				"en": "Palm-heel inward block, middle section (opposite arm and leg)",
+				"da": "Håndrods blokering (modsat arm / ben)"
+			},
+			"syllables": [
+				[
+					"b",
+					"a"
+				],
+				[
+					"t",
+					"a",
+					"ng"
+				],
+				[
+					"s",
+					"o",
+					"n"
+				],
+				[
+					"m",
+					"o",
+					"m"
+				],
+				[
+					"t",
+					"o",
+					"ng"
+				],
+				[
+					"silent",
+					"a",
+					"n"
+				],
+				[
+					"m",
+					"a",
+					"k-final"
+				],
+				[
+					"kk",
+					"i"
+				]
+			],
+			"note": {
+				"en": "ㄱ after a final ㄱ is said tense, as ㄲ: 막기 → [막끼].",
+				"da": "ㄱ efter et ㄱ udtales spændt, som ㄲ: 막기 → [막끼]."
+			}
+		},
+		{
+			"id": "geodeupchagi",
+			"hangul": "거듭차기",
+			"pronounced": "거듭차기",
+			"roman": "geodeup chagi",
+			"rr": "geodeupchagi",
+			"ipa": "kʌ.dɯp̚.tɕʰa.gi",
+			"category": "kicks",
+			"grade": 4,
+			"meaning": {
+				"en": "Repeated kicks with the same leg",
+				"da": "To spark m. samme ben"
+			},
+			"syllables": [
+				[
+					"g",
+					"eo"
+				],
+				[
+					"d-voiced",
+					"eu",
+					"p-final"
+				],
+				[
+					"ch",
+					"a"
+				],
+				[
+					"g-voiced",
+					"i"
+				]
+			]
+		},
+		{
+			"id": "pyojeokchagi",
+			"hangul": "표적차기",
+			"pronounced": "표적차기",
+			"roman": "pyojeok-chagi",
+			"rr": "pyojeokchagi",
+			"ipa": "pʰjo.dʑʌk̚.tɕʰa.gi",
+			"category": "kicks",
+			"grade": 4,
+			"meaning": {
+				"en": "Target kick",
+				"da": "Pletspark"
+			},
+			"syllables": [
+				[
+					"p",
+					"yo"
+				],
+				[
+					"j-voiced",
+					"eo",
+					"k-final"
+				],
+				[
+					"ch",
+					"a"
+				],
+				[
+					"g-voiced",
+					"i"
+				]
+			]
+		},
+		{
+			"id": "nakkachagi",
+			"hangul": "낚아차기",
+			"pronounced": "나까차기",
+			"roman": "nakeo chagi",
+			"rr": "nakkachagi",
+			"ipa": "na.k͈a.tɕʰa.gi",
+			"category": "kicks",
+			"grade": 4,
+			"meaning": {
+				"en": "Hook kick",
+				"da": "Krog spark"
+			},
+			"syllables": [
+				[
+					"n",
+					"a"
+				],
+				[
+					"kk",
+					"a"
+				],
+				[
+					"ch",
+					"a"
+				],
+				[
+					"g-voiced",
+					"i"
+				]
+			],
+			"note": {
+				"en": "The final ㄲ moves on to the next syllable: 낚아 → [나까].",
+				"da": "Det sidste ㄲ flytter over i næste stavelse: 낚아 → [나까]."
+			}
+		},
+		{
+			"id": "mureupchigi",
+			"hangul": "무릎치기",
+			"pronounced": "무릅치기",
+			"roman": "mooreupchigi",
+			"rr": "mureupchigi",
+			"ipa": "mu.ɾɯp̚.tɕʰi.gi",
+			"category": "kicks",
+			"grade": 4,
+			"meaning": {
+				"en": "Knee strike",
+				"da": "Knæspark / knæslag"
+			},
+			"syllables": [
+				[
+					"m",
+					"u"
+				],
+				[
+					"r",
+					"eu",
+					"p-final"
+				],
+				[
+					"ch",
+					"i"
+				],
+				[
+					"g-voiced",
+					"i"
+				]
+			],
+			"note": {
+				"en": "A final ㅍ is said as ㅂ: 릎 → [릅].",
+				"da": "Et ㅍ sidst i en stavelse udtales som ㅂ: 릎 → [릅]."
+			}
+		},
+		{
+			"id": "taegeugyukjang",
+			"hangul": "태극육장",
+			"pronounced": "태긍뉵짱",
+			"roman": "taegeuk yook jang",
+			"rr": "taegeungnyukjang",
+			"ipa": "tʰɛ.gɯŋ.njuk̚.t͈ɕaŋ",
+			"category": "poomsae",
+			"grade": 4,
+			"meaning": {
+				"en": "Taegeuk 6",
+				"da": "Taegeuk 6"
+			},
+			"syllables": [
+				[
+					"t",
+					"ae"
+				],
+				[
+					"g-voiced",
+					"eu",
+					"ng"
+				],
+				[
+					"n",
+					"yu",
+					"k-final"
+				],
+				[
+					"jj",
+					"a",
+					"ng"
+				]
+			],
+			"note": {
+				"en": "Three changes: an ㄴ is added before 육, the ㄱ of 극 then becomes ㅇ before it, and 장 turns tense: 태극육장 → [태긍뉵짱].",
+				"da": "Tre ændringer: der indskydes et ㄴ før 육, ㄱ i 극 bliver derfor til ㅇ, og 장 bliver spændt: 태극육장 → [태긍뉵짱]."
+			},
+			"verify": {
+				"en": "[태긍뉵짱] follows the textbook rule for inserting ㄴ. Check with an instructor how it is said in practice.",
+				"da": "[태긍뉵짱] følger lærebogens regel om indskudt ㄴ. Tjek med en instruktør, hvordan det siges i praksis."
+			}
+		},
+		{
+			"id": "pyeonjumeok",
+			"hangul": "편주먹",
+			"pronounced": "편주먹",
+			"roman": "pyeon jumeok",
+			"rr": "pyeonjumeok",
+			"ipa": "pʰjʌn.dʑu.mʌk̚",
+			"category": "body",
+			"grade": 4,
+			"meaning": {
+				"en": "Flat fist (cat fist)",
+				"da": "Kattenæve"
+			},
+			"syllables": [
+				[
+					"p",
+					"yeo",
+					"n"
+				],
+				[
+					"j-voiced",
+					"u"
+				],
+				[
+					"m",
+					"eo",
+					"k-final"
+				]
+			]
+		},
+		{
+			"id": "dujumeok",
+			"hangul": "두주먹",
+			"pronounced": "두주먹",
+			"roman": "doo jumeok",
+			"rr": "dujumeok",
+			"ipa": "tu.dʑu.mʌk̚",
+			"category": "body",
+			"grade": 4,
+			"meaning": {
+				"en": "Both fists",
+				"da": "Dobbelt knytnæve"
+			},
+			"syllables": [
+				[
+					"d",
+					"u"
+				],
+				[
+					"j-voiced",
+					"u"
+				],
+				[
+					"m",
+					"eo",
+					"k-final"
+				]
+			]
+		},
+		{
+			"id": "bojumeok",
+			"hangul": "보주먹",
+			"pronounced": "보주먹",
+			"roman": "bo jumeok",
+			"rr": "bojumeok",
+			"ipa": "po.dʑu.mʌk̚",
+			"category": "body",
+			"grade": 4,
+			"meaning": {
+				"en": "Covered fist",
+				"da": "Dækket næve"
+			},
+			"syllables": [
+				[
+					"b",
+					"o"
+				],
+				[
+					"j-voiced",
+					"u"
+				],
+				[
+					"m",
+					"eo",
+					"k-final"
+				]
+			]
+		},
+		{
+			"id": "gomson",
+			"hangul": "곰손",
+			"pronounced": "곰손",
+			"roman": "gomson",
+			"rr": "gomson",
+			"ipa": "kom.son",
+			"category": "body",
+			"grade": 4,
+			"meaning": {
+				"en": "Bear hand",
+				"da": "Bjørnehånd"
+			},
+			"syllables": [
+				[
+					"g",
+					"o",
+					"m"
+				],
+				[
+					"s",
+					"o",
+					"n"
+				]
+			]
+		},
+		{
+			"id": "moseogi",
+			"hangul": "모서기",
+			"pronounced": "모서기",
+			"roman": "mo-seogi",
+			"rr": "moseogi",
+			"ipa": "mo.sʌ.gi",
+			"category": "stances",
+			"grade": 4,
+			"meaning": {
+				"en": "Pointed stance",
+				"da": "Spidsstand"
+			},
+			"syllables": [
+				[
+					"m",
+					"o"
+				],
+				[
+					"s",
+					"eo"
+				],
+				[
+					"g-voiced",
+					"i"
+				]
+			]
+		},
+		{
+			"id": "geodeureo",
+			"hangul": "거들어",
+			"pronounced": "거드러",
+			"roman": "geodeureo",
+			"rr": "geodeureo",
+			"ipa": "kʌ.dɯ.ɾʌ",
+			"category": "words",
+			"grade": 4,
+			"meaning": {
+				"en": "Supporting",
+				"da": "Støtte"
+			},
+			"syllables": [
+				[
+					"g",
+					"eo"
+				],
+				[
+					"d-voiced",
+					"eu"
+				],
+				[
+					"r",
+					"eo"
+				]
+			],
+			"note": {
+				"en": "The final ㄹ moves on to the next syllable: 들어 → [드러].",
+				"da": "Det sidste ㄹ flytter over i næste stavelse: 들어 → [드러]."
+			}
+		},
+		{
+			"id": "eotgeoreo",
+			"hangul": "엇걸어",
+			"pronounced": "얻꺼러",
+			"roman": "eotgeoreo",
+			"rr": "eotgeoreo",
+			"ipa": "ʌt̚.k͈ʌ.ɾʌ",
+			"category": "words",
+			"grade": 4,
+			"meaning": {
+				"en": "Crossed",
+				"da": "Kryds"
+			},
+			"syllables": [
+				[
+					"silent",
+					"eo",
+					"t-final"
+				],
+				[
+					"kk",
+					"eo"
+				],
+				[
+					"r",
+					"eo"
+				]
+			],
+			"note": {
+				"en": "A final ㅅ is said as ㄷ: 엇 → [얻]. The final ㄹ moves on to the next syllable: 걸어 → [꺼러]. ㄱ after a final ㄷ is said tense, as ㄲ: 엇걸 → [얻꺼].",
+				"da": "Et ㅅ sidst i en stavelse udtales som ㄷ: 엇 → [얻]. Det sidste ㄹ flytter over i næste stavelse: 걸어 → [꺼러]. ㄱ efter et ㄷ udtales spændt, som ㄲ: 엇걸 → [얻꺼]."
+			}
+		},
+		{
+			"id": "gawi",
+			"hangul": "가위",
+			"pronounced": "가위",
+			"roman": "gawi",
+			"rr": "gawi",
+			"ipa": "ka.ɥi",
+			"category": "words",
+			"grade": 4,
+			"meaning": {
+				"en": "Scissors",
+				"da": "Saks"
+			},
+			"syllables": [
+				[
+					"g",
+					"a"
+				],
+				[
+					"silent",
+					"wi"
+				]
+			]
+		},
+		{
+			"id": "chil",
+			"hangul": "칠",
+			"pronounced": "칠",
+			"roman": "chill",
+			"rr": "chil",
+			"ipa": "tɕʰil",
+			"category": "ordinals",
+			"grade": 4,
+			"meaning": {
+				"en": "Seven, seventh",
+				"da": "Syv, syvende"
+			},
+			"syllables": [
+				[
+					"ch",
+					"i",
+					"l"
+				]
+			]
+		},
+		{
+			"id": "geodeureomomtongmakgi",
+			"hangul": "거들어 몸통막기",
+			"pronounced": "거드러 몸통막끼",
+			"roman": "geodeureo momtongmakki",
+			"rr": "geodeureo momtongmakgi",
+			"ipa": "kʌ.dɯ.ɾʌ.mom.tʰoŋ.mak̚.k͈i",
+			"category": "hand",
+			"grade": 3,
+			"meaning": {
+				"en": "Supported block, middle section",
+				"da": "Blokering i midter sektion med støtte"
+			},
+			"syllables": [
+				[
+					"g",
+					"eo"
+				],
+				[
+					"d-voiced",
+					"eu"
+				],
+				[
+					"r",
+					"eo"
+				],
+				[
+					"m",
+					"o",
+					"m"
+				],
+				[
+					"t",
+					"o",
+					"ng"
+				],
+				[
+					"m",
+					"a",
+					"k-final"
+				],
+				[
+					"kk",
+					"i"
+				]
+			],
+			"note": {
+				"en": "The final ㄹ moves on to the next syllable: 들어 → [드러]. ㄱ after a final ㄱ is said tense, as ㄲ: 막기 → [막끼].",
+				"da": "Det sidste ㄹ flytter over i næste stavelse: 들어 → [드러]. ㄱ efter et ㄱ udtales spændt, som ㄲ: 막기 → [막끼]."
+			}
+		},
+		{
+			"id": "geodeureoaraemakgi",
+			"hangul": "거들어 아래막기",
+			"pronounced": "거드러 아래막끼",
+			"roman": "geodeureo araemakki",
+			"rr": "geodeureo araemakgi",
+			"ipa": "kʌ.dɯ.ɾʌ.a.ɾɛ.mak̚.k͈i",
+			"category": "hand",
+			"grade": 3,
+			"meaning": {
+				"en": "Supported block, low section",
+				"da": "Blokering i lav sektion med støtte"
+			},
+			"syllables": [
+				[
+					"g",
+					"eo"
+				],
+				[
+					"d-voiced",
+					"eu"
+				],
+				[
+					"r",
+					"eo"
+				],
+				[
+					"silent",
+					"a"
+				],
+				[
+					"r",
+					"ae"
+				],
+				[
+					"m",
+					"a",
+					"k-final"
+				],
+				[
+					"kk",
+					"i"
+				]
+			],
+			"note": {
+				"en": "The final ㄹ moves on to the next syllable: 들어 → [드러]. ㄱ after a final ㄱ is said tense, as ㄲ: 막기 → [막끼].",
+				"da": "Det sidste ㄹ flytter over i næste stavelse: 들어 → [드러]. ㄱ efter et ㄱ udtales spændt, som ㄲ: 막기 → [막끼]."
+			}
+		},
+		{
+			"id": "oesanteulmakgi",
+			"hangul": "외산틀막기",
+			"pronounced": "외산틀막끼",
+			"roman": "oe-santeul makki",
+			"rr": "oesanteulmakgi",
+			"ipa": "we.san.tʰɯl.mak̚.k͈i",
+			"category": "hand",
+			"grade": 3,
+			"meaning": {
+				"en": "Single mountain block",
+				"da": "En hånds bjerg blokering"
+			},
+			"syllables": [
+				[
+					"silent",
+					"oe"
+				],
+				[
+					"s",
+					"a",
+					"n"
+				],
+				[
+					"t",
+					"eu",
+					"l"
+				],
+				[
+					"m",
+					"a",
+					"k-final"
+				],
+				[
+					"kk",
+					"i"
+				]
+			],
+			"note": {
+				"en": "ㄱ after a final ㄱ is said tense, as ㄲ: 막기 → [막끼].",
+				"da": "ㄱ efter et ㄱ udtales spændt, som ㄲ: 막기 → [막끼]."
+			}
+		},
+		{
+			"id": "danggyeoteokjireugi",
+			"hangul": "당겨 턱지르기",
+			"pronounced": "당겨 턱찌르기",
+			"roman": "dan-gyo teok jireugi",
+			"rr": "danggyeo teokjireugi",
+			"ipa": "taŋ.gjʌ.tʰʌk̚.t͈ɕi.ɾɯ.gi",
+			"category": "hand",
+			"grade": 3,
+			"meaning": {
+				"en": "Pull with one hand and punch to the chin",
+				"da": "Træk med en hånd og slå mod hagen med den anden"
+			},
+			"syllables": [
+				[
+					"d",
+					"a",
+					"ng"
+				],
+				[
+					"g-voiced",
+					"yeo"
+				],
+				[
+					"t",
+					"eo",
+					"k-final"
+				],
+				[
+					"jj",
+					"i"
+				],
+				[
+					"r",
+					"eu"
+				],
+				[
+					"g-voiced",
+					"i"
+				]
+			],
+			"note": {
+				"en": "ㅈ after a final ㄱ is said tense, as ㅉ: 턱지 → [턱찌].",
+				"da": "ㅈ efter et ㄱ udtales spændt, som ㅉ: 턱지 → [턱찌]."
+			}
+		},
+		{
+			"id": "dubaldangseongchagi",
+			"hangul": "두발당성차기",
+			"pronounced": "두발당성차기",
+			"roman": "doo-baldangsang chagi",
+			"rr": "dubaldangseongchagi",
+			"ipa": "tu.bal.daŋ.sʌŋ.tɕʰa.gi",
+			"category": "kicks",
+			"grade": 3,
+			"meaning": {
+				"en": "Double jumping kick (the first kick is a feint)",
+				"da": "2 flyvende spark efter hinanden, hvor det første er et \"falsk spark\""
+			},
+			"syllables": [
+				[
+					"d",
+					"u"
+				],
+				[
+					"b-voiced",
+					"a",
+					"l"
+				],
+				[
+					"d-voiced",
+					"a",
+					"ng"
+				],
+				[
+					"s",
+					"eo",
+					"ng"
+				],
+				[
+					"ch",
+					"a"
+				],
+				[
+					"g-voiced",
+					"i"
+				]
+			]
+		},
+		{
+			"id": "taegeukchiljang",
+			"hangul": "태극칠장",
+			"pronounced": "태극칠짱",
+			"roman": "taegeuk chill jang",
+			"rr": "taegeukchiljang",
+			"ipa": "tʰɛ.gɯk̚.tɕʰil.t͈ɕaŋ",
+			"category": "poomsae",
+			"grade": 3,
+			"meaning": {
+				"en": "Taegeuk 7",
+				"da": "Taegeuk 7"
+			},
+			"syllables": [
+				[
+					"t",
+					"ae"
+				],
+				[
+					"g-voiced",
+					"eu",
+					"k-final"
+				],
+				[
+					"ch",
+					"i",
+					"l"
+				],
+				[
+					"jj",
+					"a",
+					"ng"
+				]
+			],
+			"note": {
+				"en": "In this compound, ㅈ is said tense, as ㅉ: 칠장 → [칠짱].",
+				"da": "I dette sammensatte ord udtales ㅈ spændt, som ㅉ: 칠장 → [칠짱]."
+			}
+		},
+		{
+			"id": "bamjumeok",
+			"hangul": "밤주먹",
+			"pronounced": "밤주먹",
+			"roman": "bamjumeok",
+			"rr": "bamjumeok",
+			"ipa": "pam.dʑu.mʌk̚",
+			"category": "body",
+			"grade": 3,
+			"meaning": {
+				"en": "Chestnut fist",
+				"da": "Kastanjenæve"
+			},
+			"syllables": [
+				[
+					"b",
+					"a",
+					"m"
+				],
+				[
+					"j-voiced",
+					"u"
+				],
+				[
+					"m",
+					"eo",
+					"k-final"
+				]
+			]
+		},
+		{
+			"id": "mojuchumseogi",
+			"hangul": "모주춤서기",
+			"pronounced": "모주춤서기",
+			"roman": "mo-joochoom-seogi",
+			"rr": "mojuchumseogi",
+			"ipa": "mo.dʑu.tɕʰum.sʌ.gi",
+			"category": "stances",
+			"grade": 3,
+			"meaning": {
+				"en": "Pointed horse-riding stance",
+				"da": "Spids hestestand"
+			},
+			"syllables": [
+				[
+					"m",
+					"o"
+				],
+				[
+					"j-voiced",
+					"u"
+				],
+				[
+					"ch",
+					"u",
+					"m"
+				],
+				[
+					"s",
+					"eo"
+				],
+				[
+					"g-voiced",
+					"i"
+				]
+			]
+		},
+		{
+			"id": "apjuchumseogi",
+			"hangul": "앞주춤서기",
+			"pronounced": "압쭈춤서기",
+			"roman": "ap-joochoom-seogi",
+			"rr": "apjuchumseogi",
+			"ipa": "ap̚.t͈ɕu.tɕʰum.sʌ.gi",
+			"category": "stances",
+			"grade": 3,
+			"meaning": {
+				"en": "Short horse-riding stance",
+				"da": "Kort hestestand"
+			},
+			"syllables": [
+				[
+					"silent",
+					"a",
+					"p-final"
+				],
+				[
+					"jj",
+					"u"
+				],
+				[
+					"ch",
+					"u",
+					"m"
+				],
+				[
+					"s",
+					"eo"
+				],
+				[
+					"g-voiced",
+					"i"
+				]
+			],
+			"note": {
+				"en": "A final ㅍ is said as ㅂ: 앞 → [압]. ㅈ after a final ㅂ is said tense, as ㅉ: 앞주 → [압쭈].",
+				"da": "Et ㅍ sidst i en stavelse udtales som ㅂ: 앞 → [압]. ㅈ efter et ㅂ udtales spændt, som ㅉ: 앞주 → [압쭈]."
+			}
+		},
+		{
+			"id": "teok",
+			"hangul": "턱",
+			"pronounced": "턱",
+			"roman": "teok",
+			"rr": "teok",
+			"ipa": "tʰʌk̚",
+			"category": "body",
+			"grade": 3,
+			"meaning": {
+				"en": "Chin",
+				"da": "Hage"
+			},
+			"syllables": [
+				[
+					"t",
+					"eo",
+					"k-final"
+				]
+			]
+		},
+		{
+			"id": "danggyeo",
+			"hangul": "당겨",
+			"pronounced": "당겨",
+			"roman": "dangyo",
+			"rr": "danggyeo",
+			"ipa": "taŋ.gjʌ",
+			"category": "words",
+			"grade": 3,
+			"meaning": {
+				"en": "Pull",
+				"da": "Trække"
+			},
+			"syllables": [
+				[
+					"d",
+					"a",
+					"ng"
+				],
+				[
+					"g-voiced",
+					"yeo"
+				]
+			]
+		},
+		{
+			"id": "santeul",
+			"hangul": "산틀",
+			"pronounced": "산틀",
+			"roman": "santeul",
+			"rr": "santeul",
+			"ipa": "san.tʰɯl",
+			"category": "words",
+			"grade": 3,
+			"meaning": {
+				"en": "Mountain (shape)",
+				"da": "Bjerg"
+			},
+			"syllables": [
+				[
+					"s",
+					"a",
+					"n"
+				],
+				[
+					"t",
+					"eu",
+					"l"
+				]
+			]
+		},
+		{
+			"id": "oesanteul",
+			"hangul": "외산틀",
+			"pronounced": "외산틀",
+			"roman": "oe-santeul",
+			"rr": "oesanteul",
+			"ipa": "we.san.tʰɯl",
+			"category": "words",
+			"grade": 3,
+			"meaning": {
+				"en": "Half mountain",
+				"da": "Halvt bjerg"
+			},
+			"syllables": [
+				[
+					"silent",
+					"oe"
+				],
+				[
+					"s",
+					"a",
+					"n"
+				],
+				[
+					"t",
+					"eu",
+					"l"
+				]
+			]
+		},
+		{
+			"id": "pal-eighth",
+			"hangul": "팔",
+			"pronounced": "팔",
+			"roman": "pal",
+			"rr": "pal",
+			"ipa": "pʰal",
+			"category": "ordinals",
+			"grade": 3,
+			"meaning": {
+				"en": "Eight, eighth",
+				"da": "Otte, ottende"
+			},
+			"syllables": [
+				[
+					"p",
+					"a",
+					"l"
+				]
+			]
+		},
+		{
+			"id": "sonnalaraemakgi",
+			"hangul": "손날 아래막기",
+			"pronounced": "손날 아래막끼",
+			"roman": "sonnal araemakki",
+			"rr": "sonnal araemakgi",
+			"ipa": "son.nal.a.ɾɛ.mak̚.k͈i",
+			"category": "hand",
+			"grade": 2,
+			"meaning": {
+				"en": "Knife-hand block, low section",
+				"da": "Knivhånds blokering i lav sektion"
+			},
+			"syllables": [
+				[
+					"s",
+					"o",
+					"n"
+				],
+				[
+					"n",
+					"a",
+					"l"
+				],
+				[
+					"silent",
+					"a"
+				],
+				[
+					"r",
+					"ae"
+				],
+				[
+					"m",
+					"a",
+					"k-final"
+				],
+				[
+					"kk",
+					"i"
+				]
+			],
+			"note": {
+				"en": "ㄱ after a final ㄱ is said tense, as ㄲ: 막기 → [막끼].",
+				"da": "ㄱ efter et ㄱ udtales spændt, som ㄲ: 막기 → [막끼]."
+			}
+		},
+		{
+			"id": "hansonnalaraemakgi",
+			"hangul": "한손날 아래막기",
+			"pronounced": "한손날 아래막끼",
+			"roman": "hansonnal araemakki",
+			"rr": "hansonnal araemakgi",
+			"ipa": "han.son.nal.a.ɾɛ.mak̚.k͈i",
+			"category": "hand",
+			"grade": 2,
+			"meaning": {
+				"en": "Single knife-hand block, low section",
+				"da": "Enkelt knivhånds blokering i lav sektion"
+			},
+			"syllables": [
+				[
+					"h",
+					"a",
+					"n"
+				],
+				[
+					"s",
+					"o",
+					"n"
+				],
+				[
+					"n",
+					"a",
+					"l"
+				],
+				[
+					"silent",
+					"a"
+				],
+				[
+					"r",
+					"ae"
+				],
+				[
+					"m",
+					"a",
+					"k-final"
+				],
+				[
+					"kk",
+					"i"
+				]
+			],
+			"note": {
+				"en": "ㄱ after a final ㄱ is said tense, as ㄲ: 막기 → [막끼].",
+				"da": "ㄱ efter et ㄱ udtales spændt, som ㄲ: 막기 → [막끼]."
+			}
+		},
+		{
+			"id": "palgupnaeryeochigi",
+			"hangul": "팔굽 내려치기",
+			"pronounced": "팔굽 내려치기",
+			"roman": "palkoop naeryochigi",
+			"rr": "palgup naeryeochigi",
+			"ipa": "pʰal.gup̚.nɛ.ɾjʌ.tɕʰi.gi",
+			"category": "hand",
+			"grade": 2,
+			"meaning": {
+				"en": "Downward elbow strike",
+				"da": "Nedadgående albuestød"
+			},
+			"syllables": [
+				[
+					"p",
+					"a",
+					"l"
+				],
+				[
+					"g-voiced",
+					"u",
+					"p-final"
+				],
+				[
+					"n",
+					"ae"
+				],
+				[
+					"r",
+					"yeo"
+				],
+				[
+					"ch",
+					"i"
+				],
+				[
+					"g-voiced",
+					"i"
+				]
+			]
+		},
+		{
+			"id": "palgupollyeochigi",
+			"hangul": "팔굽 올려치기",
+			"pronounced": "팔굽 올려치기",
+			"roman": "palkoop olryeochigi",
+			"rr": "palgup ollyeochigi",
+			"ipa": "pʰal.gup̚.ol.ljʌ.tɕʰi.gi",
+			"category": "hand",
+			"grade": 2,
+			"meaning": {
+				"en": "Upward elbow strike",
+				"da": "Opadgående albuestød"
+			},
+			"syllables": [
+				[
+					"p",
+					"a",
+					"l"
+				],
+				[
+					"g-voiced",
+					"u",
+					"p-final"
+				],
+				[
+					"silent",
+					"o",
+					"l"
+				],
+				[
+					"l",
+					"yeo"
+				],
+				[
+					"ch",
+					"i"
+				],
+				[
+					"g-voiced",
+					"i"
+				]
+			]
+		},
+		{
+			"id": "ttwieoieochagi",
+			"hangul": "뛰어 이어차기",
+			"pronounced": "뛰어 이어차기",
+			"roman": "twieo ieo-chagi",
+			"rr": "ttwieo ieochagi",
+			"ipa": "t͈ɥi.ʌ.i.ʌ.tɕʰa.gi",
+			"category": "kicks",
+			"grade": 2,
+			"meaning": {
+				"en": "Jumping consecutive kicks",
+				"da": "Samme spark 2 gange, flyvende"
+			},
+			"syllables": [
+				[
+					"tt",
+					"wi"
+				],
+				[
+					"silent",
+					"eo"
+				],
+				[
+					"silent",
+					"i"
+				],
+				[
+					"silent",
+					"eo"
+				],
+				[
+					"ch",
+					"a"
+				],
+				[
+					"g-voiced",
+					"i"
+				]
+			]
+		},
+		{
+			"id": "taegeukpaljang",
+			"hangul": "태극팔장",
+			"pronounced": "태극팔짱",
+			"roman": "taegeuk pal jang",
+			"rr": "taegeukpaljang",
+			"ipa": "tʰɛ.gɯk̚.pʰal.t͈ɕaŋ",
+			"category": "poomsae",
+			"grade": 2,
+			"meaning": {
+				"en": "Taegeuk 8",
+				"da": "Taegeuk 8"
+			},
+			"syllables": [
+				[
+					"t",
+					"ae"
+				],
+				[
+					"g-voiced",
+					"eu",
+					"k-final"
+				],
+				[
+					"p",
+					"a",
+					"l"
+				],
+				[
+					"jj",
+					"a",
+					"ng"
+				]
+			],
+			"note": {
+				"en": "In this compound, ㅈ is said tense, as ㅉ: 팔장 → [팔짱].",
+				"da": "I dette sammensatte ord udtales ㅈ spændt, som ㅉ: 팔장 → [팔짱]."
+			}
+		},
+		{
+			"id": "jipgejumeok",
+			"hangul": "집게주먹",
+			"pronounced": "집께주먹",
+			"roman": "jibge jumeok",
+			"rr": "jipgejumeok",
+			"ipa": "tɕip̚.k͈e.dʑu.mʌk̚",
+			"category": "body",
+			"grade": 2,
+			"meaning": {
+				"en": "Pincer fist",
+				"da": "Pincetnæve"
+			},
+			"syllables": [
+				[
+					"j",
+					"i",
+					"p-final"
+				],
+				[
+					"kk",
+					"e"
+				],
+				[
+					"j-voiced",
+					"u"
+				],
+				[
+					"m",
+					"eo",
+					"k-final"
+				]
+			],
+			"note": {
+				"en": "ㄱ after a final ㅂ is said tense, as ㄲ: 집게 → [집께].",
+				"da": "ㄱ efter et ㅂ udtales spændt, som ㄲ: 집게 → [집께]."
+			}
+		},
+		{
+			"id": "gawisonkkeut",
+			"hangul": "가위손끝",
+			"pronounced": "가위손끋",
+			"roman": "gawison keut",
+			"rr": "gawisonkkeut",
+			"ipa": "ka.ɥi.son.k͈ɯt̚",
+			"category": "body",
+			"grade": 2,
+			"meaning": {
+				"en": "Scissors fingertips",
+				"da": "Sakse-fingerstik"
+			},
+			"syllables": [
+				[
+					"g",
+					"a"
+				],
+				[
+					"silent",
+					"wi"
+				],
+				[
+					"s",
+					"o",
+					"n"
+				],
+				[
+					"kk",
+					"eu",
+					"t-final"
+				]
+			],
+			"note": {
+				"en": "A final ㅌ is said as ㄷ: 끝 → [끋].",
+				"da": "Et ㅌ sidst i en stavelse udtales som ㄷ: 끝 → [끋]."
+			}
+		},
+		{
+			"id": "hansonkkeut",
+			"hangul": "한손끝",
+			"pronounced": "한손끋",
+			"roman": "hanson keut",
+			"rr": "hansonkkeut",
+			"ipa": "han.son.k͈ɯt̚",
+			"category": "body",
+			"grade": 2,
+			"meaning": {
+				"en": "Single fingertip",
+				"da": "Enkelt-fingerstik"
+			},
+			"syllables": [
+				[
+					"h",
+					"a",
+					"n"
+				],
+				[
+					"s",
+					"o",
+					"n"
+				],
+				[
+					"kk",
+					"eu",
+					"t-final"
+				]
+			],
+			"note": {
+				"en": "A final ㅌ is said as ㄷ: 끝 → [끋].",
+				"da": "Et ㅌ sidst i en stavelse udtales som ㄷ: 끝 → [끋]."
+			}
+		},
+		{
+			"id": "moeundusonkkeut",
+			"hangul": "모은두손끝",
+			"pronounced": "모은두손끋",
+			"roman": "moeun-dooson keut",
+			"rr": "moeundusonkkeut",
+			"ipa": "mo.ɯn.du.son.k͈ɯt̚",
+			"category": "body",
+			"grade": 2,
+			"meaning": {
+				"en": "Two fingertips together",
+				"da": "Dobbelt fingerstik"
+			},
+			"syllables": [
+				[
+					"m",
+					"o"
+				],
+				[
+					"silent",
+					"eu",
+					"n"
+				],
+				[
+					"d-voiced",
+					"u"
+				],
+				[
+					"s",
+					"o",
+					"n"
+				],
+				[
+					"kk",
+					"eu",
+					"t-final"
+				]
+			],
+			"note": {
+				"en": "A final ㅌ is said as ㄷ: 끝 → [끋].",
+				"da": "Et ㅌ sidst i en stavelse udtales som ㄷ: 끝 → [끋]."
+			}
+		},
+		{
+			"id": "moeunsesonkkeut",
+			"hangul": "모은세손끝",
+			"pronounced": "모은세손끋",
+			"roman": "moeun-seson keut",
+			"rr": "moeunsesonkkeut",
+			"ipa": "mo.ɯn.se.son.k͈ɯt̚",
+			"category": "body",
+			"grade": 2,
+			"meaning": {
+				"en": "Three fingertips together",
+				"da": "Tre-fingerstik"
+			},
+			"syllables": [
+				[
+					"m",
+					"o"
+				],
+				[
+					"silent",
+					"eu",
+					"n"
+				],
+				[
+					"s",
+					"e"
+				],
+				[
+					"s",
+					"o",
+					"n"
+				],
+				[
+					"kk",
+					"eu",
+					"t-final"
+				]
+			],
+			"note": {
+				"en": "A final ㅌ is said as ㄷ: 끝 → [끋].",
+				"da": "Et ㅌ sidst i en stavelse udtales som ㄷ: 끝 → [끋]."
+			}
+		},
+		{
+			"id": "anjjongjuchumseogi",
+			"hangul": "안쫑주춤서기",
+			"pronounced": "안쫑주춤서기",
+			"roman": "an-chung-joochoom-seogi",
+			"rr": "anjjongjuchumseogi",
+			"ipa": "an.t͈ɕoŋ.dʑu.tɕʰum.sʌ.gi",
+			"category": "stances",
+			"grade": 2,
+			"meaning": {
+				"en": "Pigeon-toed horse-riding stance",
+				"da": "Indaddrejet hestestand"
+			},
+			"syllables": [
+				[
+					"silent",
+					"a",
+					"n"
+				],
+				[
+					"jj",
+					"o",
+					"ng"
+				],
+				[
+					"j-voiced",
+					"u"
+				],
+				[
+					"ch",
+					"u",
+					"m"
+				],
+				[
+					"s",
+					"eo"
+				],
+				[
+					"g-voiced",
+					"i"
+				]
+			]
+		},
+		{
+			"id": "ollyeo",
+			"hangul": "올려",
+			"pronounced": "올려",
+			"roman": "olryeo",
+			"rr": "ollyeo",
+			"ipa": "ol.ljʌ",
+			"category": "words",
+			"grade": 2,
+			"meaning": {
+				"en": "Upward",
+				"da": "Opadgående"
+			},
+			"syllables": [
+				[
+					"silent",
+					"o",
+					"l"
+				],
+				[
+					"l",
+					"yeo"
+				]
+			]
+		},
+		{
+			"id": "gu",
+			"hangul": "구",
+			"pronounced": "구",
+			"roman": "ko",
+			"rr": "gu",
+			"ipa": "ku",
+			"category": "ordinals",
+			"grade": 2,
+			"meaning": {
+				"en": "Nine, ninth",
+				"da": "Ni, niende"
+			},
+			"syllables": [
+				[
+					"g",
+					"u"
+				]
+			]
+		},
+		{
+			"id": "sip",
+			"hangul": "십",
+			"pronounced": "십",
+			"roman": "ship",
+			"rr": "sip",
+			"ipa": "ɕip̚",
+			"category": "ordinals",
+			"grade": 2,
+			"meaning": {
+				"en": "Ten, tenth",
+				"da": "Ti, tiende"
+			},
+			"syllables": [
+				[
+					"s-palatal",
+					"i",
+					"p-final"
+				]
+			]
+		},
+		{
+			"id": "tongmilgijunbiseogi",
+			"hangul": "통밀기 준비서기",
+			"pronounced": "통밀기 준비서기",
+			"roman": "tongmilgi joonbi-seogi",
+			"rr": "tongmilgi junbiseogi",
+			"ipa": "tʰoŋ.mil.gi.tɕun.bi.sʌ.gi",
+			"category": "stances",
+			"grade": 1,
+			"meaning": {
+				"en": "Pushing ready stance",
+				"da": "Skubbe klar stand"
+			},
+			"syllables": [
+				[
+					"t",
+					"o",
+					"ng"
+				],
+				[
+					"m",
+					"i",
+					"l"
+				],
+				[
+					"g-voiced",
+					"i"
+				],
+				[
+					"j",
+					"u",
+					"n"
+				],
+				[
+					"b-voiced",
+					"i"
+				],
+				[
+					"s",
+					"eo"
+				],
+				[
+					"g-voiced",
+					"i"
+				]
+			]
+		},
+		{
+			"id": "pyojeokjireugi",
+			"hangul": "표적지르기",
+			"pronounced": "표적찌르기",
+			"roman": "pyojeok-jireugi",
+			"rr": "pyojeokjireugi",
+			"ipa": "pʰjo.dʑʌk̚.t͈ɕi.ɾɯ.gi",
+			"category": "hand",
+			"grade": 1,
+			"meaning": {
+				"en": "Target punch",
+				"da": "Plet slag"
+			},
+			"syllables": [
+				[
+					"p",
+					"yo"
+				],
+				[
+					"j-voiced",
+					"eo",
+					"k-final"
+				],
+				[
+					"jj",
+					"i"
+				],
+				[
+					"r",
+					"eu"
+				],
+				[
+					"g-voiced",
+					"i"
+				]
+			],
+			"note": {
+				"en": "ㅈ after a final ㄱ is said tense, as ㅉ: 적지 → [적찌].",
+				"da": "ㅈ efter et ㄱ udtales spændt, som ㅉ: 적지 → [적찌]."
+			}
+		},
+		{
+			"id": "palgupyeopchigi",
+			"hangul": "팔굽 옆치기",
+			"pronounced": "팔굽 엽치기",
+			"roman": "palkoop yeop chigi",
+			"rr": "palgup yeopchigi",
+			"ipa": "pʰal.gup̚.jʌp̚.tɕʰi.gi",
+			"category": "hand",
+			"grade": 1,
+			"meaning": {
+				"en": "Side elbow strike",
+				"da": "Albuestød til siden"
+			},
+			"syllables": [
+				[
+					"p",
+					"a",
+					"l"
+				],
+				[
+					"g-voiced",
+					"u",
+					"p-final"
+				],
+				[
+					"silent",
+					"yeo",
+					"p-final"
+				],
+				[
+					"ch",
+					"i"
+				],
+				[
+					"g-voiced",
+					"i"
+				]
+			],
+			"note": {
+				"en": "A final ㅍ is said as ㅂ: 옆 → [엽].",
+				"da": "Et ㅍ sidst i en stavelse udtales som ㅂ: 옆 → [엽]."
+			}
+		},
+		{
+			"id": "mejumeokaraepyojeokchigi",
+			"hangul": "메주먹 아래표적치기",
+			"pronounced": "메주먹 아래표적치기",
+			"roman": "me jumeok arae pyojeokchigi",
+			"rr": "mejumeok araepyojeokchigi",
+			"ipa": "me.dʑu.mʌk̚.a.ɾɛ.pʰjo.dʑʌk̚.tɕʰi.gi",
+			"category": "hand",
+			"grade": 1,
+			"meaning": {
+				"en": "Hammer-fist target strike, low section",
+				"da": "Pletslag i lav sektion"
+			},
+			"syllables": [
+				[
+					"m",
+					"e"
+				],
+				[
+					"j-voiced",
+					"u"
+				],
+				[
+					"m",
+					"eo",
+					"k-final"
+				],
+				[
+					"silent",
+					"a"
+				],
+				[
+					"r",
+					"ae"
+				],
+				[
+					"p",
+					"yo"
+				],
+				[
+					"j-voiced",
+					"eo",
+					"k-final"
+				],
+				[
+					"ch",
+					"i"
+				],
+				[
+					"g-voiced",
+					"i"
+				]
+			]
+		},
+		{
+			"id": "mureupkkeokgi",
+			"hangul": "무릎꺾기",
+			"pronounced": "무릅꺽끼",
+			"roman": "mooreup keokki",
+			"rr": "mureupkkeokgi",
+			"ipa": "mu.ɾɯp̚.k͈ʌk̚.k͈i",
+			"category": "hand",
+			"grade": 1,
+			"meaning": {
+				"en": "Knee break",
+				"da": "\"Knække knæ\""
+			},
+			"syllables": [
+				[
+					"m",
+					"u"
+				],
+				[
+					"r",
+					"eu",
+					"p-final"
+				],
+				[
+					"kk",
+					"eo",
+					"k-final"
+				],
+				[
+					"kk",
+					"i"
+				]
+			],
+			"note": {
+				"en": "A final ㅍ is said as ㅂ: 릎 → [릅]. A final ㄲ is said as ㄱ: 꺾 → [꺽]. ㄱ after a final ㄱ is said tense, as ㄲ: 꺾기 → [꺽끼].",
+				"da": "Et ㅍ sidst i en stavelse udtales som ㅂ: 릎 → [릅]. Et ㄲ sidst i en stavelse udtales som ㄱ: 꺾 → [꺽]. ㄱ efter et ㄱ udtales spændt, som ㄲ: 꺾기 → [꺽끼]."
+			}
+		},
+		{
+			"id": "anpalmokhecheomakgi",
+			"hangul": "안팔목 헤쳐막기",
+			"pronounced": "안팔목 헤처막끼",
+			"roman": "anpalmok hechyomakki",
+			"rr": "anpalmok hechyeomakgi",
+			"ipa": "an.pʰal.mok̚.he.tɕʰʌ.mak̚.k͈i",
+			"category": "hand",
+			"grade": 1,
+			"meaning": {
+				"en": "Spreading block with the inner forearms",
+				"da": "Adskille blokering med indersiden af underarm"
+			},
+			"syllables": [
+				[
+					"silent",
+					"a",
+					"n"
+				],
+				[
+					"p",
+					"a",
+					"l"
+				],
+				[
+					"m",
+					"o",
+					"k-final"
+				],
+				[
+					"h",
+					"e"
+				],
+				[
+					"ch",
+					"eo"
+				],
+				[
+					"m",
+					"a",
+					"k-final"
+				],
+				[
+					"kk",
+					"i"
+				]
+			],
+			"note": {
+				"en": "After ㅊ, the vowel ㅕ is said as ㅓ: 쳐 → [처]. ㄱ after a final ㄱ is said tense, as ㄲ: 막기 → [막끼].",
+				"da": "Efter ㅊ udtales ㅕ som ㅓ: 쳐 → [처]. ㄱ efter et ㄱ udtales spændt, som ㄲ: 막기 → [막끼]."
+			}
+		},
+		{
+			"id": "pyeonsonkkeutjeocheojjireugi",
+			"hangul": "편손끝 젖혀찌르기",
+			"pronounced": "편손끋 저처찌르기",
+			"roman": "pyeonsonkeut jechyo-chireugi",
+			"rr": "pyeonsonkkeut jeochyeojjireugi",
+			"ipa": "pʰjʌn.son.k͈ɯt̚.tɕʌ.tɕʰʌ.t͈ɕi.ɾɯ.gi",
+			"category": "hand",
+			"grade": 1,
+			"meaning": {
+				"en": "Spear-hand thrust, palm up",
+				"da": "Fingerstik med håndfladen opad"
+			},
+			"syllables": [
+				[
+					"p",
+					"yeo",
+					"n"
+				],
+				[
+					"s",
+					"o",
+					"n"
+				],
+				[
+					"kk",
+					"eu",
+					"t-final"
+				],
+				[
+					"j",
+					"eo"
+				],
+				[
+					"ch",
+					"eo"
+				],
+				[
+					"jj",
+					"i"
+				],
+				[
+					"r",
+					"eu"
+				],
+				[
+					"g-voiced",
+					"i"
+				]
+			],
+			"note": {
+				"en": "A final ㅌ is said as ㄷ: 끝 → [끋]. ㅈ and ㅎ merge into ㅊ, and after ㅊ the vowel ㅕ is said as ㅓ: 젖혀 → [저처].",
+				"da": "Et ㅌ sidst i en stavelse udtales som ㄷ: 끝 → [끋]. ㅈ og ㅎ smelter sammen til ㅊ, og efter ㅊ udtales ㅕ som ㅓ: 젖혀 → [저처]."
+			}
+		},
+		{
+			"id": "kaljaebi",
+			"hangul": "칼재비",
+			"pronounced": "칼재비",
+			"roman": "kaljebi",
+			"rr": "kaljaebi",
+			"ipa": "kʰal.dʑɛ.bi",
+			"category": "hand",
+			"grade": 1,
+			"meaning": {
+				"en": "Arc-hand strike to the neck",
+				"da": "Slag/stik mod hals med agwison"
+			},
+			"syllables": [
+				[
+					"k",
+					"a",
+					"l"
+				],
+				[
+					"j-voiced",
+					"ae"
+				],
+				[
+					"b-voiced",
+					"i"
+				]
+			]
+		},
+		{
+			"id": "ttwieobakkwochagi",
+			"hangul": "뛰어 바꿔차기",
+			"pronounced": "뛰어 바꿔차기",
+			"roman": "twieo baggueo chagi",
+			"rr": "ttwieo bakkwochagi",
+			"ipa": "t͈ɥi.ʌ.pa.k͈wʌ.tɕʰa.gi",
+			"category": "kicks",
+			"grade": 1,
+			"meaning": {
+				"en": "Jumping kick with the back leg (switch kick)",
+				"da": "Flyvende spark med bageste ben"
+			},
+			"syllables": [
+				[
+					"tt",
+					"wi"
+				],
+				[
+					"silent",
+					"eo"
+				],
+				[
+					"b",
+					"a"
+				],
+				[
+					"kk",
+					"wo"
+				],
+				[
+					"ch",
+					"a"
+				],
+				[
+					"g-voiced",
+					"i"
+				]
+			]
+		},
+		{
+			"id": "goryeo",
+			"hangul": "고려",
+			"pronounced": "고려",
+			"roman": "koryo",
+			"rr": "goryeo",
+			"ipa": "ko.ɾjʌ",
+			"category": "poomsae",
+			"grade": 1,
+			"meaning": {
+				"en": "Koryo, the first black-belt poomsae",
+				"da": "Koryo, den første sortbælte-poomse"
+			},
+			"syllables": [
+				[
+					"g",
+					"o"
+				],
+				[
+					"r",
+					"yeo"
+				]
+			]
+		},
+		{
+			"id": "modumsonkkeut",
+			"hangul": "모둠손끝",
+			"pronounced": "모둠손끋",
+			"roman": "modeumson keut",
+			"rr": "modumsonkkeut",
+			"ipa": "mo.dum.son.k͈ɯt̚",
+			"category": "body",
+			"grade": 1,
+			"meaning": {
+				"en": "Five fingertips together",
+				"da": "Femfingerstik"
+			},
+			"syllables": [
+				[
+					"m",
+					"o"
+				],
+				[
+					"d-voiced",
+					"u",
+					"m"
+				],
+				[
+					"s",
+					"o",
+					"n"
+				],
+				[
+					"kk",
+					"eu",
+					"t-final"
+				]
+			],
+			"note": {
+				"en": "A final ㅌ is said as ㄷ: 끝 → [끋].",
+				"da": "Et ㅌ sidst i en stavelse udtales som ㄷ: 끝 → [끋]."
+			}
+		},
+		{
+			"id": "kkeokgi",
+			"hangul": "꺾기",
+			"pronounced": "꺽끼",
+			"roman": "keokki",
+			"rr": "kkeokgi",
+			"ipa": "k͈ʌk̚.k͈i",
+			"category": "words",
+			"grade": 1,
+			"meaning": {
+				"en": "Break, bend",
+				"da": "Knække"
+			},
+			"syllables": [
+				[
+					"kk",
+					"eo",
+					"k-final"
+				],
+				[
+					"kk",
+					"i"
+				]
+			],
+			"note": {
+				"en": "A final ㄲ is said as ㄱ: 꺾 → [꺽]. ㄱ after a final ㄱ is said tense, as ㄲ: 꺾기 → [꺽끼].",
+				"da": "Et ㄲ sidst i en stavelse udtales som ㄱ: 꺾 → [꺽]. ㄱ efter et ㄱ udtales spændt, som ㄲ: 꺾기 → [꺽끼]."
+			}
+		},
+		{
+			"id": "agwison",
+			"hangul": "아귀손",
+			"pronounced": "아귀손",
+			"roman": "agwison",
+			"rr": "agwison",
+			"ipa": "a.gɥi.son",
+			"category": "body",
+			"grade": 1,
+			"meaning": {
+				"en": "Arc hand (between thumb and index finger)",
+				"da": "Rundingen mellem tommel- og pegefinger"
+			},
+			"syllables": [
+				[
+					"silent",
+					"a"
+				],
+				[
+					"g-voiced",
+					"wi"
+				],
+				[
+					"s",
+					"o",
+					"n"
+				]
+			]
+		},
+		{
+			"id": "ojaseogi",
+			"hangul": "오자서기",
+			"pronounced": "오자서기",
+			"roman": "o-ja-seogi",
+			"rr": "ojaseogi",
+			"ipa": "o.dʑa.sʌ.gi",
+			"category": "stances",
+			"grade": 1,
+			"meaning": {
+				"en": "T stance",
+				"da": "T-stand"
+			},
+			"syllables": [
+				[
+					"silent",
+					"o"
+				],
+				[
+					"j-voiced",
+					"a"
+				],
+				[
+					"s",
+					"eo"
+				],
+				[
+					"g-voiced",
+					"i"
+				]
+			]
+		},
+		{
+			"id": "gyeottariseogi",
+			"hangul": "곁다리서기",
+			"pronounced": "겯따리서기",
+			"roman": "gyottari-seogi",
+			"rr": "gyeotdariseogi",
+			"ipa": "kjʌt̚.t͈a.ɾi.sʌ.gi",
+			"category": "stances",
+			"grade": 1,
+			"meaning": {
+				"en": "Assisting stance",
+				"da": "Hjælpestand"
+			},
+			"syllables": [
+				[
+					"g",
+					"yeo",
+					"t-final"
+				],
+				[
+					"tt",
+					"a"
+				],
+				[
+					"r",
+					"i"
+				],
+				[
+					"s",
+					"eo"
+				],
+				[
+					"g-voiced",
+					"i"
+				]
+			],
+			"note": {
+				"en": "A final ㅌ is said as ㄷ: 곁 → [겯]. ㄷ after a final ㄷ is said tense, as ㄸ: 곁다 → [겯따].",
+				"da": "Et ㅌ sidst i en stavelse udtales som ㄷ: 곁 → [겯]. ㄷ efter et ㄷ udtales spændt, som ㄸ: 곁다 → [겯따]."
+			}
 		}
 	]
 }
