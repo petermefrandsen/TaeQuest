@@ -15,7 +15,7 @@
 	const langNames: Record<Lang, string> = { en: 'English', da: 'Dansk' };
 	const nav = [
 		{ href: resolve('/learn'), key: 'navLearn' },
-		{ href: resolve('/sounds'), key: 'navSounds' },
+		{ href: resolve('/hangul'), key: 'navHangul' },
 		{ href: resolve('/quiz'), key: 'navQuiz' }
 	] as const;
 
