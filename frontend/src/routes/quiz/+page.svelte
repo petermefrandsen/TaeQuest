@@ -1,11 +1,12 @@
 <script lang="ts">
 	import { makeQuestion, type Question, type QuizMode } from '#lib/quiz.ts';
-	import { getSound } from '#lib/curriculum/index.ts';
+	import { getSound, pronouncedSyllables } from '#lib/curriculum/index.ts';
 	import { settings } from '#lib/settings.svelte.ts';
 	import { say } from '#lib/speech.svelte.ts';
 	import { t } from '#lib/i18n.ts';
 	import Example from '#lib/components/Example.svelte';
 	import PlayButton from '#lib/components/PlayButton.svelte';
+	import GradePicker from '#lib/components/GradePicker.svelte';
 
 	const modes: { id: QuizMode; key: 'quizListen' | 'quizRead' | 'quizSound' }[] = [
 		{ id: 'listen', key: 'quizListen' },
@@ -21,7 +22,7 @@
 	function next() {
 		if (!mode) return;
 		picked = null;
-		question = makeQuestion(mode, settings.lang);
+		question = makeQuestion(mode, settings.lang, Math.random, settings.grade);
 		if (mode === 'listen') say(question.term.hangul, { audio: question.term.audio });
 	}
 
@@ -40,12 +41,14 @@
 	}
 
 	let answerLabel = $derived(question?.choices.find((c) => c.id === question?.answer)?.label ?? '');
-	let syllables = $derived(question ? [...question.term.pronounced] : []);
+	let syllables = $derived(question ? pronouncedSyllables(question.term) : []);
 </script>
 
 <svelte:head><title>{t(settings.lang, 'navQuiz')} · TaeQuest</title></svelte:head>
 
 <h1>{t(settings.lang, 'navQuiz')}</h1>
+
+<GradePicker />
 
 <div class="modes">
 	{#each modes as m (m.id)}

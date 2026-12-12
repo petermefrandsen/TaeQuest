@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { categories, getSound, LANGS, parseExample, sounds, terms } from './index';
+import { categories, getSound, GRADES, LANGS, parseExample, pronouncedSyllables, sounds, terms, termsUpToGrade } from './index';
 import { decompose, isSyllable } from './hangul';
 
 describe('hangul', () => {
@@ -44,8 +44,10 @@ describe('terms', () => {
 	});
 
 	it.each(terms.map((t) => [t.id, t] as const))('%s maps every pronounced letter to a sound', (_, t) => {
-		const written = [...t.hangul];
-		const pronounced = [...t.pronounced];
+		// Words are separated by single spaces, at the same places in both spellings.
+		expect(t.hangul.split(' ').map((w) => w.length), t.id).toEqual(t.pronounced.split(' ').map((w) => w.length));
+		const written = [...t.hangul.replaceAll(' ', '')];
+		const pronounced = pronouncedSyllables(t);
 		expect(written.every(isSyllable)).toBe(true);
 		expect(pronounced.length).toBe(written.length);
 		expect(t.syllables.length).toBe(pronounced.length);
@@ -62,6 +64,8 @@ describe('terms', () => {
 		for (const lang of LANGS) expect(t.meaning[lang].length).toBeGreaterThan(0);
 		if (t.note) for (const lang of LANGS) expect(t.note[lang].length).toBeGreaterThan(0);
 		if (t.hangul !== t.pronounced) expect(t.note, `${t.id} explains its sound change`).toBeDefined();
+		if (t.verify) for (const lang of LANGS) expect(t.verify[lang].length).toBeGreaterThan(0);
+		if (t.grade !== undefined) expect(GRADES).toContain(t.grade);
 	});
 
 	it('use the IPA of their sounds', () => {
@@ -69,5 +73,20 @@ describe('terms', () => {
 			const fromSounds = t.syllables.map((s) => s.map((id) => getSound(id).ipa).join('')).join('.');
 			expect(fromSounds, t.id).toBe(t.ipa);
 		}
+	});
+});
+
+describe('grades', () => {
+	it('filter terms cumulatively', () => {
+		const tenth = termsUpToGrade(10);
+		const eighth = termsUpToGrade(8);
+		expect(tenth.length).toBeGreaterThan(0);
+		expect(eighth.length).toBeGreaterThan(tenth.length);
+		expect(tenth.every((t) => eighth.includes(t))).toBe(true);
+		expect(termsUpToGrade(null)).toBe(terms);
+	});
+
+	it('cover every grade of the pensum', () => {
+		for (const g of GRADES) expect(terms.some((t) => t.grade === g), `${g}. kup`).toBe(true);
 	});
 });

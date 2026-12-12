@@ -1,10 +1,10 @@
 <script lang="ts">
-	import { getSound, type Term } from '#lib/curriculum/index.ts';
+	import { getSound, pronouncedSyllables, type Term } from '#lib/curriculum/index.ts';
 	import { say } from '#lib/speech.svelte.ts';
 	import SoundCard from './SoundCard.svelte';
 
 	let { term }: { term: Term } = $props();
-	let syllables = $derived([...term.pronounced]);
+	let syllables = $derived(pronouncedSyllables(term));
 	let selected = $state(0);
 </script>
 

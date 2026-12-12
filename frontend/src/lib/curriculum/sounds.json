@@ -100,6 +100,13 @@
 			}
 		},
 		{
+			"id": "oe", "jamo": "ㅚ", "kind": "vowel", "ipa": "we", "roman": "oe", "sample": "외",
+			"examples": {
+				"en": { "word": "[we]t", "approx": true, "tip": "Today usually said like \"we\" in \"wet\". The older textbook sound is a rounded e, like German ö." },
+				"da": { "word": "", "approx": true, "tip": "Siges i dag oftest som et hurtigt \"u\", der glider over i \"e\" (som engelsk \"wet\"). Den ældre lærebogsudtale er et rent ø som i \"øl\"." }
+			}
+		},
+		{
 			"id": "wi", "jamo": "ㅟ", "kind": "vowel", "ipa": "ɥi", "roman": "wi", "sample": "위",
 			"examples": {
 				"en": { "word": "[we]", "approx": true, "tip": "Start with rounded lips and slide quickly into \"ee\"." },
@@ -125,6 +132,13 @@
 			"examples": {
 				"en": { "word": "s[k]y", "approx": true, "tip": "A tense k: tighten the throat, no puff of air." },
 				"da": { "word": "s[k]o", "approx": true, "tip": "Et spændt k: stram halsen, intet pust." }
+			}
+		},
+		{
+			"id": "k", "jamo": "ㅋ", "kind": "consonant", "ipa": "kʰ", "roman": "k", "sample": "카",
+			"examples": {
+				"en": { "word": "[k]ite", "approx": false, "tip": "With a strong puff of air." },
+				"da": { "word": "[k]at", "approx": false, "tip": "Som dansk k, med pust." }
 			}
 		},
 		{
@@ -184,6 +198,13 @@
 			}
 		},
 		{
+			"id": "pp", "jamo": "ㅃ", "kind": "consonant", "ipa": "p͈", "roman": "pp", "sample": "빠",
+			"examples": {
+				"en": { "word": "s[p]in", "approx": true, "tip": "A tense p: tighten the throat, no puff of air." },
+				"da": { "word": "s[p]il", "approx": true, "tip": "Et spændt p: stram halsen, intet pust." }
+			}
+		},
+		{
 			"id": "p", "jamo": "ㅍ", "kind": "consonant", "ipa": "pʰ", "roman": "p", "sample": "파",
 			"examples": {
 				"en": { "word": "[p]ie", "approx": false, "tip": "A p with a strong puff of air." },
@@ -212,6 +233,13 @@
 			}
 		},
 		{
+			"id": "jj", "jamo": "ㅉ", "kind": "consonant", "ipa": "t͈ɕ", "roman": "jj", "sample": "짜",
+			"examples": {
+				"en": { "word": "pi[zz]a", "approx": true, "tip": "A tense \"ch\" with no puff of air, close to the zz in pizza." },
+				"da": { "word": "[tj]ek", "approx": true, "tip": "Som tj i \"tjek\", men spændt og uden pust." }
+			}
+		},
+		{
 			"id": "ch", "jamo": "ㅊ", "kind": "consonant", "ipa": "tɕʰ", "roman": "ch", "sample": "차",
 			"examples": {
 				"en": { "word": "[ch]eese", "approx": false, "tip": "With a strong puff of air." },
@@ -223,6 +251,13 @@
 			"examples": {
 				"en": { "word": "[s]un", "approx": false, "tip": "A soft s with a little breath." },
 				"da": { "word": "[s]ol", "approx": false, "tip": "Et blødt s med lidt pust." }
+			}
+		},
+		{
+			"id": "ss", "jamo": "ㅆ", "kind": "consonant", "ipa": "s͈", "roman": "ss", "sample": "싸",
+			"examples": {
+				"en": { "word": "[s]ee", "approx": true, "tip": "A sharp, tense s, with the throat tightened." },
+				"da": { "word": "[s]is", "approx": true, "tip": "Et skarpt, spændt s med stram hals." }
 			}
 		},
 		{

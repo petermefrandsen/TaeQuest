@@ -27,8 +27,19 @@
 		<dd><span lang="ko">[{term.pronounced}]</span> <span class="ipa">[{term.ipa}]</span></dd>
 		<dt>{t(settings.lang, 'revisedRomanization')}</dt>
 		<dd>{term.rr}</dd>
+		{#if term.dtaf}
+			<dt>{t(settings.lang, 'dtafSpelling')}</dt>
+			<dd>{term.dtaf}</dd>
+		{/if}
+		{#if term.grade}
+			<dt>{t(settings.lang, 'grade')}</dt>
+			<dd>{t(settings.lang, 'gradeKup', { n: String(term.grade) })}</dd>
+		{/if}
 	</dl>
 	{#if term.note}<p class="note">{term.note[settings.lang]}</p>{/if}
+	{#if term.verify}
+		<p class="note verify"><strong>{t(settings.lang, 'verify')}:</strong> {term.verify[settings.lang]}</p>
+	{/if}
 </section>
 
 {#key term.id}
@@ -74,5 +85,8 @@
 		border-left: 3px solid var(--accent);
 		padding: 0.6rem 0.9rem;
 		border-radius: 6px;
+	}
+	.note.verify {
+		border-left-color: var(--bad);
 	}
 </style>
