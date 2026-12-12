@@ -38,6 +38,7 @@ const strings = {
 	correct: { en: 'Correct!', da: 'Rigtigt!' },
 	wrong: { en: 'Not quite. The answer is', da: 'Ikke helt. Svaret er' },
 	next: { en: 'Next', da: 'Næste' },
+	quizChange: { en: 'Change quiz', da: 'Skift quiz' },
 	score: { en: 'Score', da: 'Point' },
 	start: { en: 'Start', da: 'Start' },
 	noVoice: {
