@@ -27,16 +27,33 @@ export const GRADES = [10, 9, 8, 7, 6, 5, 4, 3, 2, 1];
 /** Dan grades in the DTaF black-belt pensum. */
 export const DANS = [1, 2, 3, 4, 5, 6];
 
-/**
- * Terms in the pensum for exactly the given kup grade, e.g. grade 8 gives
- * only what is new for 8. kup. `null` means all terms.
- */
-export function termsInGrade(grade: number | null, list: Term[] = terms): Term[] {
-	if (grade === null) return list;
-	return list.filter((t) => t.grade === grade);
+/** One step of the pensum: a kup grade ("kup-8") or a dan grade ("dan-2"). */
+export type GradeKey = `kup-${number}` | `dan-${number}`;
+
+/** Every grade in pensum order: 10. kup first, 6. dan last. */
+export const GRADE_KEYS: GradeKey[] = [...GRADES.map((g) => `kup-${g}` as const), ...DANS.map((d) => `dan-${d}` as const)];
+
+export function isGradeKey(value: string): value is GradeKey {
+	return (GRADE_KEYS as string[]).includes(value);
 }
 
-export function termsInCategory(category: string, grade: number | null = null): Term[] {
+/** Split "dan-2" into its kind and number. */
+export function parseGradeKey(key: GradeKey): { kind: 'kup' | 'dan'; n: number } {
+	const [kind, n] = key.split('-');
+	return { kind: kind as 'kup' | 'dan', n: Number(n) };
+}
+
+/**
+ * Terms in the pensum for exactly the given grade, e.g. "kup-8" gives only
+ * what is new for 8. kup. `null` means all terms.
+ */
+export function termsInGrade(grade: GradeKey | null, list: Term[] = terms): Term[] {
+	if (grade === null) return list;
+	const { kind, n } = parseGradeKey(grade);
+	return list.filter((t) => (kind === 'kup' ? t.grade === n : t.dan === n));
+}
+
+export function termsInCategory(category: string, grade: GradeKey | null = null): Term[] {
 	return termsInGrade(grade).filter((t) => t.category === category);
 }
 

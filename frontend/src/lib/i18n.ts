@@ -55,6 +55,9 @@ const strings = {
 	gradeFilter: { en: 'DTaF pensum for', da: 'DTaF-pensum for' },
 	gradeAll: { en: 'All terms', da: 'Alle begreber' },
 	gradeKup: { en: 'Kup {n}', da: '{n}. kup' },
+	gradeDan: { en: 'Dan {n}', da: '{n}. dan' },
+	gradeGroupKup: { en: 'Kup grades', da: 'Kup-grader' },
+	gradeGroupDan: { en: 'Dan grades', da: 'Dan-grader' },
 	grade: { en: 'Pensum', da: 'Pensum' },
 	dtafSpelling: { en: 'DTaF spelling', da: 'DTaF-stavemåde' },
 	verify: { en: 'To be checked by an instructor', da: 'Skal tjekkes af en instruktør' }

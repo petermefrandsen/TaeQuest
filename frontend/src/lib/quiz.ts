@@ -1,5 +1,5 @@
-import { categories, getSound, plainExample, sounds, termsInGrade } from './curriculum';
-import type { Lang, Sound, Term } from './curriculum';
+import { categories, getSound, plainExample, sounds, terms, termsInGrade } from './curriculum';
+import type { GradeKey, Lang, Sound, Term } from './curriculum';
 
 export type QuizMode = 'listen' | 'read' | 'sound';
 
@@ -33,11 +33,19 @@ function pick<T>(items: T[], rand: Random): T {
 	return items[Math.floor(rand() * items.length)];
 }
 
-/** Pick `n` distinct distractors, preferring ones from `preferred`. */
-function distractors<T>(preferred: T[], rest: T[], n: number, key: (x: T) => string, exclude: Set<string>, rand: Random): T[] {
+/** Pick `n` distinct distractors, preferring ones from `preferred`, then `rest`, then `fallback`. */
+function distractors<T>(
+	preferred: T[],
+	rest: T[],
+	n: number,
+	key: (x: T) => string,
+	exclude: Set<string>,
+	rand: Random,
+	fallback: T[] = []
+): T[] {
 	const out: T[] = [];
 	const seen = new Set(exclude);
-	for (const x of [...shuffle(preferred, rand), ...shuffle(rest, rand)]) {
+	for (const x of [...shuffle(preferred, rand), ...shuffle(rest, rand), ...shuffle(fallback, rand)]) {
 		const k = key(x);
 		if (seen.has(k)) continue;
 		seen.add(k);
@@ -54,7 +62,9 @@ function termQuestion(mode: 'listen' | 'read', lang: Lang, rand: Random, pool: T
 	const candidates = pool.filter((t) => t.hangul !== term.hangul);
 	const same = candidates.filter((t) => t.category === term.category);
 	const other = candidates.filter((t) => t.category !== term.category);
-	const wrong = distractors(same, other, 3, label, new Set([label(term)]), rand);
+	// A small grade may not have three other answers; top up from the whole curriculum.
+	const outside = terms.filter((t) => !pool.includes(t) && t.hangul !== term.hangul);
+	const wrong = distractors(same, other, 3, label, new Set([label(term)]), rand, outside);
 	const choices = shuffle([term, ...wrong], rand).map((t) => ({ id: t.id, label: label(t) }));
 	return { mode, term, choices, answer: term.id };
 }
@@ -100,8 +110,8 @@ function soundQuestion(lang: Lang, rand: Random, pool: Term[]): Question {
 	};
 }
 
-/** `grade` limits questions to the pensum for exactly that kup grade; `null` uses every term. */
-export function makeQuestion(mode: QuizMode, lang: Lang, rand: Random = Math.random, grade: number | null = null): Question {
+/** `grade` limits questions to the pensum for exactly that grade; `null` uses every term. */
+export function makeQuestion(mode: QuizMode, lang: Lang, rand: Random = Math.random, grade: GradeKey | null = null): Question {
 	const pool = termsInGrade(grade);
 	return mode === 'sound' ? soundQuestion(lang, rand, pool) : termQuestion(mode, lang, rand, pool);
 }
