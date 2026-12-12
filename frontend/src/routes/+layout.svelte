@@ -40,14 +40,17 @@
 			>
 		{/each}
 	</nav>
-	<label class="lang">
-		<span class="sr-only">{t(settings.lang, 'language')}</span>
-		<select value={settings.lang} onchange={(e) => setLang(e.currentTarget.value as Lang)}>
-			{#each LANGS as l (l)}
-				<option value={l}>{langNames[l]}</option>
-			{/each}
-		</select>
-	</label>
+	<div class="lang" role="group" aria-label={t(settings.lang, 'language')}>
+		{#each LANGS as l (l)}
+			<button
+				type="button"
+				lang={l}
+				title={langNames[l]}
+				aria-pressed={settings.lang === l}
+				onclick={() => setLang(l)}>{l}</button
+			>
+		{/each}
+	</div>
 </header>
 
 {#if mounted && (!speech.supported || speech.ready) && !speech.hasKoreanVoice}
@@ -61,3 +64,38 @@
 <footer>
 	<p>{t(settings.lang, 'audioSource')}</p>
 </footer>
+
+<style>
+	.lang {
+		display: inline-flex;
+		border: 1px solid var(--border);
+		border-radius: 999px;
+		overflow: hidden;
+		background: var(--surface);
+	}
+	.lang button {
+		font: inherit;
+		font-size: 0.9rem;
+		font-weight: 600;
+		text-transform: uppercase;
+		letter-spacing: 0.03em;
+		min-width: 2.75rem;
+		min-height: 2.25rem;
+		padding: 0.3rem 0.8rem;
+		border: none;
+		background: transparent;
+		color: var(--muted);
+		cursor: pointer;
+	}
+	.lang button + button {
+		border-left: 1px solid var(--border);
+	}
+	.lang button[aria-pressed='true'] {
+		background: var(--accent);
+		color: #fff;
+	}
+	.lang button:focus-visible {
+		outline: 2px solid var(--accent);
+		outline-offset: -4px;
+	}
+</style>
