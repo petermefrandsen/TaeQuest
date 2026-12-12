@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { categories, getSound, GRADES, LANGS, parseExample, pronouncedSyllables, sounds, terms, termsUpToGrade } from './index';
+import { categories, DANS, getSound, GRADES, LANGS, parseExample, pronouncedSyllables, sounds, terms, termsUpToGrade } from './index';
 import { decompose, isSyllable } from './hangul';
 
 describe('hangul', () => {
@@ -66,6 +66,7 @@ describe('terms', () => {
 		if (t.hangul !== t.pronounced) expect(t.note, `${t.id} explains its sound change`).toBeDefined();
 		if (t.verify) for (const lang of LANGS) expect(t.verify[lang].length).toBeGreaterThan(0);
 		if (t.grade !== undefined) expect(GRADES).toContain(t.grade);
+		if (t.dan !== undefined) expect(DANS).toContain(t.dan);
 	});
 
 	it('use the IPA of their sounds', () => {
@@ -88,5 +89,6 @@ describe('grades', () => {
 
 	it('cover every grade of the pensum', () => {
 		for (const g of GRADES) expect(terms.some((t) => t.grade === g), `${g}. kup`).toBe(true);
+		for (const d of DANS) expect(terms.some((t) => t.dan === d), `${d}. dan`).toBe(true);
 	});
 });
