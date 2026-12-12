@@ -1,0 +1,285 @@
+{
+	"$comment": "Korean sounds. Each sound is one jamo in one context. `jamo` is the Hangul letter as it appears in the standard pronunciation, `ipa` is the IPA value, `sample` is Korean text that is spoken to demonstrate the sound. In examples, the letters in [brackets] are the matching sound. `approx: true` means the example is close but not identical; the tip explains the difference.",
+	"sounds": [
+		{
+			"id": "a", "jamo": "ㅏ", "kind": "vowel", "ipa": "a", "roman": "a", "sample": "아",
+			"examples": {
+				"en": { "word": "f[a]ther", "approx": false, "tip": "Keep it short." },
+				"da": { "word": "t[a]k", "approx": false, "tip": "Det korte, åbne a." }
+			}
+		},
+		{
+			"id": "ae", "jamo": "ㅐ", "kind": "vowel", "ipa": "ɛ", "roman": "ae", "sample": "애",
+			"examples": {
+				"en": { "word": "b[e]d", "approx": false, "tip": "In modern Korean ㅐ and ㅔ sound the same." },
+				"da": { "word": "[æ]ble", "approx": false, "tip": "I moderne koreansk lyder ㅐ og ㅔ ens." }
+			}
+		},
+		{
+			"id": "eo", "jamo": "ㅓ", "kind": "vowel", "ipa": "ʌ", "roman": "eo", "sample": "어",
+			"examples": {
+				"en": { "word": "[u]p", "approx": true, "tip": "Open the jaw a little more, close to the o in British \"hot\"." },
+				"da": { "word": "[o]p", "approx": false, "tip": "Det korte o i \"op\" og \"godt\"." }
+			}
+		},
+		{
+			"id": "e", "jamo": "ㅔ", "kind": "vowel", "ipa": "e", "roman": "e", "sample": "에",
+			"examples": {
+				"en": { "word": "b[e]d", "approx": false, "tip": "Same sound as ㅐ in modern Korean." },
+				"da": { "word": "h[e]st", "approx": false, "tip": "Samme lyd som ㅐ i moderne koreansk." }
+			}
+		},
+		{
+			"id": "o", "jamo": "ㅗ", "kind": "vowel", "ipa": "o", "roman": "o", "sample": "오",
+			"examples": {
+				"en": { "word": "g[o]", "approx": true, "tip": "A pure o with rounded lips, without gliding into \"w\" at the end." },
+				"da": { "word": "s[o]l", "approx": false, "tip": "Et rent o med runde læber." }
+			}
+		},
+		{
+			"id": "u", "jamo": "ㅜ", "kind": "vowel", "ipa": "u", "roman": "u", "sample": "우",
+			"examples": {
+				"en": { "word": "f[oo]d", "approx": false, "tip": "Keep it short." },
+				"da": { "word": "d[u]", "approx": false, "tip": "Et rent u." }
+			}
+		},
+		{
+			"id": "eu", "jamo": "ㅡ", "kind": "vowel", "ipa": "ɯ", "roman": "eu", "sample": "으",
+			"examples": {
+				"en": { "word": "g[oo]d", "approx": true, "tip": "English has no exact match: say \"oo\" but keep the lips spread, as in a smile." },
+				"da": { "word": "d[u]", "approx": true, "tip": "Dansk har ingen præcis lyd: sig \"u\", men hold læberne spredt som i et smil." }
+			}
+		},
+		{
+			"id": "i", "jamo": "ㅣ", "kind": "vowel", "ipa": "i", "roman": "i", "sample": "이",
+			"examples": {
+				"en": { "word": "s[ee]", "approx": false, "tip": "Keep it short." },
+				"da": { "word": "t[i]", "approx": false, "tip": "Et rent i." }
+			}
+		},
+		{
+			"id": "ya", "jamo": "ㅑ", "kind": "vowel", "ipa": "ja", "roman": "ya", "sample": "야",
+			"examples": {
+				"en": { "word": "[ya]rd", "approx": false, "tip": "y + ㅏ." },
+				"da": { "word": "[ja]", "approx": false, "tip": "j + ㅏ." }
+			}
+		},
+		{
+			"id": "yeo", "jamo": "ㅕ", "kind": "vowel", "ipa": "jʌ", "roman": "yeo", "sample": "여",
+			"examples": {
+				"en": { "word": "[you]ng", "approx": false, "tip": "y + ㅓ." },
+				"da": { "word": "[jo]mfru", "approx": false, "tip": "j + o'et fra \"op\"." }
+			}
+		},
+		{
+			"id": "yo", "jamo": "ㅛ", "kind": "vowel", "ipa": "jo", "roman": "yo", "sample": "요",
+			"examples": {
+				"en": { "word": "[yo]-yo", "approx": true, "tip": "y + a pure o, with no \"w\" glide at the end." },
+				"da": { "word": "[jo]", "approx": false, "tip": "j + ㅗ." }
+			}
+		},
+		{
+			"id": "yu", "jamo": "ㅠ", "kind": "vowel", "ipa": "ju", "roman": "yu", "sample": "유",
+			"examples": {
+				"en": { "word": "[you]", "approx": false, "tip": "y + ㅜ." },
+				"da": { "word": "[ju]l", "approx": false, "tip": "j + ㅜ." }
+			}
+		},
+		{
+			"id": "ye", "jamo": "ㅖ", "kind": "vowel", "ipa": "je", "roman": "ye", "sample": "예",
+			"examples": {
+				"en": { "word": "[ye]s", "approx": false, "tip": "y + ㅔ." },
+				"da": { "word": "[jæ]vn", "approx": false, "tip": "j + æ." }
+			}
+		},
+		{
+			"id": "wo", "jamo": "ㅝ", "kind": "vowel", "ipa": "wʌ", "roman": "wo", "sample": "워",
+			"examples": {
+				"en": { "word": "[wo]nder", "approx": false, "tip": "w + ㅓ." },
+				"da": { "word": "", "approx": true, "tip": "Dansk har ingen præcis lyd: et hurtigt \"u\" der glider over i o'et fra \"op\"." }
+			}
+		},
+		{
+			"id": "wi", "jamo": "ㅟ", "kind": "vowel", "ipa": "ɥi", "roman": "wi", "sample": "위",
+			"examples": {
+				"en": { "word": "[we]", "approx": true, "tip": "Start with rounded lips and slide quickly into \"ee\"." },
+				"da": { "word": "", "approx": true, "tip": "Dansk har ingen præcis lyd: start med læberne som til \"y\" i \"by\" og glid hurtigt over i \"i\"." }
+			}
+		},
+		{
+			"id": "g", "jamo": "ㄱ", "kind": "consonant", "context": "start", "ipa": "k", "roman": "g/k", "sample": "가",
+			"examples": {
+				"en": { "word": "s[k]ate", "approx": false, "tip": "A k with no puff of air, like the k after s. Often written g." },
+				"da": { "word": "[g]å", "approx": false, "tip": "Det danske g i starten af et ord: ustemt og uden pust." }
+			}
+		},
+		{
+			"id": "g-voiced", "jamo": "ㄱ", "kind": "consonant", "context": "voiced", "ipa": "g", "roman": "g", "sample": "아가",
+			"examples": {
+				"en": { "word": "a[g]o", "approx": false, "tip": "Between voiced sounds ㄱ becomes a real g." },
+				"da": { "word": "[g]å", "approx": true, "tip": "Mellem stemte lyde bliver ㄱ et blødt, stemt g, lidt blødere end i \"gå\"." }
+			}
+		},
+		{
+			"id": "kk", "jamo": "ㄲ", "kind": "consonant", "ipa": "k͈", "roman": "kk", "sample": "까",
+			"examples": {
+				"en": { "word": "s[k]y", "approx": true, "tip": "A tense k: tighten the throat, no puff of air." },
+				"da": { "word": "s[k]o", "approx": true, "tip": "Et spændt k: stram halsen, intet pust." }
+			}
+		},
+		{
+			"id": "k-final", "jamo": "ㄱ", "kind": "consonant", "context": "end", "ipa": "k̚", "roman": "k", "sample": "악",
+			"examples": {
+				"en": { "word": "ba[ck]pack", "approx": true, "tip": "Close at the k but do not release it: no puff, no click." },
+				"da": { "word": "ta[k]", "approx": true, "tip": "Luk ved k'et, men slip ikke luften ud." }
+			}
+		},
+		{
+			"id": "d", "jamo": "ㄷ", "kind": "consonant", "context": "start", "ipa": "t", "roman": "d/t", "sample": "다",
+			"examples": {
+				"en": { "word": "s[t]op", "approx": false, "tip": "A t with no puff of air, like the t after s. Often written d." },
+				"da": { "word": "[d]ag", "approx": false, "tip": "Det danske d i starten af et ord: ustemt og uden pust." }
+			}
+		},
+		{
+			"id": "d-voiced", "jamo": "ㄷ", "kind": "consonant", "context": "voiced", "ipa": "d", "roman": "d", "sample": "아다",
+			"examples": {
+				"en": { "word": "[d]o", "approx": false, "tip": "Between voiced sounds ㄷ becomes a real d." },
+				"da": { "word": "[d]ag", "approx": true, "tip": "Mellem stemte lyde bliver ㄷ et blødt, stemt d. Aldrig det bløde danske d i \"mad\"." }
+			}
+		},
+		{
+			"id": "tt", "jamo": "ㄸ", "kind": "consonant", "ipa": "t͈", "roman": "tt", "sample": "따",
+			"examples": {
+				"en": { "word": "s[t]ay", "approx": true, "tip": "A tense t: tighten the throat, no puff of air." },
+				"da": { "word": "s[t]å", "approx": true, "tip": "Et spændt t: stram halsen, intet pust." }
+			}
+		},
+		{
+			"id": "t", "jamo": "ㅌ", "kind": "consonant", "ipa": "tʰ", "roman": "t", "sample": "타",
+			"examples": {
+				"en": { "word": "[t]op", "approx": false, "tip": "A t with a strong puff of air." },
+				"da": { "word": "[t]ak", "approx": true, "tip": "Et t med et kraftigt pust, men uden den danske s-agtige hvislen." }
+			}
+		},
+		{
+			"id": "t-final", "jamo": "ㄷ", "kind": "consonant", "context": "end", "ipa": "t̚", "roman": "t", "sample": "앋",
+			"examples": {
+				"en": { "word": "ca[t]", "approx": true, "tip": "Stop at the t but do not release it. A written ㅅ at the end of a syllable is said this way." },
+				"da": { "word": "ha[t]", "approx": true, "tip": "Stop ved t'et uden at slippe luften ud. Et skrevet ㅅ sidst i en stavelse udtales sådan." }
+			}
+		},
+		{
+			"id": "b", "jamo": "ㅂ", "kind": "consonant", "context": "start", "ipa": "p", "roman": "b/p", "sample": "바",
+			"examples": {
+				"en": { "word": "s[p]in", "approx": false, "tip": "A p with no puff of air, like the p after s. Often written b." },
+				"da": { "word": "[b]il", "approx": false, "tip": "Det danske b i starten af et ord: ustemt og uden pust." }
+			}
+		},
+		{
+			"id": "b-voiced", "jamo": "ㅂ", "kind": "consonant", "context": "voiced", "ipa": "b", "roman": "b", "sample": "아바",
+			"examples": {
+				"en": { "word": "a[b]out", "approx": false, "tip": "Between voiced sounds ㅂ becomes a real b." },
+				"da": { "word": "[b]il", "approx": true, "tip": "Mellem stemte lyde bliver ㅂ et blødt, stemt b." }
+			}
+		},
+		{
+			"id": "p", "jamo": "ㅍ", "kind": "consonant", "ipa": "pʰ", "roman": "p", "sample": "파",
+			"examples": {
+				"en": { "word": "[p]ie", "approx": false, "tip": "A p with a strong puff of air." },
+				"da": { "word": "[p]il", "approx": false, "tip": "Et p med et kraftigt pust." }
+			}
+		},
+		{
+			"id": "p-final", "jamo": "ㅂ", "kind": "consonant", "context": "end", "ipa": "p̚", "roman": "p", "sample": "압",
+			"examples": {
+				"en": { "word": "u[p]", "approx": true, "tip": "Close the lips but do not release them. A written ㅍ at the end of a syllable is said this way." },
+				"da": { "word": "o[p]", "approx": true, "tip": "Luk læberne uden at slippe luften ud. Et skrevet ㅍ sidst i en stavelse udtales sådan." }
+			}
+		},
+		{
+			"id": "j", "jamo": "ㅈ", "kind": "consonant", "context": "start", "ipa": "tɕ", "roman": "j", "sample": "자",
+			"examples": {
+				"en": { "word": "[j]eans", "approx": true, "tip": "Between the j in \"jeans\" and the ch in \"cheese\": voiceless, with no puff of air." },
+				"da": { "word": "[tj]ener", "approx": false, "tip": "Som \"tj\" i \"tjener\"." }
+			}
+		},
+		{
+			"id": "j-voiced", "jamo": "ㅈ", "kind": "consonant", "context": "voiced", "ipa": "dʑ", "roman": "j", "sample": "아자",
+			"examples": {
+				"en": { "word": "[j]eans", "approx": false, "tip": "Between voiced sounds ㅈ becomes a real j." },
+				"da": { "word": "[tj]ener", "approx": true, "tip": "Mellem stemte lyde bliver ㅈ blødere og stemt, som det engelske j i \"jeans\"." }
+			}
+		},
+		{
+			"id": "ch", "jamo": "ㅊ", "kind": "consonant", "ipa": "tɕʰ", "roman": "ch", "sample": "차",
+			"examples": {
+				"en": { "word": "[ch]eese", "approx": false, "tip": "With a strong puff of air." },
+				"da": { "word": "[tj]ek", "approx": true, "tip": "Som \"tj\", men med et kraftigt pust." }
+			}
+		},
+		{
+			"id": "s", "jamo": "ㅅ", "kind": "consonant", "ipa": "s", "roman": "s", "sample": "사",
+			"examples": {
+				"en": { "word": "[s]un", "approx": false, "tip": "A soft s with a little breath." },
+				"da": { "word": "[s]ol", "approx": false, "tip": "Et blødt s med lidt pust." }
+			}
+		},
+		{
+			"id": "s-palatal", "jamo": "ㅅ", "kind": "consonant", "context": "before i", "ipa": "ɕ", "roman": "s/sh", "sample": "시",
+			"examples": {
+				"en": { "word": "[sh]e", "approx": true, "tip": "Before ㅣ and ㅟ, ㅅ moves towards \"sh\", with the tongue a little further forward." },
+				"da": { "word": "[sj]ov", "approx": false, "tip": "Før ㅣ og ㅟ lyder ㅅ som \"sj\" i \"sjov\"." }
+			}
+		},
+		{
+			"id": "h", "jamo": "ㅎ", "kind": "consonant", "ipa": "h", "roman": "h", "sample": "하",
+			"examples": {
+				"en": { "word": "[h]at", "approx": false, "tip": "Between vowels it is often very weak." },
+				"da": { "word": "[h]us", "approx": false, "tip": "Mellem vokaler er den ofte meget svag." }
+			}
+		},
+		{
+			"id": "m", "jamo": "ㅁ", "kind": "consonant", "ipa": "m", "roman": "m", "sample": "마",
+			"examples": {
+				"en": { "word": "[m]om", "approx": false, "tip": "" },
+				"da": { "word": "[m]or", "approx": false, "tip": "" }
+			}
+		},
+		{
+			"id": "n", "jamo": "ㄴ", "kind": "consonant", "ipa": "n", "roman": "n", "sample": "나",
+			"examples": {
+				"en": { "word": "[n]o", "approx": false, "tip": "" },
+				"da": { "word": "[n]ej", "approx": false, "tip": "" }
+			}
+		},
+		{
+			"id": "silent", "jamo": "ㅇ", "kind": "consonant", "context": "syllable start", "ipa": "", "roman": "", "sample": "아",
+			"examples": {
+				"en": { "word": "", "approx": false, "tip": "Silent. At the start of a syllable ㅇ only holds the place; the vowel carries the sound." },
+				"da": { "word": "", "approx": false, "tip": "Stum. I starten af en stavelse holder ㅇ bare pladsen; vokalen bærer lyden." }
+			}
+		},
+		{
+			"id": "ng", "jamo": "ㅇ", "kind": "consonant", "context": "end", "ipa": "ŋ", "roman": "ng", "sample": "앙",
+			"examples": {
+				"en": { "word": "si[ng]", "approx": false, "tip": "Never a hard g after it." },
+				"da": { "word": "ri[ng]", "approx": false, "tip": "Aldrig et hårdt g bagefter." }
+			}
+		},
+		{
+			"id": "r", "jamo": "ㄹ", "kind": "consonant", "context": "between vowels", "ipa": "ɾ", "roman": "r", "sample": "아라",
+			"examples": {
+				"en": { "word": "be[tt]er", "approx": true, "tip": "One quick tap of the tongue, like the American \"tt\" in \"better\". Not an English r." },
+				"da": { "word": "", "approx": true, "tip": "Dansk har ingen præcis lyd: ét hurtigt tungeslag bag fortænderne, som et meget kort d eller et spansk r. Ikke det danske r i halsen." }
+			}
+		},
+		{
+			"id": "l", "jamo": "ㄹ", "kind": "consonant", "context": "end or double", "ipa": "l", "roman": "l", "sample": "알",
+			"examples": {
+				"en": { "word": "[l]eaf", "approx": false, "tip": "A clear, light l, even at the end of a word." },
+				"da": { "word": "so[l]", "approx": false, "tip": "Et klart l." }
+			}
+		}
+	]
+}

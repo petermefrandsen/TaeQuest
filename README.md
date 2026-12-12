@@ -52,6 +52,29 @@ As for ideas there currently are following user journeys:
     - **[PromotionTest]** Manage Promotion Tests: Manage the promotion tests available in the system.
     - **[Instructor]** Manage (CRUD) Taekwondo Clubs: Manage Taekwondo clubs.
 
+## Theory trainer
+
+The first slice is a static theory trainer, deployed to GitHub Pages: <https://petermefrandsen.github.io/TaeQuest/>.
+
+- **Terms**: hear each Korean term, see its standard pronunciation, and step through it sound by sound.
+- **Sounds**: every Korean sound used, matched to a word you already know in English or Danish (e.g. ㅐ in 태권도 = æ in "æble").
+- **Quiz**: listen and pick the meaning, read Hangul and pick the spelling, or match a sound to an English/Danish word.
+
+The curriculum lives in [`frontend/src/lib/curriculum`](frontend/src/lib/curriculum); see [docs/curriculum.md](docs/curriculum.md).
+
+## Getting started
+
+You need Docker (with Compose) and `make`.
+
+```sh
+make up      # web on http://localhost:5173, API on http://localhost:8000/docs
+make test    # backend and frontend tests
+make lint    # ruff, ty and svelte-check
+make down
+```
+
+Run `make` to list every command. To work on the frontend without Docker (Node 22 and pnpm): `make web-dev`.
+
 ## Tech stack
 
 TaeQuest is designed AI-native: a Python backend (FastAPI, Pydantic, SQLAlchemy, uv, Ruff, ty) with a worker for AI jobs, a TypeScript frontend (SvelteKit) using a client generated from the OpenAPI spec, and PostgreSQL with pgvector. See [docs/architecture.md](docs/architecture.md) for details.

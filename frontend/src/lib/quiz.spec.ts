@@ -1,0 +1,41 @@
+import { describe, expect, it } from 'vitest';
+import { makeQuestion, type QuizMode } from './quiz';
+import { LANGS } from './curriculum';
+
+function seeded(seed: number) {
+	return () => {
+		seed = (seed * 1664525 + 1013904223) % 4294967296;
+		return seed / 4294967296;
+	};
+}
+
+describe('quiz', () => {
+	const modes: QuizMode[] = ['listen', 'read', 'sound'];
+	for (const mode of modes) {
+		for (const lang of LANGS) {
+			it(`${mode}/${lang}: four distinct choices including the answer`, () => {
+				const rand = seeded(42);
+				for (let i = 0; i < 300; i++) {
+					const q = makeQuestion(mode, lang, rand);
+					expect(q.choices).toHaveLength(4);
+					expect(q.choices.map((c) => c.id)).toContain(q.answer);
+					expect(new Set(q.choices.map((c) => c.label)).size).toBe(4);
+					expect(q.choices.every((c) => c.label.length > 0)).toBe(true);
+				}
+			});
+		}
+	}
+});
+
+describe('soundFamily', () => {
+	it('groups sounds that a learner cannot tell apart from the example', async () => {
+		const { soundFamily } = await import('./quiz');
+		const { getSound } = await import('./curriculum');
+		expect(soundFamily(getSound('ae'))).toBe(soundFamily(getSound('e')));
+		expect(soundFamily(getSound('g'))).toBe(soundFamily(getSound('kk')));
+		expect(soundFamily(getSound('t'))).toBe(soundFamily(getSound('t-final')));
+		expect(soundFamily(getSound('a'))).not.toBe(soundFamily(getSound('ya')));
+		expect(soundFamily(getSound('t'))).not.toBe(soundFamily(getSound('j')));
+		expect(soundFamily(getSound('j'))).toBe(soundFamily(getSound('ch')));
+	});
+});
