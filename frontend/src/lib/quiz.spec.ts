@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { makeQuestion, type QuizMode } from './quiz';
-import { GRADE_KEYS, getTerm, LANGS, termsInGrade } from './curriculum';
+import { GRADE_KEYS, getTerm, LANGS, termsInGrade, termsUpToGrade } from './curriculum';
 
 function seeded(seed: number) {
 	return () => {
@@ -39,6 +39,23 @@ describe('quiz by grade', () => {
 					expect(new Set(q.choices.map((c) => c.label)).size).toBe(4);
 				}
 			}
+		});
+	}
+
+	for (const [i, grade] of GRADE_KEYS.entries()) {
+		it(`${grade}: up to that grade asks about every earlier grade too`, () => {
+			const rand = seeded(100 + i);
+			const allowed = new Set(termsUpToGrade(grade).map((t) => t.id));
+			const seen = new Set<string>();
+			for (const mode of ['listen', 'read', 'sound'] as QuizMode[]) {
+				for (let i = 0; i < 100; i++) {
+					const q = makeQuestion(mode, 'en', rand, grade, true);
+					expect(allowed.has(q.term.id)).toBe(true);
+					expect(new Set(q.choices.map((c) => c.label)).size).toBe(4);
+					seen.add(q.term.id);
+				}
+			}
+			if (grade !== 'kup-10') expect([...seen].some((id) => !termsInGrade(grade).some((t) => t.id === id))).toBe(true);
 		});
 	}
 

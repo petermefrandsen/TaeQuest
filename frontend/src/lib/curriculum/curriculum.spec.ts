@@ -11,7 +11,8 @@ import {
 	pronouncedSyllables,
 	sounds,
 	terms,
-	termsInGrade
+	termsInGrade,
+	termsUpToGrade
 } from './index';
 import { decompose, isSyllable } from './hangul';
 
@@ -100,6 +101,18 @@ describe('grades', () => {
 		expect(eighth.every((t) => t.grade === 8)).toBe(true);
 		expect(tenth.some((t) => eighth.includes(t))).toBe(false);
 		expect(termsInGrade(null)).toBe(terms);
+	});
+
+	it('can also be taken cumulatively, from 10. kup up to a grade', () => {
+		expect(termsUpToGrade('kup-10')).toEqual(termsInGrade('kup-10'));
+		const fifth = termsUpToGrade('kup-5');
+		for (const g of [10, 9, 8, 7, 6, 5]) expect(fifth.some((t) => t.grade === g), `${g}. kup`).toBe(true);
+		expect(fifth.every((t) => t.grade !== undefined && t.grade >= 5)).toBe(true);
+		const secondDan = termsUpToGrade('dan-2');
+		expect(termsInGrade('kup-1').every((t) => secondDan.includes(t))).toBe(true);
+		expect(termsInGrade('dan-2').every((t) => secondDan.includes(t))).toBe(true);
+		expect(secondDan.some((t) => t.dan === 3)).toBe(false);
+		expect(termsUpToGrade(null)).toBe(terms);
 	});
 
 	it('give each dan grade its own view', () => {
