@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { categories, getSound, GRADES, LANGS, parseExample, pronouncedSyllables, sounds, terms, termsUpToGrade } from './index';
+import { categories, getSound, GRADES, LANGS, parseExample, pronouncedSyllables, sounds, terms, termsInGrade } from './index';
 import { decompose, isSyllable } from './hangul';
 
 describe('hangul', () => {
@@ -77,13 +77,15 @@ describe('terms', () => {
 });
 
 describe('grades', () => {
-	it('filter terms cumulatively', () => {
-		const tenth = termsUpToGrade(10);
-		const eighth = termsUpToGrade(8);
+	it('filter terms to one grade at a time', () => {
+		const tenth = termsInGrade(10);
+		const eighth = termsInGrade(8);
 		expect(tenth.length).toBeGreaterThan(0);
-		expect(eighth.length).toBeGreaterThan(tenth.length);
-		expect(tenth.every((t) => eighth.includes(t))).toBe(true);
-		expect(termsUpToGrade(null)).toBe(terms);
+		expect(eighth.length).toBeGreaterThan(0);
+		expect(tenth.every((t) => t.grade === 10)).toBe(true);
+		expect(eighth.every((t) => t.grade === 8)).toBe(true);
+		expect(tenth.some((t) => eighth.includes(t))).toBe(false);
+		expect(termsInGrade(null)).toBe(terms);
 	});
 
 	it('cover every grade of the pensum', () => {

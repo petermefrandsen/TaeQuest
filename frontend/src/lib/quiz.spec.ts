@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { makeQuestion, type QuizMode } from './quiz';
-import { getTerm, GRADES, LANGS, termsUpToGrade } from './curriculum';
+import { getTerm, GRADES, LANGS, termsInGrade } from './curriculum';
 
 function seeded(seed: number) {
 	return () => {
@@ -29,9 +29,9 @@ describe('quiz', () => {
 
 describe('quiz by grade', () => {
 	for (const grade of GRADES) {
-		it(`${grade}. kup: only asks about terms up to that grade`, () => {
+		it(`${grade}. kup: only asks about terms from that grade`, () => {
 			const rand = seeded(grade);
-			const allowed = new Set(termsUpToGrade(grade).map((t) => t.id));
+			const allowed = new Set(termsInGrade(grade).map((t) => t.id));
 			for (const mode of ['listen', 'read', 'sound'] as QuizMode[]) {
 				for (let i = 0; i < 100; i++) {
 					const q = makeQuestion(mode, 'da', rand, grade);

@@ -39,7 +39,7 @@ No recordings are included yet. Playback uses the device's Korean (`ko-KR`) spee
 
 ## DTaF pensum
 
-`grade` follows Dansk Taekwondo Forbund's kup pensum (T-Pensum, updated 3 January 2018, from taekwondo.dk). The pensum spells Korean by ear in Latin letters and has no Hangul, so the Hangul comes from the Kukkiwon names for each technique, and `roman` keeps DTaF's spelling so students recognise it. The app's grade picker shows everything up to and including the chosen kup.
+`grade` follows Dansk Taekwondo Forbund's kup pensum (T-Pensum, updated 3 January 2018, from taekwondo.dk). The pensum spells Korean by ear in Latin letters and has no Hangul, so the Hangul comes from the Kukkiwon names for each technique, and `roman` keeps DTaF's spelling so students recognise it. The app's grade picker shows only the terms for the chosen kup, one grade at a time.
 
 Terms where the Hangul or pronunciation is a judgement call carry `verify`, and the app marks them for an instructor to check. Terms we could not identify with confidence are left out (for example "Toga-nim", "Jijjigki" and "Na-chooeo-seogi").
 

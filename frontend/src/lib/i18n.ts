@@ -50,7 +50,7 @@ const strings = {
 	},
 	getStarted: { en: 'Start with the terms', da: 'Start med begreberne' },
 	example: { en: 'For example', da: 'For eksempel' },
-	gradeFilter: { en: 'DTaF pensum up to', da: 'DTaF-pensum til og med' },
+	gradeFilter: { en: 'DTaF pensum for', da: 'DTaF-pensum for' },
 	gradeAll: { en: 'All terms', da: 'Alle begreber' },
 	gradeKup: { en: 'Kup {n}', da: '{n}. kup' },
 	grade: { en: 'Pensum', da: 'Pensum' },

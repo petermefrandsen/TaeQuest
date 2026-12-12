@@ -25,16 +25,16 @@ export function getTerm(id: string): Term | undefined {
 export const GRADES = [10, 9, 8, 7, 6, 5, 4, 3, 2, 1];
 
 /**
- * Terms in the pensum up to and including the given kup grade, e.g. grade 8
- * gives everything for 10., 9. and 8. kup. `null` means all terms.
+ * Terms in the pensum for exactly the given kup grade, e.g. grade 8 gives
+ * only what is new for 8. kup. `null` means all terms.
  */
-export function termsUpToGrade(grade: number | null, list: Term[] = terms): Term[] {
+export function termsInGrade(grade: number | null, list: Term[] = terms): Term[] {
 	if (grade === null) return list;
-	return list.filter((t) => t.grade !== undefined && t.grade >= grade);
+	return list.filter((t) => t.grade === grade);
 }
 
 export function termsInCategory(category: string, grade: number | null = null): Term[] {
-	return termsUpToGrade(grade).filter((t) => t.category === category);
+	return termsInGrade(grade).filter((t) => t.category === category);
 }
 
 /** The pronounced syllables, without the spaces between words. */

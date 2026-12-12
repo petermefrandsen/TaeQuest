@@ -17,7 +17,7 @@ function initialGrade(): number | null {
 	return Number.isInteger(saved) && saved >= 1 && saved <= 10 ? saved : null;
 }
 
-/** `grade`: show the pensum up to this kup grade, or everything when null. */
+/** `grade`: show only the pensum for this kup grade, or everything when null. */
 export const settings = $state<{ lang: Lang; grade: number | null }>({ lang: initialLang(), grade: initialGrade() });
 
 export function setGrade(grade: number | null) {
